@@ -10,3 +10,5 @@ data/pages/
 evidence/smoke.json
 evidence/*.partial
 evidence/gate.json
+web/node_modules/
+web/dist/

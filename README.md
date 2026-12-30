@@ -1,10 +1,19 @@
 # DocuRAG
 
-Answers questions from government help pages, and quotes the sentence each answer came
-from. When the pages do not answer a question, it says so instead of guessing.
+Answers questions from government help pages, and shows the sentence each answer relies on.
+When the pages do not answer a question, it says so instead of guessing.
 
-It covers 488 pages from the New York DMV, Social Security, Veterans Affairs and Federal
-Student Aid.
+![A question is asked, the closest pages rise out of the drawer, and the source sentence is highlighted](docs/asking.gif)
+
+It searches 488 saved pages from the New York DMV, Social Security, Veterans Affairs and
+Federal Student Aid. 41 of them are kept out of the index, so that the tests have questions
+with no answer.
+
+| No answer in the pages | On a phone |
+|---|---|
+| ![A question the pages do not answer, with the closest pages listed](docs/no-answer.png) | <img src="docs/phone.png" width="260" alt="The same answer on a phone"> |
+
+## How it works
 
 ```mermaid
 flowchart LR
@@ -107,7 +116,7 @@ were using the same laptop during this run, so the times are on the slow side.
 
 ## Run it
 
-Needs Docker, Terraform, the AWS CLI, [uv](https://docs.astral.sh/uv/) and
+Needs Docker, Terraform, the AWS CLI, [uv](https://docs.astral.sh/uv/), Node 20 and
 [Ollama](https://ollama.com). No AWS account is used.
 
 ```bash
@@ -115,7 +124,8 @@ ollama pull qwen3:4b-instruct && ollama pull nomic-embed-text
 OLLAMA_CONTEXT_LENGTH=8192 LLAMA_ARG_CACHE_RAM=0 ollama serve   # leave running
 
 make up        # start the emulator and deploy
-make pages     # download, split and index the pages
+make pages     # download, split and index the pages, about nine minutes
+make ui        # open http://localhost:8100
 make test      # about six minutes, most of it waiting for alarms to clear
 ```
 
@@ -129,9 +139,18 @@ make test      # about six minutes, most of it waiting for alarms to clear
 
 The replies behind every number are in [evidence/](evidence).
 
+### On AWS
+
+`make aws-plan PROFILE=name` shows what would be created with that CLI profile, and
+`aws-up` and `aws-down` create and delete it. There the vectors come from Titan and the
+answers from Qwen3 32B, both on Bedrock, and OpenSearch costs money for every hour it
+exists. It has been planned against a real account but not yet run there.
+
 ## Limits
 
 - The numbers come from one small local model. A larger one on Bedrock will differ.
+- An answer is checked against one main sentence, so a longer answer can say more than the
+  highlighted part shows.
 - 40 and 16 questions show a clear drop, not a precise rate.
 - The pages date from 2021 or earlier, so the answers are not current advice.
 
