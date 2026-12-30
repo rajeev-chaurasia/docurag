@@ -6,7 +6,7 @@ PROCESSING = $(EMULATOR) opensearch describe-domain --domain-name docurag \
 # The emulator keeps everything in memory, so each one gets its own state file.
 STATE = -state=emulator-$$(docker compose ps -q floci | cut -c1-12).tfstate
 
-.PHONY: up build deploy pages test compare gate load strategies check down
+.PHONY: up build deploy pages test ui compare gate load strategies check down aws-plan aws-up aws-down
 
 # Terraform waits ten minutes before it first looks at a search domain it creates, so
 # the domain is created here and imported.
@@ -37,6 +37,11 @@ pages:
 test:
 	uv run pytest -q
 
+ui:
+	npm --prefix web ci --silent
+	npm --prefix web run build
+	uv run web/server.py
+
 compare:
 	uv run eval/run.py compare --set compare
 
@@ -53,8 +58,20 @@ strategies:
 check:
 	uv run ruff check .
 	uv run ruff format --check .
-	uv run pytest -q tests/test_grounding.py tests/test_passages.py tests/test_score.py tests/test_failures.py
+	uv run pytest -q tests/test_grounding.py tests/test_passages.py tests/test_score.py tests/test_failures.py tests/test_models.py
 	ruby script/check_prose.rb
 
 down:
 	docker compose down
+
+# Real AWS, using a CLI profile: make aws-plan PROFILE=name.
+AWS = -input=false -state=aws.tfstate -var aws_profile=$(or $(PROFILE),$(error set PROFILE))
+
+aws-plan: build
+	terraform -chdir=infra plan $(AWS)
+
+aws-up: build
+	terraform -chdir=infra apply $(AWS)
+
+aws-down:
+	terraform -chdir=infra destroy $(AWS)

@@ -9,15 +9,17 @@ import stack
 FUNCTION = "docurag-answer"
 
 
-def set_embed_url(url):
+def settings():
+    found = stack.client("lambda").get_function_configuration(FunctionName=FUNCTION)
+    return found["Environment"]["Variables"]
+
+
+def use(variables):
     client = stack.client("lambda")
-    settings = client.get_function_configuration(FunctionName=FUNCTION)["Environment"]["Variables"]
-    before = settings["EMBED_URL"]
     client.update_function_configuration(
-        FunctionName=FUNCTION, Environment={"Variables": settings | {"EMBED_URL": url}}
+        FunctionName=FUNCTION, Environment={"Variables": variables}
     )
     client.get_waiter("function_updated_v2").wait(FunctionName=FUNCTION)
-    return before
 
 
 def quiet(alarm):
@@ -30,9 +32,17 @@ def inbox():
     """A queue that hears what the alarms topic says."""
     sqs, sns = stack.client("sqs"), stack.client("sns")
     name = f"docurag-alarm-test-{int(time.time())}"
-    url = sqs.create_queue(QueueName=name)["QueueUrl"]
-    arn = f"arn:aws:sqs:{stack.REGION}:000000000000:{name}"
-    topic = f"arn:aws:sns:{stack.REGION}:000000000000:docurag-alarms"
+    arn = f"arn:aws:sqs:{stack.REGION}:{stack.account()}:{name}"
+    topic = f"arn:aws:sns:{stack.REGION}:{stack.account()}:docurag-alarms"
+    allow = {
+        "Effect": "Allow",
+        "Principal": {"Service": "sns.amazonaws.com"},
+        "Action": "sqs:SendMessage",
+        "Resource": arn,
+        "Condition": {"ArnEquals": {"aws:SourceArn": topic}},
+    }
+    policy = json.dumps({"Version": "2012-10-17", "Statement": [allow]})
+    url = sqs.create_queue(QueueName=name, Attributes={"Policy": policy})["QueueUrl"]
     subscription = sns.subscribe(TopicArn=topic, Protocol="sqs", Endpoint=arn)["SubscriptionArn"]
     heard = []
 
@@ -53,14 +63,15 @@ def test_an_outage_is_reported_and_so_is_its_end(inbox):
     # An alarm that is already on, after a load test for example, says nothing new.
     stack.until(lambda: quiet("docurag-failed-answers"), seconds=240)
     # Nothing listens on this port, so the model that makes the vectors is out of reach.
-    before = set_embed_url("http://host.docker.internal:9")
+    before = settings()
+    use(before | {"EMBED_URL": "http://host.docker.internal:9"})
     try:
         reader = stack.reader("dmv", f"alarm-{int(time.time())}")
         replies = [stack.ask("dmv", "Do I need insurance?", reader) for _ in range(4)]
         assert [status for status, _, _ in replies] == [503] * 4
         stack.until(lambda: inbox("docurag-failed-answers", "ALARM"), seconds=150)
     finally:
-        set_embed_url(before)
+        use(before)
     stack.until(lambda: inbox("docurag-failed-answers", "OK"), seconds=240)
     assert stack.ask("dmv", "Do I need insurance to register my vehicle?", reader)[0] == 200
 

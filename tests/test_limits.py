@@ -19,7 +19,7 @@ def test_one_user_is_limited_and_another_is_not():
     stack.client("dynamodb").put_item(
         TableName="docurag-limits",
         Item={
-            "user": {"S": f"arn:aws:sts::000000000000:assumed-role/docurag-va-reader/{user}"},
+            "user": {"S": f"arn:aws:sts::{stack.account()}:assumed-role/docurag-va-reader/{user}"},
             "minute": {"N": str(minute)},
             "asked": {"N": str(LIMIT - 2)},
         },

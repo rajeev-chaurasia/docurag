@@ -7,33 +7,47 @@ terraform {
 }
 
 locals {
-  emulator   = "http://localhost:4566"
+  on_aws     = var.aws_profile != ""
+  emulator   = local.on_aws ? null : "http://localhost:4566"
+  region     = local.on_aws ? "us-east-2" : "us-east-1"
+  account    = data.aws_caller_identity.current.account_id
   agencies   = toset(["dmv", "ssa", "studentaid", "va"])
-  chat_model = "amazon.nova-micro-v1:0"
+  chat_model = "qwen.qwen3-32b-v1:0"
   domain_arn = aws_opensearch_domain.pages.arn
+  search_url = "${local.on_aws ? "https" : "http"}://${aws_opensearch_domain.pages.endpoint}"
   # The API's own execution_arn has no account in it, because the provider is told not
   # to look the account up.
-  api_arn = "arn:aws:execute-api:us-east-1:${data.aws_caller_identity.current.account_id}:${aws_api_gateway_rest_api.main.id}"
+  api_arn = "arn:aws:execute-api:${local.region}:${local.account}:${aws_api_gateway_rest_api.main.id}"
 
   ingest_timeout = 60
 
+  # The emulator has no model that makes vectors, so there they come from a model server.
+  embedding = local.on_aws ? {
+    EMBED_MODEL = "amazon.titan-embed-text-v2:0"
+    VECTOR_SIZE = "1024"
+    } : {
+    EMBED_MODEL = "nomic-embed-text"
+    EMBED_URL   = var.embed_url
+    VECTOR_SIZE = "768"
+  }
+  embed_statements = local.on_aws ? [{
+    Effect   = "Allow"
+    Action   = "bedrock:InvokeModel"
+    Resource = "arn:aws:bedrock:${local.region}::foundation-model/amazon.titan-embed-text-v2:0"
+  }] : []
+
   environment = {
-    ingest = {
-      BUCKET      = aws_s3_bucket.pages.id
-      SEARCH_URL  = "http://${aws_opensearch_domain.pages.endpoint}"
-      EMBED_URL   = var.embed_url
-      EMBED_MODEL = "nomic-embed-text"
-    }
-    answer = {
-      SEARCH_URL           = "http://${aws_opensearch_domain.pages.endpoint}"
-      EMBED_URL            = var.embed_url
-      EMBED_MODEL          = "nomic-embed-text"
+    ingest = merge(local.embedding, {
+      BUCKET     = aws_s3_bucket.pages.id
+      SEARCH_URL = local.search_url
+    })
+    answer = merge(local.embedding, {
+      SEARCH_URL           = local.search_url
       CHAT_MODEL           = local.chat_model
       PROMPT               = "quote-after"
       LIMITS_TABLE         = aws_dynamodb_table.limits.name
       QUESTIONS_PER_MINUTE = var.questions_per_minute
-      XRAY_DAEMON          = "xray:2000"
-    }
+    }, local.on_aws ? {} : { XRAY_DAEMON = "xray:2000" })
   }
 
   statements = {
@@ -70,9 +84,9 @@ locals {
         Effect = "Allow"
         Action = "bedrock:InvokeModel"
         Resource = [
-          "arn:aws:bedrock:us-east-1::foundation-model/${local.chat_model}",
+          "arn:aws:bedrock:${local.region}::foundation-model/${local.chat_model}",
           # What the emulator checks instead of the model.
-          "arn:aws:bedrock:us-east-1:${data.aws_caller_identity.current.account_id}:project/default",
+          "arn:aws:bedrock:${local.region}:${local.account}:project/default",
         ]
       },
       {
@@ -90,6 +104,12 @@ locals {
   }
 }
 
+variable "aws_profile" {
+  description = "AWS CLI profile to deploy with. Empty deploys to the local emulator."
+  type        = string
+  default     = ""
+}
+
 variable "embed_url" {
   description = "Model server that turns text into vectors."
   type        = string
@@ -102,16 +122,17 @@ variable "questions_per_minute" {
   default     = 10
 }
 
-# The keys and endpoints are fixed dummies, so an apply can only reach the emulator,
-# whatever credentials the shell happens to hold.
+# Without a profile the keys and endpoints are fixed dummies, so an apply can only
+# reach the emulator, whatever credentials the shell happens to hold.
 provider "aws" {
-  region                      = "us-east-1"
-  access_key                  = "test"
-  secret_key                  = "test"
-  s3_use_path_style           = true
-  skip_credentials_validation = true
+  region                      = local.region
+  profile                     = local.on_aws ? var.aws_profile : null
+  access_key                  = local.on_aws ? null : "test"
+  secret_key                  = local.on_aws ? null : "test"
+  s3_use_path_style           = !local.on_aws
+  skip_credentials_validation = !local.on_aws
   skip_metadata_api_check     = true
-  skip_requesting_account_id  = true
+  skip_requesting_account_id  = !local.on_aws
 
   endpoints {
     apigateway = local.emulator
@@ -133,7 +154,8 @@ data "aws_caller_identity" "current" {}
 # Pages: a bucket whose changes are queued for the ingest function.
 
 resource "aws_s3_bucket" "pages" {
-  bucket        = "docurag-pages"
+  # Bucket names are shared by every AWS customer, so there it carries the account.
+  bucket        = local.on_aws ? "docurag-pages-${local.account}" : "docurag-pages"
   force_destroy = true
 }
 
@@ -189,6 +211,27 @@ resource "aws_opensearch_domain" "pages" {
     ebs_enabled = true
     volume_size = 10
     volume_type = "gp3"
+  }
+
+  # The emulated domain only speaks plain HTTP.
+  dynamic "domain_endpoint_options" {
+    for_each = local.on_aws ? [1] : []
+    content {
+      enforce_https       = true
+      tls_security_policy = "Policy-Min-TLS-1-2-PFS-2023-10"
+    }
+  }
+  dynamic "encrypt_at_rest" {
+    for_each = local.on_aws ? [1] : []
+    content {
+      enabled = true
+    }
+  }
+  dynamic "node_to_node_encryption" {
+    for_each = local.on_aws ? [1] : []
+    content {
+      enabled = true
+    }
   }
 }
 
@@ -246,7 +289,7 @@ resource "aws_iam_role_policy" "function" {
   role     = aws_iam_role.function[each.key].id
   policy = jsonencode({
     Version = "2012-10-17"
-    Statement = concat(local.statements[each.key], [{
+    Statement = concat(local.statements[each.key], local.embed_statements, [{
       Effect   = "Allow"
       Action   = ["logs:CreateLogStream", "logs:PutLogEvents"]
       Resource = "${aws_cloudwatch_log_group.function[each.key].arn}:*"
@@ -298,7 +341,7 @@ resource "aws_iam_role" "reader" {
     Version = "2012-10-17"
     Statement = [{
       Effect    = "Allow"
-      Principal = { AWS = "arn:aws:iam::${data.aws_caller_identity.current.account_id}:root" }
+      Principal = { AWS = "arn:aws:iam::${local.account}:root" }
       Action    = "sts:AssumeRole"
     }]
   })

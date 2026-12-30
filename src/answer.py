@@ -59,14 +59,15 @@ def reply_to(event, agency):
     with tracing.step("search"):
         found = search.nearest(agency, vector, PASSAGES)
     result = ask(os.environ["PROMPT"], question, found)
+    searched = list(dict.fromkeys(passage["page"] for passage in found))
     if not result["answered"]:
         outcome = "blocked" if result["problems"] else "declined"
-        return outcome, respond(200, {"answered": False})
+        return outcome, respond(200, {"answered": False, "searched": searched})
     sources = [
         {"page": found[item["passage"] - 1]["page"], "quote": item["quote"]}
         for item in result["evidence"]
     ]
-    body = {"answered": True, "answer": result["reply"], "sources": sources}
+    body = {"answered": True, "answer": result["reply"], "sources": sources, "searched": searched}
     return "answered", respond(200, body)
 
 

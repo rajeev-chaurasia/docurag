@@ -17,16 +17,7 @@ sys.path[:0] = [str(ROOT / "src"), str(ROOT / "tests")]
 
 import stack  # noqa: E402
 
-os.environ |= {
-    "AWS_ACCESS_KEY_ID": "test",
-    "AWS_SECRET_ACCESS_KEY": "test",
-    "AWS_DEFAULT_REGION": stack.REGION,
-    "AWS_ENDPOINT_URL": stack.EMULATOR,
-    "CHAT_MODEL": "amazon.nova-micro-v1:0",
-    "EMBED_MODEL": "nomic-embed-text",
-    "EMBED_URL": "http://localhost:11434",
-    "LIMITS_TABLE": "docurag-limits",
-}
+os.environ |= stack.settings()
 
 # Traces belong to the service, and there is none here to add to.
 logging.getLogger("aws_xray_sdk").setLevel(logging.CRITICAL)

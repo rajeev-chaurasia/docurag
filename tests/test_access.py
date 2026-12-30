@@ -13,7 +13,7 @@ def test_a_reader_gets_an_answer_quoted_from_its_own_agency():
     assert body["answered"], body
     for source in body["sources"]:
         key = f"dmv/{source['page']}.txt"
-        stack.client("s3").head_object(Bucket=stack.BUCKET, Key=key)
+        stack.client("s3").head_object(Bucket=stack.bucket(), Key=key)
 
 
 @pytest.mark.parametrize("agency", ["ssa", "studentaid", "va"])
@@ -45,7 +45,7 @@ REFUSED = {
 @pytest.mark.parametrize("function", REFUSED)
 def test_a_function_cannot_do_more_than_its_job(function):
     results = stack.client("iam").simulate_principal_policy(
-        PolicySourceArn=f"arn:aws:iam::000000000000:role/docurag-{function}",
+        PolicySourceArn=f"arn:aws:iam::{stack.account()}:role/docurag-{function}",
         ActionNames=REFUSED[function],
     )["EvaluationResults"]
     decisions = {r["EvalActionName"]: r["EvalDecision"] for r in results}

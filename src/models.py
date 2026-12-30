@@ -18,7 +18,10 @@ def bedrock(seconds):
 
 
 def embed(texts, task):
-    """Vectors for texts. The model wants to be told whether each is a document or a query."""
+    """Vectors for texts, from Bedrock unless another model server is named."""
+    if "EMBED_URL" not in os.environ:
+        return [bedrock_vector(text) for text in texts]
+    # This model wants to be told whether each text is a document or a query.
     body = {"model": os.environ["EMBED_MODEL"], "input": [f"search_{task}: {t}" for t in texts]}
     request = urllib.request.Request(
         f"{os.environ['EMBED_URL']}/api/embed",
@@ -27,6 +30,12 @@ def embed(texts, task):
     )
     with urllib.request.urlopen(request, timeout=25) as response:
         return json.load(response)["embeddings"]
+
+
+def bedrock_vector(text):
+    body = {"inputText": text, "dimensions": int(os.environ["VECTOR_SIZE"]), "normalize": True}
+    response = bedrock(25).invoke_model(modelId=os.environ["EMBED_MODEL"], body=json.dumps(body))
+    return json.load(response["body"])["embedding"]
 
 
 def chat(system, message, schema, deadline):
@@ -42,4 +51,6 @@ def chat(system, message, schema, deadline):
     )
     if response["stopReason"] != "end_turn":
         return None
-    return json.loads(response["output"]["message"]["content"][0]["text"])
+    # Some models put their reasoning in a block of its own before the reply.
+    blocks = response["output"]["message"]["content"]
+    return json.loads(next(block["text"] for block in blocks if "text" in block))

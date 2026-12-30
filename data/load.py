@@ -26,7 +26,7 @@ def main():
 
     def upload(path):
         key = f"{path.parent.name}/{path.name}"
-        stack.client("s3").put_object(Bucket=stack.BUCKET, Key=key, Body=path.read_bytes())
+        stack.client("s3").put_object(Bucket=stack.bucket(), Key=key, Body=path.read_bytes())
 
     stack.client("s3")
     with ThreadPoolExecutor(8) as pool:

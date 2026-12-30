@@ -13,7 +13,7 @@ services:
       # Bedrock calls go to the model server on this computer.
       FLOCI_SERVICES_BEDROCK_RUNTIME_BACKEND: proxy
       FLOCI_SERVICES_BEDROCK_RUNTIME_PROXY_URL: http://host.docker.internal:11434/v1
-      FLOCI_SERVICES_BEDROCK_RUNTIME_PROXY_MODEL_MAPPING: amazon.nova-micro-v1:0=qwen3:4b-instruct
+      FLOCI_SERVICES_BEDROCK_RUNTIME_PROXY_MODEL_MAPPING: qwen.qwen3-32b-v1:0=qwen3:4b-instruct
     volumes:
       # The emulator starts OpenSearch and each Lambda instance as containers.
       - /var/run/docker.sock:/var/run/docker.sock

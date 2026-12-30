@@ -1,11 +1,13 @@
 """Pages added, changed and deleted, against the running stack."""
 
-import json
-import urllib.request
+import os
 import uuid
 
 import pytest
+import run  # noqa: F401  (points the clients at the stack)
 import stack
+
+import search
 
 
 def indexed(page):
@@ -16,21 +18,17 @@ def indexed(page):
         "sort": ["number"],
         "_source": ["agency", "title", "text"],
     }
-    request = urllib.request.Request(
-        f"{stack.search_url()}/passages/_search",
-        json.dumps(body).encode(),
-        {"content-type": "application/json"},
-    )
-    with urllib.request.urlopen(request, timeout=10) as response:
-        return [hit["_source"] for hit in json.load(response)["hits"]["hits"]]
+    os.environ["SEARCH_URL"] = stack.search_url()
+    found = search.call("POST", "passages/_search", body)
+    return [hit["_source"] for hit in found["hits"]["hits"]]
 
 
 def put(page, text):
-    stack.client("s3").put_object(Bucket=stack.BUCKET, Key=f"va/{page}.txt", Body=text.encode())
+    stack.client("s3").put_object(Bucket=stack.bucket(), Key=f"va/{page}.txt", Body=text.encode())
 
 
 def remove(page):
-    stack.client("s3").delete_object(Bucket=stack.BUCKET, Key=f"va/{page}.txt")
+    stack.client("s3").delete_object(Bucket=stack.bucket(), Key=f"va/{page}.txt")
     stack.until(lambda: not indexed(page))
 
 

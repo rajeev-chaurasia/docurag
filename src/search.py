@@ -5,41 +5,49 @@ import os
 import urllib.error
 import urllib.request
 
+import boto3
+from botocore.auth import SigV4Auth
+from botocore.awsrequest import AWSRequest
+
 INDEX = "passages"
-MAPPING = {
-    "settings": {"index": {"knn": True, "number_of_shards": 1, "number_of_replicas": 0}},
-    "mappings": {
-        "properties": {
-            "agency": {"type": "keyword"},
-            "page": {"type": "keyword"},
-            "number": {"type": "integer"},
-            "title": {"type": "text"},
-            "text": {"type": "text"},
-            "vector": {
-                "type": "knn_vector",
-                "dimension": 768,
-                "method": {"name": "hnsw", "engine": "lucene", "space_type": "cosinesimil"},
-            },
-        }
-    },
-}
+session = boto3.Session()
+
+
+def mapping():
+    vector = {
+        "type": "knn_vector",
+        "dimension": int(os.environ["VECTOR_SIZE"]),
+        "method": {"name": "hnsw", "engine": "lucene", "space_type": "cosinesimil"},
+    }
+    fields = {
+        "agency": {"type": "keyword"},
+        "page": {"type": "keyword"},
+        "number": {"type": "integer"},
+        "title": {"type": "text"},
+        "text": {"type": "text"},
+        "vector": vector,
+    }
+    return {
+        "settings": {"index": {"knn": True, "number_of_shards": 1, "number_of_replicas": 0}},
+        "mappings": {"properties": fields},
+    }
 
 
 def call(method, path, body=None):
+    """Send a request signed as whoever runs this, which is how the domain knows a caller."""
     data = body if isinstance(body, bytes) or body is None else json.dumps(body).encode()
-    request = urllib.request.Request(
-        f"{os.environ['SEARCH_URL']}/{path}",
-        data=data,
-        method=method,
-        headers={"content-type": "application/json"},
-    )
+    url = f"{os.environ['SEARCH_URL']}/{path}"
+    signed = AWSRequest(method, url, data=data, headers={"content-type": "application/json"})
+    credentials = session.get_credentials().get_frozen_credentials()
+    SigV4Auth(credentials, "es", session.region_name).add_auth(signed)
+    request = urllib.request.Request(url, data, dict(signed.headers), method=method)
     with urllib.request.urlopen(request, timeout=20) as response:
         return json.load(response)
 
 
 def create_index(index=INDEX):
     try:
-        call("PUT", index, MAPPING)
+        call("PUT", index, mapping())
     except urllib.error.HTTPError as error:
         if b"resource_already_exists_exception" not in error.read():
             raise

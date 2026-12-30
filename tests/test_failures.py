@@ -51,7 +51,12 @@ def test_a_working_service_answers_with_its_source():
     status, body, _ = ask()
     source = {"page": "fees", "quote": "The fee is $20 for each search"}
     assert status == 200
-    assert body == {"answered": True, "answer": "Each search costs $20.", "sources": [source]}
+    assert body == {
+        "answered": True,
+        "answer": "Each search costs $20.",
+        "sources": [source],
+        "searched": ["fees"],
+    }
 
 
 @pytest.mark.parametrize(
@@ -88,7 +93,7 @@ def test_a_bug_is_not_reported_as_an_outage(monkeypatch):
 )
 def test_an_answer_that_does_not_hold_up_is_not_given(monkeypatch, capsys, said, outcome):
     monkeypatch.setattr(answer.models, "chat", lambda *args: said)
-    assert ask()[:2] == (200, {"answered": False})
+    assert ask()[:2] == (200, {"answered": False, "searched": ["fees"]})
     assert f'"outcome": "{outcome}"' in capsys.readouterr().out
 
 
