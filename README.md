@@ -17,7 +17,7 @@ flowchart LR
     api -->|allowed agency only| answer[Answer Lambda]
     answer -->|count per user| limits[(DynamoDB)]
     answer -->|8 closest passages| index
-    answer -->|write, then check| model{{Bedrock}}
+    answer -->|write, then check| model[Bedrock]
     model ~~~ space[" "]
 
     classDef edge fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
