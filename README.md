@@ -18,6 +18,7 @@ flowchart LR
     answer -->|count per user| limits[(DynamoDB)]
     answer -->|8 closest passages| index
     answer -->|write, then check| model{{Bedrock}}
+    model ~~~ space[" "]
 
     classDef edge fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
     classDef code fill:#ffedd5,stroke:#ea580c,color:#7c2d12
@@ -29,6 +30,7 @@ flowchart LR
     class queue queue
     class pages,index,limits store
     class dead dead
+    style space fill:none,stroke:none
 ```
 
 ## Results
