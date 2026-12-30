@@ -25,7 +25,7 @@ def working(monkeypatch):
     monkeypatch.setattr(answer.limits, "seconds_to_wait", lambda user: 0)
     monkeypatch.setattr(answer.models, "embed", lambda texts, task: [[0.0]])
     monkeypatch.setattr(answer.search, "nearest", lambda agency, vector, count: FOUND)
-    monkeypatch.setattr(answer.models, "chat", lambda *args: SAID | {"same": True})
+    monkeypatch.setattr(answer.models, "chat", lambda *args: SAID | {"is_answer": True})
 
 
 def ask():
@@ -82,7 +82,7 @@ def test_a_bug_is_not_reported_as_an_outage(monkeypatch):
     [
         (None, "blocked"),
         (SAID | {"reply": "Each search costs $75."}, "blocked"),
-        (SAID | {"same": False}, "blocked"),
+        (SAID | {"is_answer": False}, "blocked"),
         (SAID | {"is_answered": False, "reply": ""}, "declined"),
     ],
 )

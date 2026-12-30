@@ -6,6 +6,7 @@ that answers the question. For half of the questions those pages are held back.
 
 import argparse
 import json
+import logging
 import os
 import sys
 import time
@@ -26,6 +27,9 @@ os.environ |= {
     "EMBED_URL": "http://localhost:11434",
     "LIMITS_TABLE": "docurag-limits",
 }
+
+# Traces belong to the service, and there is none here to add to.
+logging.getLogger("aws_xray_sdk").setLevel(logging.CRITICAL)
 
 import answer  # noqa: E402
 import models  # noqa: E402

@@ -32,31 +32,35 @@ VERSIONS = {
 
 SYSTEM = "You answer questions from the public about government services."
 
+CHECK_SYSTEM = "You check whether a passage answers a question."
 CHECK = (
-    "In asks_about, name the exact program, form, fee or topic the question asks about. In "
-    "reply_is_about, name the one the reply describes. Set same to true only if they are the "
-    "same one, not just similar or related."
+    "In asks_for, write what the question wants to know. In gives, write what the passage says "
+    "about exactly that, or nothing. Set is_answer to true only if the passage answers the "
+    "question that was asked. A passage about a different plan, form, card or step is not an "
+    "answer."
 )
 CHECK_FIELDS = {
-    "asks_about": {"type": "string"},
-    "reply_is_about": {"type": "string"},
-    "same": {"type": "boolean"},
+    "asks_for": {"type": "string"},
+    "gives": {"type": "string"},
+    "is_answer": {"type": "boolean"},
 }
 
 
 def build(version, question, found):
+    """The message and reply schema. The passages come first so versions share a start."""
     instructions, fields = VERSIONS[version]
-    return f"{shared(question, found)}\n\n{instructions}", schema(fields)
+    listed = "\n\n".join(f"[{n}] {show(passage)}" for n, passage in enumerate(found, 1))
+    message = f"Passages:\n\n{listed}\n\nQuestion: {question}\n\n{instructions}"
+    return message, schema(fields)
 
 
-def build_check(question, reply, found):
-    return f"{shared(question, found)}\n\nReply: {reply}\n\n{CHECK}", schema(CHECK_FIELDS)
+def build_check(question, passage):
+    message = f"Passage: {show(passage)}\n\nQuestion: {question}\n\n{CHECK}"
+    return message, schema(CHECK_FIELDS)
 
 
-def shared(question, found):
-    """The start of every message. A model server can reuse its work on a repeated start."""
-    listed = "\n\n".join(f"[{n}] {p['title']}\n{p['text']}" for n, p in enumerate(found, 1))
-    return f"Passages:\n\n{listed}\n\nQuestion: {question}"
+def show(passage):
+    return f"{passage['title']}\n{passage['text']}"
 
 
 def schema(fields):

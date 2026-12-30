@@ -11,6 +11,9 @@ locals {
   agencies   = toset(["dmv", "ssa", "studentaid", "va"])
   chat_model = "amazon.nova-micro-v1:0"
   domain_arn = aws_opensearch_domain.pages.arn
+  # The API's own execution_arn has no account in it, because the provider is told not
+  # to look the account up.
+  api_arn = "arn:aws:execute-api:us-east-1:${data.aws_caller_identity.current.account_id}:${aws_api_gateway_rest_api.main.id}"
 
   ingest_timeout = 60
 
@@ -64,9 +67,13 @@ locals {
         Resource = "${local.domain_arn}/passages/_search"
       },
       {
-        Effect   = "Allow"
-        Action   = "bedrock:InvokeModel"
-        Resource = "arn:aws:bedrock:us-east-1::foundation-model/${local.chat_model}"
+        Effect = "Allow"
+        Action = "bedrock:InvokeModel"
+        Resource = [
+          "arn:aws:bedrock:us-east-1::foundation-model/${local.chat_model}",
+          # What the emulator checks instead of the model.
+          "arn:aws:bedrock:us-east-1:${data.aws_caller_identity.current.account_id}:project/default",
+        ]
       },
       {
         Effect   = "Allow"
@@ -309,7 +316,7 @@ resource "aws_api_gateway_rest_api_policy" "main" {
       Effect    = "Allow"
       Principal = { AWS = aws_iam_role.reader[agency].arn }
       Action    = "execute-api:Invoke"
-      Resource  = "${aws_api_gateway_rest_api.main.execution_arn}/live/POST/${agency}/answers"
+      Resource  = "${local.api_arn}/live/POST/${agency}/answers"
     }]
   })
 }
@@ -375,7 +382,7 @@ resource "aws_lambda_permission" "api" {
   action        = "lambda:InvokeFunction"
   function_name = aws_lambda_function.function["answer"].function_name
   principal     = "apigateway.amazonaws.com"
-  source_arn    = "${aws_api_gateway_rest_api.main.execution_arn}/live/POST/*/answers"
+  source_arn    = "${local.api_arn}/live/POST/*/answers"
 }
 
 # Alarms. Each one notifies the alarms topic when it fires and when it clears.

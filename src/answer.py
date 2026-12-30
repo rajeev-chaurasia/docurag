@@ -80,8 +80,9 @@ def ask(version, question, found):
     if said["is_answered"]:
         texts = [passage["text"] for passage in found]
         evidence, problems = grounding.check(question, said["reply"], evidence, texts)
-        if not problems and not on_topic(question, said["reply"], found):
-            problems = ["about something other than what was asked"]
+        quoted = [found[item["passage"] - 1] for item in evidence]
+        if not problems and not any(answers(question, passage) for passage in quoted):
+            problems = ["the quoted passage is about something else"]
     return {
         "claimed": said["is_answered"],
         "answered": said["is_answered"] and not problems,
@@ -92,10 +93,13 @@ def ask(version, question, found):
     }
 
 
-def on_topic(question, reply, found):
-    """Ask the model again, only about whether the reply is about the thing asked."""
-    said = models.chat(prompts.SYSTEM, *prompts.build_check(question, reply, found))
-    return said is not None and said["same"]
+def answers(question, passage):
+    """Ask the model again, now only whether this one passage answers the question.
+
+    A quote can be real and still be about a similar program or form.
+    """
+    said = models.chat(prompts.CHECK_SYSTEM, *prompts.build_check(question, passage))
+    return said is not None and said["is_answer"]
 
 
 def respond(status, body, headers=None):
