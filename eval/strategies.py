@@ -21,8 +21,8 @@ ROOT = Path(__file__).parent.parent
 sys.path.append(str(ROOT / "data"))
 
 import fetch  # noqa: E402
-import load  # noqa: E402
 
+import load  # noqa: E402
 import models  # noqa: E402
 import passages  # noqa: E402
 import search  # noqa: E402
