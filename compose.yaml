@@ -1,0 +1,26 @@
+name: docurag
+services:
+  floci:
+    image: floci/floci:2.7.0
+    user: root
+    ports:
+      - "127.0.0.1:4566:4566"
+    environment:
+      FLOCI_SERVICES_DOCKER_NETWORK: docurag_default
+      FLOCI_SERVICES_LAMBDA_DOCKER_NETWORK: docurag_default
+      # Off by default, which lets every role do everything.
+      FLOCI_SERVICES_IAM_ENFORCEMENT_ENABLED: "true"
+      # Bedrock calls go to the model server on this computer.
+      FLOCI_SERVICES_BEDROCK_RUNTIME_BACKEND: proxy
+      FLOCI_SERVICES_BEDROCK_RUNTIME_PROXY_URL: http://host.docker.internal:11434/v1
+      FLOCI_SERVICES_BEDROCK_RUNTIME_PROXY_MODEL_MAPPING: amazon.nova-micro-v1:0=qwen3:4b-instruct
+    volumes:
+      # The emulator starts OpenSearch and each Lambda instance as containers.
+      - /var/run/docker.sock:/var/run/docker.sock
+  xray:
+    image: amazon/aws-xray-daemon:3.7.2
+    command: -o -n us-east-1
+    environment:
+      AWS_ENDPOINT_URL: http://floci:4566
+      AWS_ACCESS_KEY_ID: test
+      AWS_SECRET_ACCESS_KEY: test

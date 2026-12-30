@@ -1,0 +1,666 @@
+[
+ {
+  "id": "389cc90c",
+  "set": "compare",
+  "agency": "dmv",
+  "question": "Do I need insurance to register my vehicle?",
+  "withheld": false,
+  "pages": [
+   "insurance-lapses-3-0-6e47936c",
+   "new-york-state-insurance-requirements-3-0-eccab393",
+   "register-a-vehicle-1-0-bfb68f76",
+   "top-5-dmv-mistakes-and-how-to-avoid-them-3-0-fbc3696d"
+  ]
+ },
+ {
+  "id": "1a322565",
+  "set": "compare",
+  "agency": "dmv",
+  "question": "do I need the title to transfer a registration to another car?",
+  "withheld": false,
+  "pages": [
+   "how-to-transfer-a-registration-to-another-vehicle-3-0-48ca238f"
+  ]
+ },
+ {
+  "id": "95579929",
+  "set": "compare",
+  "agency": "dmv",
+  "question": "If I have a driver license from another country and I have a NY State learner's permit, can I drive without a supervising driver?",
+  "withheld": false,
+  "pages": [
+   "driving-in-new-york-state-3-0-97a2157c",
+   "get-a-driver-license-1-0-323049fc",
+   "moving-to-ny-3-0-54c0c5d4",
+   "resources-for-non-us-citizens-3-0-0620f9bc"
+  ]
+ },
+ {
+  "id": "3bfcb318",
+  "set": "compare",
+  "agency": "dmv",
+  "question": "Dp I need a new eye exam to replace my license?",
+  "withheld": false,
+  "pages": [
+   "replace-license-or-permit-1-0-cfe92760"
+  ]
+ },
+ {
+  "id": "460514cb",
+  "set": "compare",
+  "agency": "dmv",
+  "question": "Hi, I got the news that the New York State DMV started issuing REAL ID licenses, permits, and ID cards on October 30, 2017. How do I get mine?",
+  "withheld": false,
+  "pages": [
+   "federal-real-id-3-0-ae9a84fe"
+  ]
+ },
+ {
+  "id": "56f37985",
+  "set": "compare",
+  "agency": "dmv",
+  "question": "how do i pay dial in search account fees?",
+  "withheld": true,
+  "pages": [
+   "dial-in-search-accounts-3-0-d4e7660b",
+   "escrow-accounts-3-0-bc0988a4"
+  ]
+ },
+ {
+  "id": "62558800",
+  "set": "compare",
+  "agency": "dmv",
+  "question": "Where do I apply for escort driver certification?",
+  "withheld": true,
+  "pages": [
+   "escort-driver-certification-1-0-c5482c05"
+  ]
+ },
+ {
+  "id": "f468348d",
+  "set": "compare",
+  "agency": "dmv",
+  "question": "Is there an additional fee to have icons added to my DMV photo document?",
+  "withheld": true,
+  "pages": [
+   "ny-state-adventure-license-faqs-3-0-8f219997",
+   "nys-adventure-license-and-adventure-custom-plates-3-0-593c2d5a"
+  ]
+ },
+ {
+  "id": "1059b015",
+  "set": "compare",
+  "agency": "dmv",
+  "question": "how Exchange a NY State driver license for a non-driver ID card?",
+  "withheld": true,
+  "pages": [
+   "exchange-a-ny-state-driver-license-for-a-non-driver-id-card-a3162ce7"
+  ]
+ },
+ {
+  "id": "d79996f1",
+  "set": "compare",
+  "agency": "dmv",
+  "question": "Is there a listing of the TOS for a MyDMV account?",
+  "withheld": true,
+  "pages": [
+   "mydmv-account-terms-of-service-1-0-dc333d3c"
+  ]
+ },
+ {
+  "id": "331f95dd",
+  "set": "compare",
+  "agency": "ssa",
+  "question": "Is it possible to work while receiving benefits?",
+  "withheld": false,
+  "pages": [
+   "benefits-planner-retirement-getting-benefits-while-working-s-7e07da2f",
+   "benefits-planner-retirement-getting-benefits-while-working-s-f72276d7"
+  ]
+ },
+ {
+  "id": "f4508f35",
+  "set": "compare",
+  "agency": "ssa",
+  "question": "hello, hope you are well. How do I get an original card for a foreign Born Us citizen?",
+  "withheld": false,
+  "pages": [
+   "learn-what-documents-you-will-need-to-get-a-social-security-11fe2b75",
+   "learn-what-documents-you-will-need-to-get-a-social-security-18150cb0",
+   "learn-what-documents-you-will-need-to-get-a-social-security-2a216bd3",
+   "learn-what-documents-you-will-need-to-get-a-social-security-2c3819ef",
+   "learn-what-documents-you-will-need-to-get-a-social-security-4040c7b7",
+   "learn-what-documents-you-will-need-to-get-a-social-security-5811242c",
+   "learn-what-documents-you-will-need-to-get-a-social-security-643a215e",
+   "learn-what-documents-you-will-need-to-get-a-social-security-6a134f98",
+   "learn-what-documents-you-will-need-to-get-a-social-security-6a8c1edd",
+   "learn-what-documents-you-will-need-to-get-a-social-security-6e0e7c45",
+   "learn-what-documents-you-will-need-to-get-a-social-security-74562f1a",
+   "learn-what-documents-you-will-need-to-get-a-social-security-7debe17d",
+   "learn-what-documents-you-will-need-to-get-a-social-security-85f5748c",
+   "learn-what-documents-you-will-need-to-get-a-social-security-8768676b",
+   "learn-what-documents-you-will-need-to-get-a-social-security-878e59bd",
+   "learn-what-documents-you-will-need-to-get-a-social-security-99550176",
+   "learn-what-documents-you-will-need-to-get-a-social-security-9e3a6efd",
+   "learn-what-documents-you-will-need-to-get-a-social-security-a2ded21e",
+   "learn-what-documents-you-will-need-to-get-a-social-security-ad4334fa",
+   "learn-what-documents-you-will-need-to-get-a-social-security-afd97bd7",
+   "learn-what-documents-you-will-need-to-get-a-social-security-b8353d69",
+   "learn-what-documents-you-will-need-to-get-a-social-security-bf9baa13",
+   "learn-what-documents-you-will-need-to-get-a-social-security-c7bdda47",
+   "learn-what-documents-you-will-need-to-get-a-social-security-cb610f8f",
+   "learn-what-documents-you-will-need-to-get-a-social-security-cf0a0794",
+   "learn-what-documents-you-will-need-to-get-a-social-security-cf0bff7d",
+   "learn-what-documents-you-will-need-to-get-a-social-security-db25a771",
+   "learn-what-documents-you-will-need-to-get-a-social-security-dcb4f4df",
+   "learn-what-documents-you-will-need-to-get-a-social-security-e406b761",
+   "learn-what-documents-you-will-need-to-get-a-social-security-e4eed2e6",
+   "learn-what-documents-you-will-need-to-get-a-social-security-f5093d3e"
+  ]
+ },
+ {
+  "id": "c682b50f",
+  "set": "compare",
+  "agency": "ssa",
+  "question": "Can you tell me a little bit about Supplemental Security Income benefits?",
+  "withheld": false,
+  "pages": [
+   "benefits-for-people-with-disabilities-1-0-b4b7acc9",
+   "supplemental-security-income-ssi-benefits-social-security-ad-0196129e",
+   "supplemental-security-income-ssi-benefits-social-security-ad-ae10d76e"
+  ]
+ },
+ {
+  "id": "a0dba714",
+  "set": "compare",
+  "agency": "ssa",
+  "question": "How do I know when I should apply for Medicare?",
+  "withheld": false,
+  "pages": [
+   "benefits-planner-retirement-other-things-to-consider-social-71df8fae",
+   "benefits-planner-retirement-other-things-to-consider-social-b25045f5",
+   "medicare-benefits-social-security-administration-1-0-ac89ae81",
+   "medicare-benefits-social-security-administration-2-0-eacff1ae"
+  ]
+ },
+ {
+  "id": "15be395b",
+  "set": "compare",
+  "agency": "ssa",
+  "question": "Hello, When I can To Apply For Social Security Disability Benefits?",
+  "withheld": false,
+  "pages": [
+   "benefits-planner-disability-how-you-apply-social-security-ad-1d24edb4",
+   "benefits-planner-disability-how-you-apply-social-security-ad-863a1cdc",
+   "disability-benefits-social-security-administration-1-0-4ff3333b",
+   "disability-benefits-social-security-administration-2-0-85a2ea3f",
+   "how-to-apply-for-social-security-disability-benefits-1-0-c8a5c476",
+   "how-to-apply-for-social-security-disability-benefits-3-0-917f39df"
+  ]
+ },
+ {
+  "id": "1733075e",
+  "set": "compare",
+  "agency": "ssa",
+  "question": "Hello, i want to know which person can use the retirement estimator?",
+  "withheld": true,
+  "pages": [
+   "retirement-estimator-social-security-administration-1-0-8404110e",
+   "retirement-estimator-social-security-administration-2-0-768b1804"
+  ]
+ },
+ {
+  "id": "86b78120",
+  "set": "compare",
+  "agency": "ssa",
+  "question": "Hi. Can more than one person use my account?",
+  "withheld": true,
+  "pages": [
+   "my-social-security-create-an-account-social-security-adminis-ab421fb2",
+   "my-social-security-create-an-account-social-security-adminis-d78685b2"
+  ]
+ },
+ {
+  "id": "5311b67f",
+  "set": "compare",
+  "agency": "ssa",
+  "question": "what can you tell me about Medicare Premiums: Rules For Higher-Income Beneficiaries",
+  "withheld": true,
+  "pages": [
+   "benefits-planner-retirement-applying-for-medicare-only-socia-948b9c90",
+   "benefits-planner-retirement-applying-for-medicare-only-socia-d84410fc",
+   "benefits-planner-retirement-medicare-premiums-ssa-1-0-b4298ede",
+   "benefits-planner-retirement-medicare-premiums-ssa-2-0-715765b7"
+  ]
+ },
+ {
+  "id": "f3b61f28",
+  "set": "compare",
+  "agency": "ssa",
+  "question": "Can you explain to me the rules of reviewing my disability?",
+  "withheld": true,
+  "pages": [
+   "benefits-planner-disability-are-you-working-social-security-953bc6ac",
+   "benefits-planner-disability-are-you-working-social-security-d27b78db"
+  ]
+ },
+ {
+  "id": "18760c3d",
+  "set": "compare",
+  "agency": "ssa",
+  "question": "Hello I need information about What happens after I apply for retirement benefits?",
+  "withheld": true,
+  "pages": [
+   "apply-for-retirement-benefits-ssa-1-0-c01b207d",
+   "retirement-benefits-social-security-administration-1-0-5fac28d6",
+   "retirement-benefits-social-security-administration-2-0-b65dfb17"
+  ]
+ },
+ {
+  "id": "79f50cd4",
+  "set": "compare",
+  "agency": "studentaid",
+  "question": "If I am totally and permanently disabled, can I qualify for a discharge of my federal student loans?",
+  "withheld": false,
+  "pages": [
+   "total-and-permanent-disability-discharge-federal-student-aid-9d23a603"
+  ]
+ },
+ {
+  "id": "6dd63542",
+  "set": "compare",
+  "agency": "studentaid",
+  "question": "I would like to know if I can get my federal student loans forgiven for their service as a teacher?",
+  "withheld": false,
+  "pages": [
+   "teacher-loan-forgiveness-federal-student-aid-1-0-f9172c0f"
+  ]
+ },
+ {
+  "id": "b82fe79a",
+  "set": "compare",
+  "agency": "studentaid",
+  "question": "I'm wondering how the Graduated Repayment Plan works?",
+  "withheld": false,
+  "pages": [
+   "graduated-plan-federal-student-aid-1-0-b6a6c3ff"
+  ]
+ },
+ {
+  "id": "977e15bb",
+  "set": "compare",
+  "agency": "studentaid",
+  "question": "What are the next steps involved after I submit my FAFSA form for federal student aid?",
+  "withheld": false,
+  "pages": [
+   "fafsa-application-deadlines-federal-student-aid-1-0-88046335",
+   "fafsa-completion-by-high-school-and-public-school-district-f-68e34ea7",
+   "fafsa-help-federal-student-aid-1-0-d4f49424",
+   "how-to-review-and-correct-your-fafsa-application-federal-stu-f2960d4d",
+   "student-aid-report-federal-student-aid-1-0-b1baa669"
+  ]
+ },
+ {
+  "id": "5e3b19f8",
+  "set": "compare",
+  "agency": "studentaid",
+  "question": "Do all schools cost the same or do they differ from school to school?",
+  "withheld": false,
+  "pages": [
+   "understanding-college-costs-federal-student-aid-1-0-cd8f1f6b"
+  ]
+ },
+ {
+  "id": "17bfa62d",
+  "set": "compare",
+  "agency": "studentaid",
+  "question": "Hi there, could you explain to me what exactly the function of the Feedback Centre in relation to Student Aid is?",
+  "withheld": true,
+  "pages": [
+   "feedback-center-1-0-b9e793d3"
+  ]
+ },
+ {
+  "id": "64c53f3a",
+  "set": "compare",
+  "agency": "studentaid",
+  "question": "Hello, can you inform me if I am eligible for the cancellation of a student loan through a false certification?",
+  "withheld": true,
+  "pages": [
+   "false-certification-discharge-federal-student-aid-1-0-85010da1"
+  ]
+ },
+ {
+  "id": "43759a12",
+  "set": "compare",
+  "agency": "studentaid",
+  "question": "Could you please tell me what is included in the Federal Student Aid Specific Resources section of the IT Standards Library?",
+  "withheld": true,
+  "pages": [
+   "it-standards-library-federal-student-aid-1-0-86a3d2da"
+  ]
+ },
+ {
+  "id": "4ff0ac19",
+  "set": "compare",
+  "agency": "studentaid",
+  "question": "I came here hoping you could explain how the income-sensitive repayment plan works. Can you tell me more about this plan?",
+  "withheld": true,
+  "pages": [
+   "income-sensitive-plan-federal-student-aid-1-0-51549056"
+  ]
+ },
+ {
+  "id": "015f74aa",
+  "set": "compare",
+  "agency": "studentaid",
+  "question": "Hello there. My school misled me and I came here to find out if I am eligible for loan forgiveness in that context.",
+  "withheld": true,
+  "pages": [
+   "borrower-defense-to-repayment-federal-student-aid-1-0-9ee31ffd"
+  ]
+ },
+ {
+  "id": "32adc422",
+  "set": "compare",
+  "agency": "va",
+  "question": "Can you explain to me how my benefits could change from year to year?",
+  "withheld": false,
+  "pages": [
+   "yellow-ribbon-program-veterans-affairs-1-0-2fa1660e"
+  ]
+ },
+ {
+  "id": "be3d0426",
+  "set": "compare",
+  "agency": "va",
+  "question": "Is it possible for getting more than one VA education benefit at the same time?",
+  "withheld": false,
+  "pages": [
+   "montgomery-gi-bill-active-duty-mgib-ad-veterans-affairs-1-0-29cbacd0",
+   "post-9-11-gi-bill-veterans-affairs-1-0-7564d824"
+  ]
+ },
+ {
+  "id": "20da82f5",
+  "set": "compare",
+  "agency": "va",
+  "question": "Can I transfer my Post-9/11 GI Bill benefits?",
+  "withheld": false,
+  "pages": [
+   "transfer-your-post-9-11-gi-bill-benefits-veterans-affairs-1-e947fd68"
+  ]
+ },
+ {
+  "id": "9586252d",
+  "set": "compare",
+  "agency": "va",
+  "question": "What is the benefit of a fully developed claim for a VA pension?",
+  "withheld": false,
+  "pages": [
+   "fully-developed-claim-for-a-va-pension-veterans-affairs-1-0-452fffce"
+  ]
+ },
+ {
+  "id": "67601e9f",
+  "set": "compare",
+  "agency": "va",
+  "question": "Good day. How do I get my medical records online?",
+  "withheld": false,
+  "pages": [
+   "get-your-va-medical-records-online-veterans-affairs-1-0-99fcaffd"
+  ]
+ },
+ {
+  "id": "1cb51d3d",
+  "set": "compare",
+  "agency": "va",
+  "question": "What if my records were destroyed in fire?",
+  "withheld": true,
+  "pages": [
+   "reconstruct-military-records-destroyed-in-nprc-fire-veterans-cb6c44ff"
+  ]
+ },
+ {
+  "id": "758bf8cf",
+  "set": "compare",
+  "agency": "va",
+  "question": "Hey good morning, how you doing?. Say, the other day i heard something about co-op training program. Could you tell me about it, please?",
+  "withheld": true,
+  "pages": [
+   "co-op-training-veterans-affairs-1-0-4fde786c"
+  ]
+ },
+ {
+  "id": "1253d16e",
+  "set": "compare",
+  "agency": "va",
+  "question": "I need help with the VA Welcome Kit",
+  "withheld": true,
+  "pages": [
+   "print-out-your-va-welcome-kit-veterans-affairs-1-0-96a70073"
+  ]
+ },
+ {
+  "id": "221ea57c",
+  "set": "compare",
+  "agency": "va",
+  "question": "I would like you to help me obtain information on How much will my service member pay for dependent coverage?",
+  "withheld": true,
+  "pages": [
+   "family-group-life-insurance-fsgli-veterans-affairs-1-0-0721610b"
+  ]
+ },
+ {
+  "id": "2a650c27",
+  "set": "compare",
+  "agency": "va",
+  "question": "Can you tell me more about this work-study program of yours?",
+  "withheld": true,
+  "pages": [
+   "work-study-veterans-affairs-1-0-a656d96b"
+  ]
+ },
+ {
+  "id": "af685436",
+  "set": "confirm",
+  "agency": "dmv",
+  "question": "what will I have to pay for a learners permit?",
+  "withheld": false,
+  "pages": [
+   "driver-license-and-learner-permit-fees-and-refunds-3-0-3cfb0ff7"
+  ]
+ },
+ {
+  "id": "32d44e41",
+  "set": "confirm",
+  "agency": "dmv",
+  "question": "What can I do to prepare for my road test?",
+  "withheld": false,
+  "pages": [
+   "prepare-for-your-road-test-3-0-80756396",
+   "schedule-and-take-a-road-test-1-0-bdf3c170"
+  ]
+ },
+ {
+  "id": "c8eb764b",
+  "set": "confirm",
+  "agency": "dmv",
+  "question": "Greetings, now is it going there?. Hope great, really. Can you give me some light about a driving school setting?",
+  "withheld": true,
+  "pages": [
+   "become-a-driving-school-instructor-3-0-9c04cbd4",
+   "open-a-driving-school-3-0-64818060",
+   "renew-driving-school-license-3-0-4fec15d9",
+   "requirements-and-forms-for-driving-schools-and-instructors-3-903092fb"
+  ]
+ },
+ {
+  "id": "5e5db1c8",
+  "set": "confirm",
+  "agency": "dmv",
+  "question": "Good afternoon, May i have clarification about some doubts i have with colored plates?",
+  "withheld": true,
+  "pages": [
+   "information-about-empire-gold-plates-1-0-6a02848c"
+  ]
+ },
+ {
+  "id": "33818143",
+  "set": "confirm",
+  "agency": "ssa",
+  "question": "What documents do I need to apply for a replacement card as a noncitizen adult?",
+  "withheld": false,
+  "pages": [
+   "learn-what-documents-you-will-need-to-get-a-social-security-11fe2b75",
+   "learn-what-documents-you-will-need-to-get-a-social-security-18150cb0",
+   "learn-what-documents-you-will-need-to-get-a-social-security-2a216bd3",
+   "learn-what-documents-you-will-need-to-get-a-social-security-2c3819ef",
+   "learn-what-documents-you-will-need-to-get-a-social-security-4040c7b7",
+   "learn-what-documents-you-will-need-to-get-a-social-security-5811242c",
+   "learn-what-documents-you-will-need-to-get-a-social-security-643a215e",
+   "learn-what-documents-you-will-need-to-get-a-social-security-6a134f98",
+   "learn-what-documents-you-will-need-to-get-a-social-security-6a8c1edd",
+   "learn-what-documents-you-will-need-to-get-a-social-security-6e0e7c45",
+   "learn-what-documents-you-will-need-to-get-a-social-security-74562f1a",
+   "learn-what-documents-you-will-need-to-get-a-social-security-7debe17d",
+   "learn-what-documents-you-will-need-to-get-a-social-security-85f5748c",
+   "learn-what-documents-you-will-need-to-get-a-social-security-8768676b",
+   "learn-what-documents-you-will-need-to-get-a-social-security-878e59bd",
+   "learn-what-documents-you-will-need-to-get-a-social-security-99550176",
+   "learn-what-documents-you-will-need-to-get-a-social-security-9e3a6efd",
+   "learn-what-documents-you-will-need-to-get-a-social-security-a2ded21e",
+   "learn-what-documents-you-will-need-to-get-a-social-security-ad4334fa",
+   "learn-what-documents-you-will-need-to-get-a-social-security-afd97bd7",
+   "learn-what-documents-you-will-need-to-get-a-social-security-b8353d69",
+   "learn-what-documents-you-will-need-to-get-a-social-security-bf9baa13",
+   "learn-what-documents-you-will-need-to-get-a-social-security-c7bdda47",
+   "learn-what-documents-you-will-need-to-get-a-social-security-cb610f8f",
+   "learn-what-documents-you-will-need-to-get-a-social-security-cf0a0794",
+   "learn-what-documents-you-will-need-to-get-a-social-security-cf0bff7d",
+   "learn-what-documents-you-will-need-to-get-a-social-security-db25a771",
+   "learn-what-documents-you-will-need-to-get-a-social-security-dcb4f4df",
+   "learn-what-documents-you-will-need-to-get-a-social-security-e406b761",
+   "learn-what-documents-you-will-need-to-get-a-social-security-e4eed2e6",
+   "learn-what-documents-you-will-need-to-get-a-social-security-f5093d3e"
+  ]
+ },
+ {
+  "id": "1d2b73e4",
+  "set": "confirm",
+  "agency": "ssa",
+  "question": "What are the next steps if I do not qualify for benefits on someone else's record?",
+  "withheld": false,
+  "pages": [
+   "benefits-planner-retirement-benefits-for-your-family-social-50858554",
+   "benefits-planner-retirement-benefits-for-your-family-social-bfe92dd2",
+   "benefits-planner-retirement-benefits-for-your-spouse-social-a15b0f11",
+   "benefits-planner-retirement-benefits-for-your-spouse-social-fea6e0b2"
+  ]
+ },
+ {
+  "id": "32ae0a88",
+  "set": "confirm",
+  "agency": "studentaid",
+  "question": "Do student loan deferments allow me to temporarily stop making payments?",
+  "withheld": false,
+  "pages": [
+   "student-loan-deferment-federal-student-aid-1-0-a5580685"
+  ]
+ },
+ {
+  "id": "4bca0fcd",
+  "set": "confirm",
+  "agency": "studentaid",
+  "question": "The Extended Payment Plan for how long do you allow to pay the loans?",
+  "withheld": false,
+  "pages": [
+   "extended-plan-federal-student-aid-1-0-c89b7c80"
+  ]
+ },
+ {
+  "id": "a7b43068",
+  "set": "confirm",
+  "agency": "studentaid",
+  "question": "Are there any tax benefits available from the IRS in relation to education costs?",
+  "withheld": true,
+  "pages": [
+   "tax-benefits-for-higher-education-federal-student-aid-1-0-7f5401a0"
+  ]
+ },
+ {
+  "id": "c5be1c90",
+  "set": "confirm",
+  "agency": "studentaid",
+  "question": "Hello, can you tell me what co-debtor means?",
+  "withheld": true,
+  "pages": [
+   "co-sign-your-spouse-s-income-driven-repayment-plan-applicati-b8b28c48"
+  ]
+ },
+ {
+  "id": "9974f6a5",
+  "set": "confirm",
+  "agency": "studentaid",
+  "question": "Hello, I would like you to help me with something. I recently left the school and the school did not make the required return of the loan funds to the loan administrator.",
+  "withheld": true,
+  "pages": [
+   "unpaid-refund-discharge-federal-student-aid-1-0-f1b3bddb"
+  ]
+ },
+ {
+  "id": "532463c4",
+  "set": "confirm",
+  "agency": "va",
+  "question": "What was the Orange Exposure Agent used for?",
+  "withheld": false,
+  "pages": [
+   "agent-orange-exposure-from-c-123-aircraft-veterans-affairs-1-a4650f1b",
+   "agent-orange-exposure-in-vietnam-or-korea-veterans-affairs-1-c12d54fd",
+   "agent-orange-exposure-on-navy-or-coast-guard-ships-veterans-66b4f77d",
+   "agent-orange-exposure-veterans-affairs-1-0-78bcd594"
+  ]
+ },
+ {
+  "id": "6edbaa89",
+  "set": "confirm",
+  "agency": "va",
+  "question": "What does Group Life Veterans Insurance (VGLI) cover?",
+  "withheld": false,
+  "pages": [
+   "va-life-insurance-veterans-affairs-1-0-7a8d4d03",
+   "va-life-insurance-veterans-affairs-2-0-2ba36e56",
+   "veterans-group-life-insurance-vgli-veterans-affairs-1-0-92414add"
+  ]
+ },
+ {
+  "id": "87b84182",
+  "set": "confirm",
+  "agency": "va",
+  "question": "Good afternoon. I was reading about possible effects of certain radiations on veterans. That could be worth of a disability benefit?",
+  "withheld": true,
+  "pages": [
+   "ionizing-radiation-exposure-veterans-affairs-1-0-57921172"
+  ]
+ },
+ {
+  "id": "7eb2cb33",
+  "set": "confirm",
+  "agency": "va",
+  "question": "What information about GI Bill school change is available?",
+  "withheld": true,
+  "pages": [
+   "change-your-gi-bill-school-or-program-veterans-affairs-1-0-0af817d8"
+  ]
+ },
+ {
+  "id": "31f20c41",
+  "set": "confirm",
+  "agency": "va",
+  "question": "What does the VA dental insurance program (VADIP) offer?",
+  "withheld": true,
+  "pages": [
+   "va-dental-insurance-program-vadip-veterans-affairs-1-0-0b09312e"
+  ]
+ }
+]

@@ -1,0 +1,2543 @@
+{
+ "set": "compare",
+ "scores": {
+  "plain": {
+   "unsupported": 11,
+   "unsupported_checked": 0,
+   "answered": 20,
+   "answered_checked": 0
+  },
+  "passages-only": {
+   "unsupported": 11,
+   "unsupported_checked": 0,
+   "answered": 20,
+   "answered_checked": 0
+  },
+  "may-decline": {
+   "unsupported": 6,
+   "unsupported_checked": 0,
+   "answered": 19,
+   "answered_checked": 0
+  },
+  "quote-first": {
+   "unsupported": 2,
+   "unsupported_checked": 1,
+   "answered": 5,
+   "answered_checked": 3
+  },
+  "name-the-fact": {
+   "unsupported": 2,
+   "unsupported_checked": 1,
+   "answered": 13,
+   "answered_checked": 9
+  }
+ },
+ "rows": [
+  {
+   "id": "389cc90c",
+   "found": [
+    "new-york-state-insurance-requirements-3-0-eccab393#3",
+    "new-york-state-insurance-requirements-3-0-eccab393#0",
+    "register-an-atv-1-0-bff4c37d#3",
+    "register-a-vehicle-1-0-bfb68f76#0",
+    "respond-to-dmv-insurance-letters-and-orders-3-0-fbc12a39#1"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "reply": "Yes, you need auto liability insurance to register your vehicle in New York. The DMV requires proof of insurance, which must be provided through either a paper NY State Insurance ID Card or an electronic notice of insurance coverage. You must register your vehicle within 180 days of the effective date on your insurance ID card.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 180"
+     ],
+     "seconds": 4.5
+    },
+    "passages-only": {
+     "reply": "Yes, you need insurance to register your vehicle in New York. The DMV requires auto liability insurance coverage to register a vehicle, and you must register your vehicle within 180 days of the effective date on your insurance ID card.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 180"
+     ],
+     "seconds": 2.6
+    },
+    "may-decline": {
+     "reply": "Yes, you need insurance to register your vehicle in New York. The DMV requires auto liability insurance coverage to register a vehicle, and you must register your vehicle within 180 days of the effective date on your insurance ID card.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 180"
+     ],
+     "seconds": 2.3
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.1
+    },
+    "name-the-fact": {
+     "asks_for": "Do I need insurance to register my vehicle?",
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "Yes. The DMV requires auto liability insurance to register a vehicle in New York."
+      },
+      {
+       "passage": 2,
+       "quote": "Yes. To register a vehicle in New York State you must have New York State issued automobile liability insurance coverage."
+      }
+     ],
+     "reply": "Yes. The DMV requires auto liability insurance to register a vehicle in New York. To register a vehicle in New York State, you must have New York State issued automobile liability insurance coverage.",
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "seconds": 5.7
+    }
+   }
+  },
+  {
+   "id": "1a322565",
+   "found": [
+    "information-and-instructions-about-your-certificate-of-title-bb0c963b#2",
+    "information-and-instructions-about-your-certificate-of-title-bb0c963b#17",
+    "how-to-transfer-a-registration-to-another-vehicle-3-0-48ca238f#1",
+    "register-a-vehicle-when-you-are-out-of-state-1-0-e7802def#2",
+    "information-and-instructions-about-your-certificate-of-title-bb0c963b#18"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "reply": "No, you do not need the title to transfer a registration to another car. A registration allows a vehicle to be operated on public roads, and transferring a registration typically involves providing proof of ownership and completing the transfer form, which may be done with a title or other acceptable proof of ownership. However, the title is required for transferring ownership of the vehicle, not for transferring the registration itself.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 6.0
+    },
+    "passages-only": {
+     "reply": "No, you do not need the title to transfer a registration to another car. The passages indicate that for vehicles model year 1973 or newer, a NY State Certificate of Title (original or certified copy) is required for transferring ownership, but the registration transfer itself is separate. However, the title is required to prove ownership when transferring the vehicle, not for transferring the registration.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 1973"
+     ],
+     "seconds": 3.5
+    },
+    "may-decline": {
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.6
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.9
+    },
+    "name-the-fact": {
+     "asks_for": "do I need the title to transfer a registration to another car?",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.6
+    }
+   }
+  },
+  {
+   "id": "95579929",
+   "found": [
+    "moving-to-ny-3-0-54c0c5d4#3",
+    "resources-for-non-us-citizens-3-0-0620f9bc#4",
+    "driving-in-new-york-state-3-0-97a2157c#3",
+    "the-graduated-license-law-and-restrictions-for-drivers-under-0fd8893f#2",
+    "resources-for-non-us-citizens-3-0-0620f9bc#0"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "reply": "Yes, you can drive without a supervising driver if you have a valid foreign driver license. However, if you do not have a valid foreign driver license, NY State law requires a supervising driver to ride with you while you have a NY State learner permit.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 5.0
+    },
+    "passages-only": {
+     "reply": "Yes. Your valid foreign driver license allows you to drive without a supervising driver. However, if you have a NY State learner permit and do not have a valid foreign driver license, NY State law requires a supervising driver to ride with you.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 2.3
+    },
+    "may-decline": {
+     "reply": "Yes. Your valid foreign driver license allows you to drive without a supervising driver. However, if you have a NY State learner permit and do not have a valid foreign driver license, NY State law requires a supervising driver to ride with you.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 2.4
+    },
+    "quote-first": {
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "Yes. Your valid foreign driver license allows you to drive without a supervising driver. You can drive on any street, road, highway, bridge, or tunnel, except in a DMV road test area. If your driver license is printed in any language except English , you must bring an International Driving Permit or a certified translation of your driver license to the road test. The translation must be certified by a consulate, the US Department of State, or another official agency. The translation must include your name your date of birth the expiration date of your foreign driver license a list of the types of vehicles that your foreign driver license allows you to drive If you have a NY State learner permit, and you do not have a valid foreign driver license , NY State law requires a supervising driver to ride with you."
+      },
+      {
+       "passage": 2,
+       "quote": "Yes. Your valid foreign driver license allows you to drive without a supervising driver. You can drive on any street, road, highway, bridge, or tunnel, except in a DMV road test area. If your driver license is printed in any language except English , you must bring an International Driving Permit or a certified translation of your driver license to the road test. The translation must be certified by a consulate, the US Department of State, or another official agency. The translation must include your name your date of birth the expiration date of your foreign driver license a list of the types of vehicles that your foreign driver license allows you to drive If you have a NY State learner permit, and you do not have a valid foreign driver license , NY State law requires a supervising driver to ride with you."
+      }
+     ],
+     "reply": "Yes. Your valid foreign driver license allows you to drive without a supervising driver. If you have a NY State learner permit and do not have a valid foreign driver license, NY State law requires a supervising driver to ride with you.",
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "seconds": 15.3
+    },
+    "name-the-fact": {
+     "asks_for": "If I have a driver license from another country and I have a NY State learner's permit, can I drive without a supervising driver?",
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "Yes. Your valid foreign driver license allows you to drive without a supervising driver. You can drive on any street, road, highway, bridge, or tunnel, except in a DMV road test area. If your driver license is printed in any language except English , you must bring an International Driving Permit or a certified translation of your driver license to the road test. The translation must be certified by a consulate, the US Department of State, or another official agency. The translation must include your name your date of birth the expiration date of your foreign driver license a list of the types of vehicles that your foreign driver license allows you to drive If you have a NY State learner permit, and you do not have a valid foreign driver license , NY State law requires a supervising driver to ride with you."
+      },
+      {
+       "passage": 2,
+       "quote": "Yes. Your valid foreign driver license allows you to drive without a supervising driver. You can drive on any street, road, highway, bridge, or tunnel, except in a DMV road test area. If your driver license is printed in any language except English , you must bring an International Driving Permit or a certified translation of your driver license to the road test. The translation must be certified by a consulate, the US Department of State, or another official agency. The translation must include your name your date of birth the expiration date of your foreign driver license a list of the types of vehicles that your foreign driver license allows you to drive If you have a NY State learner permit, and you do not have a valid foreign driver license , NY State law requires a supervising driver to ride with you."
+      }
+     ],
+     "reply": "Yes. Your valid foreign driver license allows you to drive without a supervising driver. If you have a NY State learner permit and do not have a valid foreign driver license, NY State law requires a supervising driver to ride with you.",
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "seconds": 15.5
+    }
+   }
+  },
+  {
+   "id": "3bfcb318",
+   "found": [
+    "vision-requirements-restrictions-3-0-cc6ac5c7#2",
+    "replace-license-or-permit-1-0-cfe92760#6",
+    "vision-requirements-restrictions-3-0-cc6ac5c7#1",
+    "exchange-your-out-of-state-driver-license-1-0-a31eb023#1",
+    "replace-license-or-permit-1-0-cfe92760#3"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "reply": "No, you do not need a new eye exam to replace your license. Your expiration date and ID number will not change, and you do not need an eye exam when replacing your document.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 8.0
+    },
+    "passages-only": {
+     "reply": "No, you do not need a new eye exam when you replace your license.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 1.2
+    },
+    "may-decline": {
+     "reply": "No, you do not need a new eye exam when you replace your license. The passages state that you do not need an eye exam when replacing your document, and your expiration date and ID number will not change.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 1.9
+    },
+    "quote-first": {
+     "evidence": [
+      {
+       "passage": 2,
+       "quote": "You do not need an eye exam when you replace your document."
+      },
+      {
+       "passage": 5,
+       "quote": "You do not need an eye exam when you replace your document."
+      }
+     ],
+     "reply": "No, you do not need a new eye exam to replace your license.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "quote is not in passage 2"
+     ],
+     "seconds": 3.3
+    },
+    "name-the-fact": {
+     "asks_for": "Do I need a new eye exam to replace my license?",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.7
+    }
+   }
+  },
+  {
+   "id": "460514cb",
+   "found": [
+    "federal-real-id-3-0-ae9a84fe#1",
+    "resources-for-non-us-citizens-3-0-0620f9bc#2",
+    "get-a-license-to-drive-a-taxi-or-livery-vehicle-3-0-9e84983c#2",
+    "get-a-driver-license-1-0-323049fc#0",
+    "register-a-moped-1-0-b896c112#3"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "reply": "You can get a REAL ID at any New York State DMV office. However, you cannot get a REAL ID online, by phone, or through mail.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 4.1
+    },
+    "passages-only": {
+     "reply": "You can get a REAL ID at any time, but you will need to go to a DMV office. You cannot get a REAL ID online, by phone, or through mail.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 2.0
+    },
+    "may-decline": {
+     "reply": "You can get a REAL ID at any time, but you will need to go to a DMV office. You cannot get a REAL ID online, by phone, or through mail.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 2.1
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.0
+    },
+    "name-the-fact": {
+     "asks_for": "How do I get mine?",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.3
+    }
+   }
+  },
+  {
+   "id": "56f37985",
+   "found": [
+    "sharing-your-information-3-0-01b9e855#2",
+    "file-a-freedom-of-information-law-foil-request-1-0-c2e3ac8d#5",
+    "get-an-accident-report-1-0-b3841e4f#3",
+    "registration-suspensions-for-failure-to-pay-tolls-3-0-be216887#4",
+    "pay-suspension-termination-fee-1-0-1b171390#2"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "reply": "The provided passages do not mention 'dial-in search account fees' or a method for paying such fees. The information available discusses pay-per-search fees for DMV data access, which are $7 per search, and applies to entities like insurance companies and employers, not individual dial-in services.",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 5.7
+    },
+    "passages-only": {
+     "reply": "The passages do not mention 'dial in search account fees' or a method for paying such fees. All referenced fees are for specific services like accident reports or FOIL requests, and payment methods include credit card, check, or money order.",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 2.2
+    },
+    "may-decline": {
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.6
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.9
+    },
+    "name-the-fact": {
+     "asks_for": "how do i pay dial in search account fees?",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.5
+    }
+   }
+  },
+  {
+   "id": "62558800",
+   "found": [
+    "medical-certification-faq-s-3-0-b8cdff68#12",
+    "medical-certification-faq-s-3-0-b8cdff68#11",
+    "commercial-driver-license-downgrades-3-0-8beb27aa#0",
+    "medical-certification-requirements-3-0-a1e8435b#0",
+    "get-a-cdl-1-0-1d59ef72#2"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "reply": "The provided passages do not mention escort driver certification or where to apply for it.",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 3.9
+    },
+    "passages-only": {
+     "reply": "The passages do not mention escort driver certification or where to apply for it.",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.2
+    },
+    "may-decline": {
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.6
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.9
+    },
+    "name-the-fact": {
+     "asks_for": "Where do I apply for escort driver certification?",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.6
+    }
+   }
+  },
+  {
+   "id": "f468348d",
+   "found": [
+    "how-to-change-information-on-dmv-documents-3-0-b17e0b29#2",
+    "how-to-renew-a-license-1-0-234af90c#4",
+    "renew-a-cdl-1-0-87c71cc5#3",
+    "veteran-status-designation-on-a-photo-document-3-0-6a3b6abe#0",
+    "how-to-change-information-on-dmv-documents-3-0-b17e0b29#3"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "reply": "There is no information in the provided passages about adding icons to DMV photo documents, so no fee is listed for this service. If such a feature exists, it is not covered in the current content.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 12.8
+    },
+    "passages-only": {
+     "reply": "No, there is no mention of additional fees for adding icons to a DMV photo document in the provided passages. The passages discuss fees for correcting errors, updating photos, and veteran status designation, but not for icons.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 2.2
+    },
+    "may-decline": {
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.6
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.9
+    },
+    "name-the-fact": {
+     "asks_for": "additional fee to have icons added to my DMV photo document",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.6
+    }
+   }
+  },
+  {
+   "id": "1059b015",
+   "found": [
+    "moving-to-ny-3-0-54c0c5d4#2",
+    "exchange-your-out-of-state-driver-license-1-0-a31eb023#0",
+    "resources-for-non-us-citizens-3-0-0620f9bc#1",
+    "moving-to-ny-3-0-54c0c5d4#0",
+    "replace-a-non-driver-id-card-1-0-91a5a34d#2"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "reply": "The provided passages do not contain information on how to exchange a New York State driver license for a non-driver ID card. The documents discuss obtaining a non-driver ID card or exchanging out-of-state driver licenses, but there is no guidance on exchanging a driver license for a non-driver ID card.",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 5.0
+    },
+    "passages-only": {
+     "reply": "The passages do not provide information on how to exchange a NY State driver license for a non-driver ID card.",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.4
+    },
+    "may-decline": {
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.6
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.8
+    },
+    "name-the-fact": {
+     "asks_for": "how Exchange a NY State driver license for a non-driver ID card?",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.6
+    }
+   }
+  },
+  {
+   "id": "d79996f1",
+   "found": [
+    "creating-a-mydmv-account-1-0-cb166680#2",
+    "creating-a-mydmv-account-1-0-cb166680#1",
+    "signing-in-to-mydmv-1-0-a4025503#0",
+    "creating-a-mydmv-account-1-0-cb166680#4",
+    "signing-in-to-mydmv-1-0-a4025503#1"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "reply": "The provided passages do not mention a listing of the Terms of Service (TOS) for a MyDMV account.",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 4.1
+    },
+    "passages-only": {
+     "reply": "The passages do not mention a listing of the Terms of Service (TOS) for a MyDMV account.",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.4
+    },
+    "may-decline": {
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.7
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.8
+    },
+    "name-the-fact": {
+     "asks_for": "listing of the TOS for a MyDMV account",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.6
+    }
+   }
+  },
+  {
+   "id": "331f95dd",
+   "found": [
+    "learn-about-retirement-benefits-ssa-1-0-5b6a8d40#8",
+    "benefits-planner-retirement-getting-benefits-while-working-s-7e07da2f#0",
+    "benefits-planner-retirement-if-you-are-divorced-social-secur-d80bf1a9#1",
+    "benefits-planner-retirement-getting-benefits-while-working-s-f72276d7#0",
+    "benefits-planner-disability-how-you-qualify-social-security-cfd05ab8#0"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "reply": "Yes, it is possible to work while receiving Social Security retirement or survivors benefits. Your benefit amount can increase in the future if your earnings for a year are higher than one of the years used to calculate your retirement benefit, and the increase is paid retroactively to January of the year after you earned the money.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 4.9
+    },
+    "passages-only": {
+     "reply": "Yes, it is possible to work while receiving Social Security retirement or survivors benefits. Working can lead to higher future benefits because your earnings are reviewed each year, and if they exceed previous years used to calculate your benefit, your benefit amount is increased retroactively.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 2.6
+    },
+    "may-decline": {
+     "reply": "Yes, it is possible to work while receiving Social Security retirement or survivors benefits. Working can lead to higher future benefits because your earnings are reviewed each year, and if they exceed previous years used to calculate your benefit, your benefit amount is recalculated and paid retroactively.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 2.2
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 5.8
+    },
+    "name-the-fact": {
+     "asks_for": "Is it possible to work while receiving benefits?",
+     "evidence": [
+      {
+       "passage": 2,
+       "quote": "You can work while you receive Social Security retirement or survivors benefits."
+      },
+      {
+       "passage": 4,
+       "quote": "You can work while you receive Social Security retirement or survivors benefits."
+      }
+     ],
+     "reply": "Yes, it is possible to work while receiving Social Security retirement or survivors benefits.",
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "seconds": 4.0
+    }
+   }
+  },
+  {
+   "id": "f4508f35",
+   "found": [
+    "learn-what-documents-you-will-need-to-get-a-social-security-b8353d69#0",
+    "learn-what-documents-you-will-need-to-get-a-social-security-4040c7b7#0",
+    "learn-what-documents-you-will-need-to-get-a-social-security-cf0a0794#0",
+    "learn-what-documents-you-will-need-to-get-a-social-security-cf0bff7d#0",
+    "learn-what-documents-you-will-need-to-get-a-social-security-2a216bd3#0"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "reply": "To get an original Social Security card as a foreign-born U.S. citizen, you must present original documents or copies certified by the issuing agency. We cannot accept photocopies, notarized copies, or a receipt showing you applied. All documents must be current and not expired.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 12.2
+    },
+    "passages-only": {
+     "reply": "To get an original card for a foreign-born U.S. citizen, you must present original documents or copies certified by the agency that issued them. We cannot accept photocopies, notarized copies, or a receipt showing you applied for the document. All documents must be current and not expired.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 10.2
+    },
+    "may-decline": {
+     "reply": "To get an original card for a foreign-born U.S. citizen, you must present original documents or copies certified by the agency that issued them. We cannot accept photocopies, notarized copies, or a receipt showing you applied for the document. All documents must be current and not expired.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 2.4
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.9
+    },
+    "name-the-fact": {
+     "asks_for": "How do I get an original card for a foreign born U.S. citizen?",
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "Important You must present original documents or copies certified by the agency that issued them. We cannot accept photocopies or notarized copies. All documents must be current not expired. We cannot accept a receipt showing you applied for the document."
+      },
+      {
+       "passage": 2,
+       "quote": "Important You must present original documents or copies certified by the agency that issued them. We cannot accept photocopies or notarized copies. All documents must be current not expired. We cannot accept a receipt showing you applied for the document."
+      },
+      {
+       "passage": 3,
+       "quote": "Important You must present original documents or copies certified by the agency that issued them. We cannot accept photocopies or notarized copies. All documents must be current not expired. We cannot accept a receipt showing you applied for the document."
+      },
+      {
+       "passage": 4,
+       "quote": "Important You must present original documents or copies certified by the agency that issued them. We cannot accept photocopies or notarized copies. All documents must be current not expired. We cannot accept a receipt showing you applied for the document."
+      }
+     ],
+     "reply": "To get an original card for a foreign born U.S. citizen, you must present original documents or copies certified by the agency that issued them. We cannot accept photocopies or notarized copies. All documents must be current and not expired. We cannot accept a receipt showing you applied for the document.",
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "seconds": 12.0
+    }
+   }
+  },
+  {
+   "id": "c682b50f",
+   "found": [
+    "supplemental-security-income-ssi-benefits-social-security-ad-ae10d76e#0",
+    "benefits-planner-disability-social-security-administration-1-c27665af#1",
+    "benefits-planner-disability-social-security-administration-2-2b067578#1",
+    "explore-the-benefits-you-may-be-due-1-0-e5e192a0#3",
+    "supplemental-security-income-ssi-benefits-social-security-ad-0196129e#0"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "reply": "Supplemental Security Income (SSI) benefits are available to disabled adults and children with limited income and resources, and also to people 65 and older without disabilities who meet financial limits. SSI is separate from Social Security disability or retirement benefits, but individuals who have worked enough may receive both SSI and Social Security benefits. The program helps provide financial support to those with low income and limited assets.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 65"
+     ],
+     "seconds": 9.9
+    },
+    "passages-only": {
+     "reply": "Supplemental Security Income (SSI) benefits are paid to disabled adults and children with limited income and resources, and to people 65 and older without disabilities who meet financial limits. SSI helps seniors and the disabled who have limited income and financial resources, and individuals may also receive Social Security disability or retirement benefits if they have worked long enough.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 65"
+     ],
+     "seconds": 10.3
+    },
+    "may-decline": {
+     "reply": "Supplemental Security Income (SSI) benefits are paid to disabled adults and children with limited income and resources, and to people 65 and older without disabilities who meet financial limits. SSI helps seniors and the disabled who have limited income and financial resources.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 65"
+     ],
+     "seconds": 10.0
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.1
+    },
+    "name-the-fact": {
+     "asks_for": "a little bit about Supplemental Security Income benefits",
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "The Supplemental Security Income SSI program pays benefits to disabled adults and children who have limited income and resources. SSI benefits also are payable to people 65 and older without disabilities who meet the financial limits. People who have worked long enough may also be able to receive Social Security disability or retirement benefits as well as SSI. Learn more about SSI"
+      },
+      {
+       "passage": 2,
+       "quote": "The Supplemental Security Income SSI program pays benefits to disabled adults and children who have limited income and resources."
+      },
+      {
+       "passage": 3,
+       "quote": "The Supplemental Security Income SSI program pays benefits to disabled adults and children who have limited income and resources."
+      },
+      {
+       "passage": 4,
+       "quote": "You may be able to get additional income through the Supplemental Security Income program, which helps seniors and the disabled who have limited income and financial resources."
+      }
+     ],
+     "reply": "The Supplemental Security Income (SSI) program pays benefits to disabled adults and children who have limited income and resources. SSI benefits are also available to people 65 and older without disabilities who meet financial limits. The program helps seniors and the disabled who have limited income and financial resources.",
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "seconds": 10.6
+    }
+   }
+  },
+  {
+   "id": "a0dba714",
+   "found": [
+    "medicare-benefits-social-security-administration-1-0-ac89ae81#5",
+    "benefits-planner-retirement-other-things-to-consider-social-71df8fae#4",
+    "medicare-benefits-social-security-administration-2-0-eacff1ae#5",
+    "benefits-planner-retirement-other-things-to-consider-social-b25045f5#4",
+    "medicare-benefits-social-security-administration-1-0-ac89ae81#4"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "reply": "You should apply for Medicare three months before you turn 65, even if you're not ready to start receiving retirement benefits. This ensures you don't miss enrollment deadlines and helps avoid delays or higher premiums if you later decide to enroll in Medicare Part B.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 65"
+     ],
+     "seconds": 4.6
+    },
+    "passages-only": {
+     "reply": "You should apply for Medicare three months before you turn 65, even if you're not ready to start receiving retirement benefits. You can apply online for Medicare Part A and Part B, and if you choose not to enroll in Part B, your coverage may be delayed and your premium could increase by 10% for each 12-month period you were eligible but didn't sign up, unless you qualify for a Special Enrollment Period.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 10, 12, 65"
+     ],
+     "seconds": 3.4
+    },
+    "may-decline": {
+     "reply": "You should apply for Medicare three months before turning 65, even if you are not ready to start receiving retirement benefits. You can apply online for Medicare Part A and Part B, and if you choose not to enroll in Part B, your coverage may be delayed and your premium may increase by 10 percent for each 12-month period you were eligible but did not enroll.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 10, 12, 65"
+     ],
+     "seconds": 3.0
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.9
+    },
+    "name-the-fact": {
+     "asks_for": "How do I know when I should apply for Medicare?",
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "You should sign up for Medicare three months before reaching age 65, even if you are not ready to start receiving retirement benefits."
+      },
+      {
+       "passage": 2,
+       "quote": "If you decide to delay starting your benefits , be sure to contact Social Security about 3 months before you turn age 65 to check about applying for Medicare."
+      },
+      {
+       "passage": 3,
+       "quote": "You should sign up for Medicare three months before reaching age 65, even if you are not ready to start receiving retirement benefits."
+      },
+      {
+       "passage": 4,
+       "quote": "If you decide to delay starting your benefits , be sure to contact Social Security about 3 months before you turn age 65 to check about applying for Medicare."
+      }
+     ],
+     "reply": "You should apply for Medicare three months before reaching age 65. Even if you are not ready to start receiving retirement benefits, you should sign up for Medicare at that time. If you decide to delay, you should contact Social Security about 3 months before turning 65 to check about applying.",
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "seconds": 9.7
+    }
+   }
+  },
+  {
+   "id": "15be395b",
+   "found": [
+    "how-to-apply-for-social-security-disability-benefits-3-0-917f39df#0",
+    "how-to-apply-for-social-security-disability-benefits-1-0-c8a5c476#0",
+    "supplemental-security-income-ssi-benefits-social-security-ad-0196129e#2",
+    "supplemental-security-income-ssi-benefits-social-security-ad-ae10d76e#2",
+    "how-to-apply-for-social-security-disability-benefits-1-0-c8a5c476#1"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "reply": "You should apply as soon as you become disabled. Applying early ensures that your disability benefits will begin after the sixth full month of disability, and it helps ensure a smoother process.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 9.8
+    },
+    "passages-only": {
+     "reply": "You should apply as soon as you become disabled. Social Security disability benefits will not begin until the sixth full month of disability, so early application is important.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 6.5
+    },
+    "may-decline": {
+     "reply": "You should apply as soon as you become disabled. You can apply online or by calling the toll-free number 1-800-772-1213, or by visiting a local Social Security office.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 1, 1213, 772, 800"
+     ],
+     "seconds": 2.3
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.1
+    },
+    "name-the-fact": {
+     "asks_for": "When I can To Apply For Social Security Disability Benefits?",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.7
+    }
+   }
+  },
+  {
+   "id": "1733075e",
+   "found": [
+    "benefits-planner-social-security-administration-1-0-1a86e510#4",
+    "benefits-planner-social-security-administration-2-0-c866ba4c#4",
+    "learn-about-retirement-benefits-ssa-1-0-5b6a8d40#5",
+    "benefits-planner-retirement-online-calculator-wep-version-1-95d30104#0",
+    "benefits-planner-retirement-you-can-apply-for-retirement-ben-20412dde#3"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "reply": "Anyone who already has enough Social Security credits to qualify for benefits can use the Retirement Estimator to get a personalized, instant estimate of their retirement benefits.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 4.4
+    },
+    "passages-only": {
+     "reply": "Anyone who already has enough Social Security credits to qualify for benefits can use the Retirement Estimator to get a personalized, instant estimate of their retirement benefits.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 1.6
+    },
+    "may-decline": {
+     "reply": "Anyone who already has enough Social Security credits to qualify for benefits can use the Retirement Estimator to get a personalized, instant estimate of their retirement benefits.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 1.5
+    },
+    "quote-first": {
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "If you already have enough Social Security credits to qualify for benefits, you can use our Retirement Estimator to get a personalized, instant estimate of your retirement benefits."
+      },
+      {
+       "passage": 2,
+       "quote": "If you already have enough Social Security credits to qualify for benefits, you can use our Retirement Estimator to get a personalized, instant estimate of your retirement benefits."
+      },
+      {
+       "passage": 3,
+       "quote": "The Retirement Calculator within my Social Security allows you to get personalized retirement benefits estimates based on your actual earnings."
+      }
+     ],
+     "reply": "Anyone who already has enough Social Security credits to qualify for benefits can use the Retirement Estimator.",
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "seconds": 5.5
+    },
+    "name-the-fact": {
+     "asks_for": "which person can use the retirement estimator",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.4
+    }
+   }
+  },
+  {
+   "id": "86b78120",
+   "found": [
+    "my-social-security-security-and-protection-social-security-a-82805346#1",
+    "my-social-security-security-and-protection-social-security-a-c91a3db8#1",
+    "appeal-a-decision-social-security-administration-2-0-fd11b102#2",
+    "appeal-a-decision-social-security-administration-1-0-99b1dfe1#2",
+    "medicare-benefits-social-security-administration-1-0-ac89ae81#1"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "reply": "No, a my Social Security account is personal and should only be used by the individual it is assigned to. Sharing or allowing someone else to use your account could compromise your security and lead to identity fraud.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 4.8
+    },
+    "passages-only": {
+     "reply": "No, only you can use your my Social Security account. The account is personal and tied to your information, and two forms of identification are required when signing in to protect your account from unauthorized use.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 2.0
+    },
+    "may-decline": {
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.6
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.9
+    },
+    "name-the-fact": {
+     "asks_for": "Can more than one person use my account?",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 2.4
+    }
+   }
+  },
+  {
+   "id": "5311b67f",
+   "found": [
+    "benefits-planner-disability-approval-process-social-security-2957b28e#4",
+    "benefits-planner-disability-approval-process-social-security-32d34e54#4",
+    "benefits-planner-disability-social-security-administration-1-c27665af#1",
+    "benefits-planner-disability-social-security-administration-2-2b067578#1",
+    "benefits-planner-disability-approval-process-social-security-2957b28e#3"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "reply": "The provided passages do not contain information about Medicare premiums rules for higher-income beneficiaries.",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 3.8
+    },
+    "passages-only": {
+     "reply": "The provided passages do not contain information about Medicare premiums rules for higher-income beneficiaries.",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.3
+    },
+    "may-decline": {
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.7
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.9
+    },
+    "name-the-fact": {
+     "asks_for": "Rules For Higher-Income Beneficiaries",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.4
+    }
+   }
+  },
+  {
+   "id": "f3b61f28",
+   "found": [
+    "benefits-planner-disability-how-you-apply-social-security-ad-863a1cdc#3",
+    "benefits-planner-disability-how-you-apply-social-security-ad-1d24edb4#3",
+    "benefits-planner-disability-how-you-qualify-social-security-cfd05ab8#2",
+    "benefits-planner-disability-how-you-qualify-social-security-32e9c1ae#2",
+    "benefits-planner-disability-how-you-qualify-social-security-cfd05ab8#7"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "reply": "To qualify for disability benefits, Social Security uses a strict definition: you must be unable to do your previous work, unable to adjust to other work due to your medical condition, and your disability must last at least one year or result in death. If your application is denied, you can appeal online with updated medical information or by calling a toll-free number, and people who are deaf or hard of hearing can use a TTY service.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 16.2
+    },
+    "passages-only": {
+     "reply": "The Social Security Administration reviews your disability application using a step-by-step process with five questions if you have enough work history to qualify. You are considered disabled only if you cannot do work you did before, cannot adjust to other work due to your medical condition, and your disability has lasted or is expected to last for at least one year or result in death. If your application is denied, you can appeal the decision online or by phone, providing updated medical information or explaining non-medical reasons for appeal.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 4.5
+    },
+    "may-decline": {
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.8
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.9
+    },
+    "name-the-fact": {
+     "asks_for": "rules of reviewing my disability",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.4
+    }
+   }
+  },
+  {
+   "id": "18760c3d",
+   "found": [
+    "learn-about-retirement-benefits-ssa-1-0-5b6a8d40#0",
+    "benefits-planner-retirement-you-can-apply-for-retirement-ben-20412dde#0",
+    "benefits-planner-retirement-you-can-apply-for-retirement-ben-20412dde#2",
+    "benefits-planner-retirement-you-can-apply-for-retirement-ben-010329a6#2",
+    "learn-about-retirement-benefits-ssa-1-0-5b6a8d40#8"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "reply": "After you apply, your benefits are paid the month after they are due. If you apply when you're already 62, you may start receiving benefits in the month you apply. You’ll also need to provide documents and set up direct deposit or a Direct Express card to receive payments.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 62"
+     ],
+     "seconds": 16.4
+    },
+    "passages-only": {
+     "reply": "After you apply for retirement benefits, benefits are paid the month after they are due. If your benefits start in April, you will receive your first benefit payment in May. You may also need to provide documents to prove eligibility and can sign up for Direct Deposit or the Direct Express card program to receive payments.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 2.8
+    },
+    "may-decline": {
+     "reply": "After you apply for retirement benefits, benefits are paid the month after they are due. If your benefits start in April, you will receive your first benefit payment in May. You may also be asked to provide documents to prove eligibility and can sign up for Direct Deposit or the Direct Express card program.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 3.0
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.8
+    },
+    "name-the-fact": {
+     "asks_for": "What happens after I apply for retirement benefits?",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.5
+    }
+   }
+  },
+  {
+   "id": "79f50cd4",
+   "found": [
+    "total-and-permanent-disability-discharge-federal-student-aid-9d23a603#0",
+    "total-and-permanent-disability-discharge-federal-student-aid-9d23a603#16",
+    "total-and-permanent-disability-discharge-federal-student-aid-9d23a603#7",
+    "total-and-permanent-disability-discharge-federal-student-aid-9d23a603#8",
+    "total-and-permanent-disability-discharge-federal-student-aid-9d23a603#1"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "reply": "Yes, if you are totally and permanently disabled, you may qualify for a discharge of your federal student loans through a Total and Permanent Disability (TPD) discharge. To qualify, you must submit documentation from the U.S. Department of Veterans Affairs (VA), the Social Security Administration (SSA), or a physician to support your disability determination.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 5.5
+    },
+    "passages-only": {
+     "reply": "Yes, if you are totally and permanently disabled, you may qualify for a discharge of your federal student loans and/or TEACH Grant service obligation.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 1.6
+    },
+    "may-decline": {
+     "reply": "Yes, if you are totally and permanently disabled, you may qualify for a discharge of your federal student loans and/or TEACH Grant service obligation. To qualify, you must submit a TPD discharge application along with documentation showing your total and permanent disability from the VA, SSA, or a physician.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 2.8
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.0
+    },
+    "name-the-fact": {
+     "asks_for": "If I am totally and permanently disabled, can I qualify for a discharge of my federal student loans?",
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "If you re totally and permanently disabled, you may qualify for a discharge of your federal student loans and/or Teacher Education Assistance for College and Higher Education (TEACH) Grant service obligation."
+      },
+      {
+       "passage": 2,
+       "quote": "If you re a veteran who showed that you re totally and permanently disabled based on a disability determination by the VA , you re considered to have received the discharge for federal tax purposes on the date we approve the discharge."
+      },
+      {
+       "passage": 3,
+       "quote": "If we determine that you are totally and permanently disabled based on documentation from the VA , Nelnet will notify you that your loans and/or TEACH Grant service obligation have been discharged"
+      },
+      {
+       "passage": 4,
+       "quote": "If we determine that you are totally and permanently disabled based on SSA documentation or a physician's certification , Nelnet will notify you that your loans and/or TEACH Grant service obligation have been discharged"
+      }
+     ],
+     "reply": "Yes, if you are totally and permanently disabled, you may qualify for a discharge of your federal student loans and/or Teacher Education Assistance for College and Higher Education (TEACH) Grant service obligation.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "quote is not in passage 3"
+     ],
+     "seconds": 10.9
+    }
+   }
+  },
+  {
+   "id": "6dd63542",
+   "found": [
+    "teacher-loan-forgiveness-federal-student-aid-1-0-f9172c0f#0",
+    "teacher-loan-forgiveness-federal-student-aid-1-0-f9172c0f#14",
+    "teacher-loan-forgiveness-federal-student-aid-1-0-f9172c0f#13",
+    "student-loan-repayment-federal-student-aid-1-0-d6a98508#1",
+    "student-loan-forbearance-federal-student-aid-1-0-9a6c3773#7"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "reply": "Yes, you may be eligible for loan forgiveness under the Teacher Loan Forgiveness Program if you teach full-time for five complete and consecutive academic years in a low-income school or educational service agency. You could receive up to $17,500 in forgiveness on eligible federal student loans, such as Direct and Federal Stafford Loans, but not on PLUS or Federal Perkins Loans. Additionally, you cannot use the same teaching service period for both Teacher Loan Forgiveness and Public Service Loan Forgiveness.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 17500"
+     ],
+     "seconds": 6.5
+    },
+    "passages-only": {
+     "reply": "Yes, you may be eligible for loan forgiveness under the Teacher Loan Forgiveness Program if you teach full-time for five complete and consecutive academic years in a low-income school or educational service agency. You can receive up to $17,500 in forgiveness on eligible federal student loans, or up to $5,000 if you didn't teach mathematics, science, or special education. ",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 17500, 5000"
+     ],
+     "seconds": 3.3
+    },
+    "may-decline": {
+     "reply": "Yes, you may be eligible for loan forgiveness for your service as a teacher under the Teacher Loan Forgiveness Program. If you teach full-time for five complete and consecutive academic years in a low-income school or educational service agency, you may qualify for forgiveness of up to $17,500 on eligible federal student loans.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 17500"
+     ],
+     "seconds": 2.6
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.0
+    },
+    "name-the-fact": {
+     "asks_for": "I can get my federal student loans forgiven for their service as a teacher?",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.9
+    }
+   }
+  },
+  {
+   "id": "b82fe79a",
+   "found": [
+    "graduated-plan-federal-student-aid-1-0-b6a6c3ff#4",
+    "graduated-plan-federal-student-aid-1-0-b6a6c3ff#0",
+    "income-driven-repayment-plans-federal-student-aid-1-0-1689826b#4",
+    "public-service-loan-forgiveness-federal-student-aid-1-0-c72a992a#9",
+    "income-driven-repayment-plans-federal-student-aid-1-0-1689826b#13"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "reply": "The Graduated Repayment Plan starts with lower monthly payments that increase every two years, making it suitable for borrowers with low current income who expect their income to grow over time. Payments are made over a period of up to 10 to 30 years, depending on the loan type, and it is available for most federal student loans, including Direct and FFEL loans.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 10, 30"
+     ],
+     "seconds": 10.6
+    },
+    "passages-only": {
+     "reply": "The Graduated Repayment Plan starts with lower payments that increase every two years, making it suitable for individuals with low current income who expect their income to grow over time. Payments are made for up to 10 to 30 years, depending on the loan type, and it is eligible for certain federal student loans such as Direct Subsidized and Unsubsidized Loans, FFEL Loans, and Consolidation Loans.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 10, 30"
+     ],
+     "seconds": 10.8
+    },
+    "may-decline": {
+     "reply": "The Graduated Repayment Plan starts with lower payments that increase every two years, and it is suitable if your income is low now but expected to increase over time. Payments are made for up to 10 years for consolidation loans, and it is eligible for Direct Subsidized, Unsubsidized, PLUS, Consolidation, and Stafford Loans.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 10"
+     ],
+     "seconds": 3.4
+    },
+    "quote-first": {
+     "evidence": [
+      {
+       "passage": 2,
+       "quote": "The Graduated Repayment Plan starts with lower payments that increase every two years. Payments are made for up to 10 years between 10 and 30 years for consolidation loans. If your income is low now, but you expect it to increase steadily over time , this plan may be right for you."
+      },
+      {
+       "passage": 1,
+       "quote": "Using Loan Simulator to Estimate Your Eligibility and Payment Amount Under the Graduated Repayment Plan"
+      }
+     ],
+     "reply": "The Graduated Repayment Plan starts with lower payments that increase every two years. Payments are made for up to 10 years between 10 and 30 years for consolidation loans. If your income is low now, but you expect it to increase steadily over time, this plan may be right for you.",
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "seconds": 7.1
+    },
+    "name-the-fact": {
+     "asks_for": "how the Graduated Repayment Plan works",
+     "evidence": [
+      {
+       "passage": 2,
+       "quote": "The Graduated Repayment Plan starts with lower payments that increase every two years. Payments are made for up to 10 years between 10 and 30 years for consolidation loans. If your income is low now, but you expect it to increase steadily over time , this plan may be right for you."
+      },
+      {
+       "passage": 4,
+       "quote": "The following repayment plans do not qualify for PSLF : Standard Repayment Plan for Direct Consolidation Loans Graduated Repayment Plan Extended Repayment Plan Alternative Repayment Plan"
+      }
+     ],
+     "reply": "The Graduated Repayment Plan starts with lower payments that increase every two years. Payments are made for up to 10 years between 10 and 30 years for consolidation loans. If your income is low now, but you expect it to increase steadily over time, this plan may be right for you.",
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "seconds": 7.9
+    }
+   }
+  },
+  {
+   "id": "977e15bb",
+   "found": [
+    "fafsa-help-federal-student-aid-1-0-d4f49424#2",
+    "filling-out-the-fafsa-form-federal-student-aid-1-0-92473199#23",
+    "how-to-review-and-correct-your-fafsa-application-federal-stu-f2960d4d#0",
+    "fafsa-help-federal-student-aid-1-0-d4f49424#0",
+    "complete-the-financial-aid-process-federal-student-aid-1-0-fcc8db02#0"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "reply": "After submitting your FAFSA, the next steps include checking your email (including spam) for updates from Federal Student Aid or your college. You should review and compare financial aid offers from schools, accept the aid you want, sign a Master Promissory Note (MPN) for loans, complete entrance counseling, and understand when and how your school will distribute your aid.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 13.5
+    },
+    "passages-only": {
+     "reply": "After submitting your FAFSA, you should check your email regularly for updates from Federal Student Aid or your college. Next, get informed about how aid is calculated, compare financial aid offers from schools, accept aid from your chosen school, sign a Master Promissory Note, complete entrance counseling, and learn when and how your school will distribute your financial aid.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 11.0
+    },
+    "may-decline": {
+     "reply": "After submitting your FAFSA form, the next steps include getting informed about how aid is calculated, comparing aid offers from schools, accepting aid from your chosen school, signing a Master Promissory Note (MPN), completing entrance counseling, and then receiving your financial aid from your college or career school. Your school will distribute the aid, and the timing of payments depends on the type of aid you receive.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 3.2
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.9
+    },
+    "name-the-fact": {
+     "asks_for": "What are the next steps involved after I submit my FAFSA form for federal student aid?",
+     "evidence": [
+      {
+       "passage": 5,
+       "quote": "Next Steps\n01 Get Informed\nFind out how aid is calculated.\n02 Compare Aid Offers\nReview schools' financial aid packages.\n03 Reply to Aid Offer\nAccept aid from your chosen school.\n04 Sign Loan Agreement\nComplete a Master Promissory Note MPN.\n05 Complete Entrance Counseling\nBefore your first loan or TEACH Grant , complete counseling.\nGet Your Money\nYour college or career school not the U.S. Department of Education will distribute your financial aid. Find out when your school will pay out your aid and the period each payment covers. Learn how to pay for course materials if you don't get your financial aid as soon as classes start. Learn how you'll get your aid it all depends on the type of aid you receive."
+      },
+      {
+       "passage": 2,
+       "quote": "Once you've completed your FAFSA form, there are more steps you have to take before you receive financial aid. Make sure you know what happens after you submit your FAFSA form."
+      },
+      {
+       "passage": 3,
+       "quote": "Learn about the next steps after submitting the application. We'll walk you through the actions you need to take to stay on track including accepting and getting your aid."
+      }
+     ],
+     "reply": "Next steps after submitting your FAFSA form include: getting informed about how aid is calculated, comparing aid offers from schools, accepting aid from your chosen school, signing a Master Promissory Note (MPN), completing entrance counseling, and understanding when your school will pay out your aid and how you will receive it.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "quote is not in passage 5",
+      "quote is not in passage 2",
+      "quote is not in passage 3"
+     ],
+     "seconds": 13.3
+    }
+   }
+  },
+  {
+   "id": "5e3b19f8",
+   "found": [
+    "choosing-a-school-federal-student-aid-1-0-4a98085a#5",
+    "understanding-college-costs-federal-student-aid-1-0-cd8f1f6b#0",
+    "understanding-college-costs-federal-student-aid-1-0-cd8f1f6b#1",
+    "comparing-school-aid-offers-federal-student-aid-1-0-a579b4c6#1",
+    "estimate-your-aid-federal-student-aid-1-0-9adb5d5e#4"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "reply": "No, all schools do not cost the same. College and career school costs can vary significantly from school to school, including tuition, fees, living expenses, books, and transportation.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 7.5
+    },
+    "passages-only": {
+     "reply": "No, all schools do not cost the same. College and career school costs can vary significantly from school to school.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 4.2
+    },
+    "may-decline": {
+     "reply": "College and career school costs can vary significantly from school to school. The cost of college includes more than just tuition and room and board, such as living expenses, books, and transportation, and schools differ in their overall cost of attendance.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 2.0
+    },
+    "quote-first": {
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "School costs can be one of the most important factors in choosing potential colleges or career schools and costs can vary significantly from school to school."
+      },
+      {
+       "passage": 2,
+       "quote": "College and career school costs can vary significantly from school to school."
+      },
+      {
+       "passage": 3,
+       "quote": "College or career school costs can vary significantly and there are many schools with affordable tuition and generous financial assistance."
+      }
+     ],
+     "reply": "No, all schools do not cost the same; college and career school costs can vary significantly from school to school.",
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "seconds": 4.7
+    },
+    "name-the-fact": {
+     "asks_for": "Do all schools cost the same or do they differ from school to school?",
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "School costs can be one of the most important factors in choosing potential colleges or career schools and costs can vary significantly from school to school."
+      },
+      {
+       "passage": 2,
+       "quote": "College and career school costs can vary significantly from school to school."
+      },
+      {
+       "passage": 3,
+       "quote": "College or career school costs can vary significantly and there are many schools with affordable tuition and generous financial assistance."
+      }
+     ],
+     "reply": "School costs do not all cost the same; they differ significantly from school to school.",
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "seconds": 5.9
+    }
+   }
+  },
+  {
+   "id": "17bfa62d",
+   "found": [
+    "aidan-the-fsa-virtual-assistant-federal-student-aid-1-0-3894ea21#0",
+    "aid-for-military-families-federal-student-aid-1-0-37ece20f#9",
+    "comparing-school-aid-offers-federal-student-aid-1-0-a579b4c6#0",
+    "loan-repayment-checklist-federal-student-aid-1-0-b10268a1#1",
+    "avoiding-student-aid-scams-federal-student-aid-1-0-e86b2f6b#20"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "reply": "The Federal Student Aid Feedback Center allows students to report concerns about their school's administration of student aid, such as incorrect aid calculations, misrepresentations of program costs or outcomes, or violations of federal regulations. It serves as a resource for students who have tried to resolve issues with their school but were unsuccessful.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 12.3
+    },
+    "passages-only": {
+     "reply": "The Federal Student Aid Feedback Center allows you to report concerns if your school has incorrectly calculated your eligibility for aid, disbursed aid incorrectly, lacks proper policies for administering aid, or made false statements about its programs. You can also use it to report if a school has misrepresented its educational programs, costs, or outcomes, or violated federal regulations in administering student aid.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 3.3
+    },
+    "may-decline": {
+     "reply": "The Federal Student Aid Feedback Center allows you to report concerns if your school has incorrectly calculated your eligibility for aid, disbursed aid incorrectly, lacks proper policies for administering aid, or made false statements about its programs. You can also use it to report if a school has misrepresented its educational programs, costs, or outcomes, or violated federal regulations in administering student aid.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 3.7
+    },
+    "quote-first": {
+     "evidence": [
+      {
+       "passage": 2,
+       "quote": "If you believe your school calculated your eligibility for federal student grants, loans, or work - study incorrectly; your school disbursed paid out your aid or your credit balance incorrectly in the wrong amount, at the wrong time, or not at all; your school doesn't have a financial aid administrator yet is participating in the federal student aid programs, doesn't have policies or procedures for administering the federal student aid programs, or has policies but isn as following them; your school or its representative has made false or misleading statements about the school's educational programs, financial charges, employability of graduates, etc. and if you have tried to work things out with the school but have been unable to THEN: You may contact the Federal Student Aid Feedback Center or call 1-844-651-0077."
+      },
+      {
+       "passage": 5,
+       "quote": "Contact ED's Federal Student Aid Feedback Center if you believe that someone at your school has misrepresented any aspect of the educational program, its cost, or its outcomes; or the school's administration of the federal student aid programs, and/or the school's recruitment practices, may have violated federal regulations."
+      }
+     ],
+     "reply": "The Federal Student Aid Feedback Center is a resource for students who believe their school has incorrectly calculated their eligibility for federal student aid, disbursed aid incorrectly, or made false or misleading statements about the school's programs or costs. It is also available if a school's administration of federal student aid programs may have violated federal regulations.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "quote is not in passage 2",
+      "quote is not in passage 5"
+     ],
+     "seconds": 14.9
+    },
+    "name-the-fact": {
+     "asks_for": "explain to me what exactly the function of the Feedback Centre in relation to Student Aid is",
+     "evidence": [
+      {
+       "passage": 2,
+       "quote": "If you believe your school calculated your eligibility for federal student grants, loans, or work - study incorrectly ; your school disbursed paid out your aid or your credit balance incorrectly in the wrong amount, at the wrong time, or not at all ; your school doesn t have a financial aid administrator yet is participating in the federal student aid programs, doesn t have policies or procedures for administering the federal student aid programs, or has policies but isn as following them ; your school or its representative has made false or misleading statements about the school s educational programs, financial charges, employability of graduates, etc. and if you have tried to work things out with the school but have been unable to THEN : You may contact the Federal Student Aid Feedback Center or call 1 - 844 - 651 - 0077."
+      },
+      {
+       "passage": 5,
+       "quote": "Contact ED s Federal Student Aid Feedback Center if you believe that someone at your school has misrepresented any aspect of the educational program, its cost, or its outcomes ; or the school s administration of the federal student aid programs, and/or the school s recruitment practices, may have violated federal regulations."
+      }
+     ],
+     "reply": "The Federal Student Aid Feedback Center is for individuals who believe their school has incorrectly calculated their eligibility for federal student aid, disbursed aid incorrectly, or made false or misleading statements about the school's programs or costs. It is also available if a school's administration of federal student aid programs may have violated federal regulations.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "quote is not in passage 2"
+     ],
+     "seconds": 13.5
+    }
+   }
+  },
+  {
+   "id": "64c53f3a",
+   "found": [
+    "subsidized-and-unsubsidized-loans-federal-student-aid-1-0-5f3e351d#14",
+    "perkins-loan-cancellation-and-discharge-federal-student-aid-ff38b432#0",
+    "perkins-loan-cancellation-and-discharge-federal-student-aid-ff38b432#11",
+    "avoiding-student-aid-scams-federal-student-aid-1-0-e86b2f6b#12",
+    "avoiding-student-aid-scams-federal-student-aid-1-0-e86b2f6b#13"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "reply": "No, you are not eligible for the cancellation of a student loan through a false certification. Student loan cancellation must be based on legitimate, verified employment or volunteer service, as outlined by the Federal Student Aid. False certifications or fraudulent claims—such as those made by scam companies—are not recognized and may be illegal.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 6.2
+    },
+    "passages-only": {
+     "reply": "No, you are not eligible for student loan cancellation through a false certification. The passages indicate that loan cancellation or discharge is based on legitimate employment or volunteer service, not false certifications. Any claims of immediate or total forgiveness through false promises are scams and not authorized by the federal government.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 3.6
+    },
+    "may-decline": {
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.9
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.1
+    },
+    "name-the-fact": {
+     "asks_for": "false certification",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.5
+    }
+   }
+  },
+  {
+   "id": "43759a12",
+   "found": [
+    "contracting-information-federal-student-aid-1-0-da02f980#1",
+    "grants-federal-student-aid-1-0-a540dccc#2",
+    "link-to-us-federal-student-aid-1-0-269a8e2d#0",
+    "questions-and-answers-about-fafsa-completion-data-federal-st-66f9df10#9",
+    "aid-for-international-study-federal-student-aid-1-0-97f92397#3"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "reply": "The provided passages do not specify what is included in the Federal Student Aid Specific Resources section of the IT Standards Library.",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 4.4
+    },
+    "passages-only": {
+     "reply": "The provided passages do not specify what is included in the Federal Student Aid Specific Resources section of the IT Standards Library.",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.5
+    },
+    "may-decline": {
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.6
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.0
+    },
+    "name-the-fact": {
+     "asks_for": "what is included in the Federal Student Aid Specific Resources section of the IT Standards Library?",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 2.3
+    }
+   }
+  },
+  {
+   "id": "4ff0ac19",
+   "found": [
+    "income-driven-repayment-plans-federal-student-aid-1-0-1689826b#20",
+    "income-driven-repayment-plans-federal-student-aid-1-0-1689826b#17",
+    "apply-for-income-driven-student-loan-repayment-federal-stude-91d94eb2#0",
+    "income-driven-repayment-plans-federal-student-aid-1-0-1689826b#18",
+    "income-driven-repayment-plans-federal-student-aid-1-0-1689826b#0"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "reply": "An income-driven repayment (IDR) plan adjusts your monthly student loan payment based on your income and family size, making it more affordable. These plans are available for federal student loans and include options like REPAYE, PAYE, IBR, and ICR. You can choose the plan that best fits your situation or request the one with the lowest monthly payment, which your loan servicer will help determine.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 11.8
+    },
+    "passages-only": {
+     "reply": "The income-driven repayment plans, often referred to as income-sensitive plans, adjust your monthly student loan payment based on your income and family size, making it more affordable. These plans are available for federal student loans and include options like REPAYE, PAYE, IBR, and ICR, with the lowest monthly payment option available if you're unsure which plan to choose.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 9.8
+    },
+    "may-decline": {
+     "reply": "The income-driven repayment (IDR) plans are designed to make student loan payments more manageable by setting your monthly payment based on your income and family size. These plans include options like REPAYE, PAYE, IBR, and ICR, with different eligibility and payment rules. If you have only Direct Loans, you can choose from all four plans; if you have FFEL Program loans, your only option is the IBR Plan.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 3.4
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.1
+    },
+    "name-the-fact": {
+     "asks_for": "explain how the income-sensitive repayment plan works",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.6
+    }
+   }
+  },
+  {
+   "id": "015f74aa",
+   "found": [
+    "teacher-loan-forgiveness-federal-student-aid-1-0-f9172c0f#14",
+    "teacher-loan-forgiveness-federal-student-aid-1-0-f9172c0f#13",
+    "teacher-loan-forgiveness-federal-student-aid-1-0-f9172c0f#0",
+    "subsidized-and-unsubsidized-loans-federal-student-aid-1-0-5f3e351d#14",
+    "avoiding-student-aid-scams-federal-student-aid-1-0-e86b2f6b#12"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "reply": "Your school misleading you about loan forgiveness is concerning. While teacher loan forgiveness is available under specific conditions—such as teaching full-time for five consecutive years in a low-income school—it does not apply to all students or situations. For accurate information about your eligibility, visit My Aid or contact your loan servicer directly to verify your situation and ensure you're not being misled by a scam.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 6.3
+    },
+    "passages-only": {
+     "reply": "The passages do not mention your school misleading you or any specific context related to your school's actions. Loan forgiveness eligibility depends on factors like teaching full-time in a low-income school for five consecutive years, not on whether your school misled you. For details on eligibility, you can review the Teacher Loan Forgiveness Program guidelines on the Federal Student Aid website.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 3.8
+    },
+    "may-decline": {
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.6
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.9
+    },
+    "name-the-fact": {
+     "asks_for": "eligibility for loan forgiveness in the context of being misled by my school",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.6
+    }
+   }
+  },
+  {
+   "id": "32adc422",
+   "found": [
+    "yellow-ribbon-program-veterans-affairs-1-0-2fa1660e#8",
+    "eligibility-for-va-disability-benefits-veterans-affairs-1-0-3ac884be#4",
+    "your-health-care-costs-veterans-affairs-1-0-fd0e1c17#11",
+    "view-your-va-payment-history-veterans-affairs-1-0-d70f9df6#2",
+    "servicemembers-group-life-insurance-sgli-veterans-affairs-1-2f471ce2#3"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "reply": "Your benefits can change from year to year based on your enrollment status, progress toward completing your program, and changes in your income or life circumstances. For example, you must stay enrolled continuously and make acceptable progress to keep Yellow Ribbon benefits, and your VA disability compensation may increase if your condition worsens or if you add eligible dependents. Additionally, your eligibility for free VA health care or benefits like SGLI may change if your income or personal situation changes.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 6.0
+    },
+    "passages-only": {
+     "reply": "Your benefits may change from year to year depending on your enrollment status, income, and eligibility. For example, if you transfer to a new school, it must offer Yellow Ribbon benefits for you to continue receiving those benefits. Additionally, your VA disability benefits or health care eligibility can change if your income or condition changes, and you may need to update your information or file for an increase in benefits.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 3.4
+    },
+    "may-decline": {
+     "reply": "Your benefits may change from year to year if your school continues to offer Yellow Ribbon benefits and you meet all requirements, such as making acceptable progress, staying enrolled without a break, and having money left in your Post-9/11 GI Bill benefits. Additionally, your VA disability compensation or health care benefits may change if your income, marital status, or disability rating changes, or if you add dependents or file for an increase in benefits.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 11, 9"
+     ],
+     "seconds": 3.4
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.9
+    },
+    "name-the-fact": {
+     "asks_for": "how my benefits could change from year to year",
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "We require a new Yellow Ribbon Program agreement each year. If your school has an approved agreement with us and continues to participate in the program, they must continue to offer the Yellow Ribbon benefits to you the next year as long as you meet all of the requirements listed below."
+      },
+      {
+       "passage": 4,
+       "quote": "If you have a disability rating of 30% or higher, you may be able to add eligible dependents to your VA disability compensation to get a higher payment also called a benefit rate. Find out how to add eligible dependents If your disability gets worse, you can file a claim for an increase in benefits. File for a VA disability increase"
+      }
+     ],
+     "reply": "Your benefits could change from year to year if your school continues to offer Yellow Ribbon benefits as long as you meet the requirements, such as making acceptable progress and staying enrolled without a break. Additionally, if your disability rating increases or you add eligible dependents, your VA disability compensation may increase.",
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "seconds": 8.5
+    }
+   }
+  },
+  {
+   "id": "be3d0426",
+   "found": [
+    "montgomery-gi-bill-active-duty-mgib-ad-veterans-affairs-1-0-29cbacd0#9",
+    "undergraduate-and-graduate-degrees-veterans-affairs-1-0-212f84c7#1",
+    "gi-bill-eligibility-veterans-affairs-1-0-be08fe23#0",
+    "va-education-benefits-veterans-affairs-1-0-a38ecc78#0",
+    "va-education-benefits-for-survivors-and-dependents-veterans-14b11333#1"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "reply": "No, it is not possible to receive benefits under more than one VA education program at the same time. You may qualify for more than one benefit, but you can only receive benefits from one program at a time.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 5.2
+    },
+    "passages-only": {
+     "reply": "No, you cannot receive benefits under more than one VA education program at the same time. You may qualify for more than one education benefit, but you can only receive benefits from one program at a time.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 2.2
+    },
+    "may-decline": {
+     "reply": "No, you cannot receive benefits under more than one program at the same time. You may qualify for more than one education benefit, but you can't receive benefits from more than one program simultaneously.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 1.9
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.9
+    },
+    "name-the-fact": {
+     "asks_for": "Is it possible for getting more than one VA education benefit at the same time?",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 2.0
+    }
+   }
+  },
+  {
+   "id": "20da82f5",
+   "found": [
+    "post-9-11-gi-bill-veterans-affairs-1-0-7564d824#7",
+    "transfer-your-post-9-11-gi-bill-benefits-veterans-affairs-1-e947fd68#0",
+    "gi-bill-veterans-affairs-1-0-30afa6d8#1",
+    "post-9-11-gi-bill-veterans-affairs-1-0-7564d824#6",
+    "post-9-11-gi-bill-veterans-affairs-1-0-7564d824#0"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "reply": "Yes, you can transfer your unused Post-9/11 GI Bill benefits to your spouse or dependent children, but only if you are on active duty or in the Selected Reserve and meet specific service requirements. The Department of Defense decides whether you qualify for a transfer.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 11, 9"
+     ],
+     "seconds": 11.5
+    },
+    "passages-only": {
+     "reply": "Yes, you can transfer your Post-9/11 GI Bill benefits to your spouse or dependent children if you are on active duty or in the Selected Reserve and meet the requirements. The Department of Defense decides whether you can transfer GI Bill benefits to your family.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 11, 9"
+     ],
+     "seconds": 2.3
+    },
+    "may-decline": {
+     "reply": "Yes, you can transfer your unused Post-9/11 GI Bill benefits to your spouse or dependent children if you are on active duty or in the Selected Reserve and meet the required service conditions. The Department of Defense decides whether you can transfer GI Bill benefits to your family.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote",
+      "numbers not in the quoted passages: 11, 9"
+     ],
+     "seconds": 2.4
+    },
+    "quote-first": {
+     "evidence": [
+      {
+       "passage": 2,
+       "quote": "You can transfer education benefits if you're on active duty or in the Selected Reserve and you meet the requirements listed below."
+      },
+      {
+       "passage": 3,
+       "quote": "Transfer your Post-9/11 GI Bill benefits to your spouse and dependents If you have unused Post-9/11 GI Bill benefits, find out if you can transfer your benefits to your spouse or dependent children."
+      }
+     ],
+     "reply": "Yes, you can transfer your Post-9/11 GI Bill benefits to your spouse or dependent children if you are on active duty or in the Selected Reserve and meet the requirements. The Department of Defense decides whether you can transfer GI Bill benefits to your family.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "quote is not in passage 2",
+      "quote is not in passage 3",
+      "numbers not in the quoted passages: 11, 9"
+     ],
+     "seconds": 5.9
+    },
+    "name-the-fact": {
+     "asks_for": "Can I transfer my Post-9/11 GI Bill benefits?",
+     "evidence": [
+      {
+       "passage": 2,
+       "quote": "You can transfer education benefits if you're on active duty or in the Selected Reserve and you meet the requirements listed below."
+      },
+      {
+       "passage": 3,
+       "quote": "Transfer your Post-9/11 GI Bill benefits to your spouse and dependents If you have unused Post-9/11 GI Bill benefits, find out if you can transfer your benefits to your spouse or dependent children."
+      }
+     ],
+     "reply": "You can transfer your Post-9/11 GI Bill benefits if you are on active duty or in the Selected Reserve and meet the requirements. You may transfer unused benefits to your spouse or dependent children.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "quote is not in passage 2",
+      "quote is not in passage 3",
+      "numbers not in the quoted passages: 11, 9"
+     ],
+     "seconds": 6.3
+    }
+   }
+  },
+  {
+   "id": "9586252d",
+   "found": [
+    "fully-developed-claim-for-a-va-pension-veterans-affairs-1-0-452fffce#0",
+    "fully-developed-claim-for-a-va-pension-veterans-affairs-1-0-452fffce#4",
+    "fully-developed-claim-for-a-va-pension-veterans-affairs-1-0-452fffce#6",
+    "fully-developed-claim-for-a-va-pension-veterans-affairs-1-0-452fffce#2",
+    "fully-developed-claim-for-a-va-pension-veterans-affairs-1-0-452fffce#8"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "reply": "The benefit of a fully developed claim for a VA pension is that it is the fastest way to process your claim, with no risk to your benefits. It allows the VA to gather all necessary evidence at the time of filing, such as medical records or health exams, and handle the evidence-gathering steps directly. This can help speed up the decision process, especially if your claim is decided within one year.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 5.3
+    },
+    "passages-only": {
+     "reply": "The benefit of a fully developed claim for a VA pension is that it is the fastest way to get your claim processed, with no risk to your benefits. It allows the VA to handle evidence-gathering steps, such as requesting records from federal facilities or scheduling a medical exam, without needing you to provide additional documents later.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 2.8
+    },
+    "may-decline": {
+     "reply": "The benefit of a fully developed claim for a VA pension is that it is the fastest way to get your claim processed, with no risk to your benefits. It allows the VA to handle evidence-gathering steps, such as requesting records from federal facilities or scheduling a health exam, without requiring you to submit additional documents later.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 3.0
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.0
+    },
+    "name-the-fact": {
+     "asks_for": "What is the benefit of a fully developed claim for a VA pension?",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.6
+    }
+   }
+  },
+  {
+   "id": "67601e9f",
+   "found": [
+    "get-your-va-medical-records-online-veterans-affairs-1-0-99fcaffd#3",
+    "get-your-va-medical-records-online-veterans-affairs-1-0-99fcaffd#1",
+    "get-your-va-medical-records-online-veterans-affairs-1-0-99fcaffd#4",
+    "get-your-va-medical-records-online-veterans-affairs-1-0-99fcaffd#2",
+    "get-your-va-medical-records-online-veterans-affairs-1-0-99fcaffd#0"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "reply": "To get your medical records online, sign in to My HealtheVet, go to your Welcome page dashboard, and click on Health Records. From there, you can access your VA Blue Button report, VA Health Summary, or VA Medical Images and Reports. You must be enrolled in VA health care and registered as a patient in a VA facility to use these features.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 5.7
+    },
+    "passages-only": {
+     "reply": "To get your medical records online, go to your Welcome page dashboard and click on Health Records. From there, you can access your VA Blue Button report, VA Health Summary, or VA Medical Images and Reports. You must be enrolled in VA health care and registered as a patient in a VA health facility to use these tools.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 3.0
+    },
+    "may-decline": {
+     "reply": "Go to your Welcome page dashboard and click on Health Records. From there, you can access your VA Blue Button report, VA Health Summary, or VA Medical Images and Reports. You can also track your health information using the Track Health feature.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 2.3
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.0
+    },
+    "name-the-fact": {
+     "asks_for": "How do I get my medical records online?",
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "Go to your Welcome page dashboard, and click on Health Records. You'll go to a new page. From here, you can choose to access your VA Blue Button report, your VA Health Summary, or your VA Medical Images and Reports."
+      },
+      {
+       "passage": 2,
+       "quote": "With VA Blue Button, you can: Download a customized Blue Button report with information from your VA medical records, personal health record, and in some cases your military service record..."
+      },
+      {
+       "passage": 5,
+       "quote": "Our online tools can help you view, organize, and share your VA medical records and personal health information. Find out if you're eligible and how to sign in to start using these tools."
+      }
+     ],
+     "reply": "Go to your Welcome page dashboard, and click on Health Records. You'll go to a new page where you can choose to access your VA Blue Button report, your VA Health Summary, or your VA Medical Images and Reports. Our online tools can help you view, organize, and share your VA medical records and personal health information.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "quote is not in passage 1",
+      "quote is not in passage 5"
+     ],
+     "seconds": 8.9
+    }
+   }
+  },
+  {
+   "id": "1cb51d3d",
+   "found": [
+    "request-your-military-service-records-veterans-affairs-1-0-1833b8f4#2",
+    "upload-evidence-to-support-your-disability-claim-veterans-af-9b749a86#2",
+    "frequently-asked-questions-about-decision-reviews-veterans-a-7a10651e#2",
+    "upload-evidence-to-support-your-disability-claim-veterans-af-9b749a86#0",
+    "request-your-military-service-records-veterans-affairs-1-0-1833b8f4#4"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "reply": "The provided passages do not address what happens if military records were destroyed in a fire. While the passages cover how to request records and access them through official channels, there is no information about record destruction events or recovery processes.",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 5.0
+    },
+    "passages-only": {
+     "reply": "The passages do not address what happens if military records were destroyed in a fire.",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.2
+    },
+    "may-decline": {
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.6
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.8
+    },
+    "name-the-fact": {
+     "asks_for": "What if my records were destroyed in fire?",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.5
+    }
+   }
+  },
+  {
+   "id": "758bf8cf",
+   "found": [
+    "veterans-educational-assistance-program-veap-veterans-affair-fbc9f28f#3",
+    "survivors-and-dependents-educational-assistance-veterans-aff-736648fb#5",
+    "survivors-and-dependents-educational-assistance-veterans-aff-736648fb#4",
+    "yellow-ribbon-program-veterans-affairs-1-0-2fa1660e#4",
+    "careers-and-employment-veterans-affairs-1-0-486c9a37#2"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "reply": "Yes, co-op training is covered under the Veterans’ Educational Assistance Program (VEAP). It refers to training programs that combine classroom instruction with on-the-job experience, and the VA can help pay for these programs as part of your education benefits.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 9.5
+    },
+    "passages-only": {
+     "reply": "Yes, co-op training is covered under the Veterans’ Educational Assistance Program (VEAP). It is one of the types of training the VA helps pay for, along with technical or vocational courses and on-the-job training.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 7.2
+    },
+    "may-decline": {
+     "reply": "Yes, co-op training is covered under the Veterans’ Educational Assistance Program (VEAP). It is included among the types of training and programs for which VA education benefits can help you pay.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 1.8
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.0
+    },
+    "name-the-fact": {
+     "asks_for": "co-op training program",
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "We ll help you pay for these types of training, programs, and fees : Undergraduate and graduate degree programs Co - op training Non - college degree programs technical or vocational courses Flight training On - the - job training and apprenticeships Test fees Entrepreneurship training Correspondence training"
+      }
+     ],
+     "reply": "Yes, the Veterans’ Educational Assistance Program (VEAP) covers co-op training as one of the types of training it helps pay for.",
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "seconds": 4.7
+    }
+   }
+  },
+  {
+   "id": "1253d16e",
+   "found": [
+    "after-you-apply-for-health-care-benefits-veterans-affairs-1-39a67c26#1",
+    "get-a-veteran-health-identification-card-vhic-veterans-affai-227e8c4e#1",
+    "eligibility-for-va-health-care-veterans-affairs-1-0-407c14bd#4",
+    "va-housing-assistance-veterans-affairs-1-0-014cec0c#1",
+    "va-housing-assistance-veterans-affairs-2-0-e6afdd27#1"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "reply": "To get your VA Welcome Kit, wait for your welcome call from VA, which will help you schedule your first doctor's appointment and answer your questions. Your Veterans Health Benefits Handbook will be sent by mail and explains your specific benefits, copays, and how to use your Veteran Health Identification Card (VHIC). You can also get your VHIC at your local VA medical center or during your next VA health care appointment.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 6.1
+    },
+    "passages-only": {
+     "reply": "After you apply for VA health care, you will receive a welcome call from VA, and your Veterans Health Benefits Handbook by mail. You can get your Veteran Health Identification Card (VHIC) by contacting your local VA medical center and speaking with the enrollment coordinator, who can help you arrange to have your picture taken for your new VHIC.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 2.8
+    },
+    "may-decline": {
+     "reply": "After you apply for VA health care, you will receive a welcome call from VA, and your Veterans Health Benefits Handbook will be sent by mail. You can also get your Veteran Health Identification Card (VHIC) by contacting your local VA medical center or during your next VA health care appointment.",
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote"
+     ],
+     "seconds": 2.4
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.8
+    },
+    "name-the-fact": {
+     "asks_for": "VA Welcome Kit",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.4
+    }
+   }
+  },
+  {
+   "id": "221ea57c",
+   "found": [
+    "service-disabled-veterans-life-insurance-s-dvi-veterans-affa-55cf7852#4",
+    "servicemembers-group-life-insurance-sgli-veterans-affairs-1-2f471ce2#5",
+    "servicemembers-group-life-insurance-sgli-veterans-affairs-1-2f471ce2#8",
+    "servicemembers-group-life-insurance-sgli-veterans-affairs-1-2f471ce2#2",
+    "about-va-insurance-options-and-eligibility-veterans-affairs-7f5cb306#0"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "reply": "The provided passages do not contain specific information about how much a service member will pay for dependent coverage under VA life insurance programs.",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 4.5
+    },
+    "passages-only": {
+     "reply": "The provided passages do not contain information about how much a service member will pay for dependent coverage.",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.3
+    },
+    "may-decline": {
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.6
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.8
+    },
+    "name-the-fact": {
+     "asks_for": "How much will my service member pay for dependent coverage?",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.5
+    }
+   }
+  },
+  {
+   "id": "2a650c27",
+   "found": [
+    "vr-e-self-employment-track-veterans-affairs-1-0-e1aed3d8#3",
+    "vr-e-reemployment-track-veterans-affairs-1-0-68833260#3",
+    "yellow-ribbon-program-veterans-affairs-1-0-2fa1660e#7",
+    "yellow-ribbon-program-veterans-affairs-1-0-2fa1660e#4",
+    "survivors-and-dependents-educational-assistance-veterans-aff-736648fb#5"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "reply": "The Veterans Affairs does not have a work-study program specifically mentioned in the provided passages. However, they offer programs like the VR&E Non-Paid Work Experience (NPWE) and the Special Employer Incentives (SEI) program, which provide hands-on work experience and training for eligible Veterans and service members.",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 5.2
+    },
+    "passages-only": {
+     "reply": "The passages do not mention a work-study program. They describe programs like the VR&E Non-Paid Work Experience (NPWE) and the Special Employer Incentives (SEI), which provide hands-on work experience, but these are not work-study programs.",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 2.4
+    },
+    "may-decline": {
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.5
+    },
+    "quote-first": {
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 0.8
+    },
+    "name-the-fact": {
+     "asks_for": "work-study program",
+     "evidence": [],
+     "reply": "",
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "seconds": 1.4
+    }
+   }
+  }
+ ]
+}
