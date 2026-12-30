@@ -92,6 +92,21 @@ def test_an_answer_that_does_not_hold_up_is_not_given(monkeypatch, capsys, said,
     assert f'"outcome": "{outcome}"' in capsys.readouterr().out
 
 
+def test_every_model_call_for_a_question_shares_one_deadline(monkeypatch):
+    quotes = [SAID["source"], {"passage": 1, "quote": "for each search you make"}]
+    said = {"is_answered": True, "reply": "Each search costs $20.", "evidence": quotes}
+    deadlines = []
+
+    def chat(*args):
+        deadlines.append(args[-1])
+        return said | {"is_answer": False}
+
+    monkeypatch.setattr(answer.models, "chat", chat)
+    ask()
+    assert len(deadlines) == 3
+    assert len(set(deadlines)) == 1
+
+
 def test_the_log_never_has_the_question_or_the_user(capsys):
     ask()
     logged = capsys.readouterr().out

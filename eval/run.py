@@ -36,6 +36,9 @@ import models  # noqa: E402
 import prompts  # noqa: E402
 import search  # noqa: E402
 
+# The service gives up on a slow reply. Here only what the reply says is being judged.
+answer.MODEL_SECONDS = 240
+
 
 def collect(questions, versions, partial):
     """Every version's reply to every question, over the same passages.

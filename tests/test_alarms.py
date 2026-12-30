@@ -20,6 +20,11 @@ def set_embed_url(url):
     return before
 
 
+def quiet(alarm):
+    found = stack.client("cloudwatch").describe_alarms(AlarmNames=[alarm])["MetricAlarms"]
+    return found[0]["StateValue"] != "ALARM"
+
+
 @pytest.fixture
 def inbox():
     """A queue that hears what the alarms topic says."""
@@ -45,6 +50,8 @@ def inbox():
 
 
 def test_an_outage_is_reported_and_so_is_its_end(inbox):
+    # An alarm that is already on, after a load test for example, says nothing new.
+    stack.until(lambda: quiet("docurag-failed-answers"), seconds=240)
     # Nothing listens on this port, so the model that makes the vectors is out of reach.
     before = set_embed_url("http://host.docker.internal:9")
     try:

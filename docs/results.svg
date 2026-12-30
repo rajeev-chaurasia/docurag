@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="Results for each prompt version" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="800" height="360" fill="#ffffff"/>
+<text x="170" y="34" font-size="15" fill="#191919" font-weight="600" text-anchor="start">Unsupported answers</text>
+<text x="170" y="54" font-size="12" fill="#666666" font-weight="400" text-anchor="start">out of 40, lower is better</text>
+<path d="M170 76V334" stroke="#e4e4e4"/>
+<path d="M170 84h110.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-110.0z" fill="#f47230"/>
+<text x="292.0" y="98" font-size="14" fill="#191919" font-weight="600" text-anchor="start">12</text>
+<path d="M170 128h100.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-100.5z" fill="#f47230"/>
+<text x="282.5" y="142" font-size="14" fill="#191919" font-weight="600" text-anchor="start">11</text>
+<path d="M170 172h62.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-62.5z" fill="#f47230"/>
+<text x="244.5" y="186" font-size="14" fill="#191919" font-weight="600" text-anchor="start">7</text>
+<path d="M170 216h24.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-24.5z" fill="#f47230"/>
+<text x="206.5" y="230" font-size="14" fill="#191919" font-weight="600" text-anchor="start">3</text>
+<path d="M170 260h62.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-62.5z" fill="#f47230"/>
+<text x="244.5" y="274" font-size="14" fill="#191919" font-weight="600" text-anchor="start">7</text>
+<path d="M170 304h43.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-43.5z" fill="#f47230"/>
+<text x="225.5" y="318" font-size="14" fill="#191919" font-weight="600" text-anchor="start">5</text>
+<text x="500" y="34" font-size="15" fill="#191919" font-weight="600" text-anchor="start">Answerable questions answered</text>
+<text x="500" y="54" font-size="12" fill="#666666" font-weight="400" text-anchor="start">out of 20, higher is better</text>
+<path d="M500 76V334" stroke="#e4e4e4"/>
+<path d="M500 84h186.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-186.0z" fill="#257de0"/>
+<text x="698.0" y="98" font-size="14" fill="#191919" font-weight="600" text-anchor="start">20</text>
+<path d="M500 128h186.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-186.0z" fill="#257de0"/>
+<text x="698.0" y="142" font-size="14" fill="#191919" font-weight="600" text-anchor="start">20</text>
+<path d="M500 172h176.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-176.5z" fill="#257de0"/>
+<text x="688.5" y="186" font-size="14" fill="#191919" font-weight="600" text-anchor="start">19</text>
+<path d="M500 216h15.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-15.0z" fill="#257de0"/>
+<text x="527.0" y="230" font-size="14" fill="#191919" font-weight="600" text-anchor="start">2</text>
+<path d="M500 260h176.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-176.5z" fill="#257de0"/>
+<text x="688.5" y="274" font-size="14" fill="#191919" font-weight="600" text-anchor="start">19</text>
+<path d="M500 304h167.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-167.0z" fill="#257de0"/>
+<text x="679.0" y="318" font-size="14" fill="#191919" font-weight="600" text-anchor="start">18</text>
+<text x="154" y="98" font-size="13" fill="#191919" font-weight="400" text-anchor="end">plain</text>
+<text x="154" y="142" font-size="13" fill="#191919" font-weight="400" text-anchor="end">passages only</text>
+<text x="154" y="186" font-size="13" fill="#191919" font-weight="400" text-anchor="end">may decline</text>
+<text x="154" y="230" font-size="13" fill="#191919" font-weight="400" text-anchor="end">quote first</text>
+<text x="154" y="274" font-size="13" fill="#191919" font-weight="400" text-anchor="end">quote after</text>
+<text x="154" y="318" font-size="13" fill="#191919" font-weight="400" text-anchor="end">+ both checks</text>
+</svg>

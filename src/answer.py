@@ -16,6 +16,10 @@ import tracing
 PASSAGES = 8
 LONGEST_QUESTION = 500
 
+# API Gateway stops waiting after 29 seconds. Writing the answer and all its checks share
+# this much, so the caller is told to try again instead of getting a timeout.
+MODEL_SECONDS = 26
+
 
 # What a caller sees when the model, the search or the limit table does not respond.
 UNAVAILABLE = (OSError, BotoCoreError, ClientError)
@@ -71,8 +75,9 @@ def ask(version, question, found):
 
     An answer that fails the grounding check does not stand.
     """
+    deadline = time.monotonic() + MODEL_SECONDS
     message, schema = prompts.build(version, question, found)
-    said = models.chat(prompts.SYSTEM, message, schema)
+    said = models.chat(prompts.SYSTEM, message, schema, deadline)
     if said is None:
         return {"claimed": False, "answered": False, "problems": ["reply was cut off"]}
     evidence = [said["source"]] if "source" in said else said.get("evidence", [])
@@ -81,7 +86,7 @@ def ask(version, question, found):
         texts = [passage["text"] for passage in found]
         evidence, problems = grounding.check(question, said["reply"], evidence, texts)
         quoted = [found[item["passage"] - 1] for item in evidence]
-        if not problems and not any(answers(question, passage) for passage in quoted):
+        if not problems and not any(answers(question, p, deadline) for p in quoted):
             problems = ["the quoted passage is about something else"]
     return {
         "claimed": said["is_answered"],
@@ -93,12 +98,13 @@ def ask(version, question, found):
     }
 
 
-def answers(question, passage):
+def answers(question, passage, deadline):
     """Ask the model again, now only whether this one passage answers the question.
 
     A quote can be real and still be about a similar program or form.
     """
-    said = models.chat(prompts.CHECK_SYSTEM, *prompts.build_check(question, passage))
+    message, schema = prompts.build_check(question, passage)
+    said = models.chat(prompts.CHECK_SYSTEM, message, schema, deadline)
     return said is not None and said["is_answer"]
 
 

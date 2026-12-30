@@ -2,16 +2,19 @@
 
 import json
 import os
+import time
 import urllib.request
+from functools import cache
 
 import boto3
 from botocore.config import Config
 
-# An answer takes two calls and API Gateway gives up after 29 seconds, so a slow call is
-# dropped in time to say so instead of leaving the caller with a bare timeout.
-bedrock = boto3.client(
-    "bedrock-runtime", config=Config(read_timeout=12, retries={"total_max_attempts": 1})
-)
+
+@cache
+def bedrock(seconds):
+    """A client that gives up after this long, instead of trying again."""
+    config = Config(read_timeout=seconds, retries={"total_max_attempts": 1})
+    return boto3.client("bedrock-runtime", config=config)
 
 
 def embed(texts, task):
@@ -26,10 +29,11 @@ def embed(texts, task):
         return json.load(response)["embeddings"]
 
 
-def chat(system, message, schema):
+def chat(system, message, schema, deadline):
     """The model's reply in the shape the schema asks for, or None if it was cut off."""
     structure = {"jsonSchema": {"name": "reply", "schema": json.dumps(schema)}}
-    response = bedrock.converse(
+    # Whole seconds, so that clients are reused.
+    response = bedrock(max(1, round(deadline - time.monotonic()))).converse(
         modelId=os.environ["CHAT_MODEL"],
         system=[{"text": system}],
         messages=[{"role": "user", "content": [{"text": message}]}],

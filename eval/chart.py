@@ -59,8 +59,8 @@ def main():
     asked = [q for q in questions if q["set"] == saved["set"]]
     totals = {"unsupported": len(asked), "answered": sum(not q["withheld"] for q in asked)}
     rows = [(name.replace("-", " "), counts) for name, counts in saved["scores"].items()]
-    checked = {key: saved["scores"]["name-the-fact"][f"{key}_checked"] for key in totals}
-    rows.append(("+ grounding check", checked))
+    checked = {key: saved["scores"]["quote-after"][f"{key}_checked"] for key in totals}
+    rows.append(("+ both checks", checked))
     path = ROOT / "docs/results.svg"
     path.parent.mkdir(exist_ok=True)
     path.write_text(draw(rows, totals))
