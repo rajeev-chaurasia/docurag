@@ -37,11 +37,14 @@ import prompts  # noqa: E402
 import search  # noqa: E402
 
 
-def collect(questions, versions):
-    """Every version's reply to every question, over the same passages."""
+def collect(questions, versions, partial):
+    """Every version's reply to every question, over the same passages.
+
+    Each finished question is kept in a file, so a run that was stopped picks up there.
+    """
     os.environ["SEARCH_URL"] = stack.search_url()
-    rows = []
-    for number, question in enumerate(questions, 1):
+    rows = json.loads(partial.read_text()) if partial.exists() else []
+    for number, question in enumerate(questions[len(rows) :], len(rows) + 1):
         vector = models.embed([question["question"]], "query")[0]
         found = search.nearest(question["agency"], vector, answer.PASSAGES)
         row = {
@@ -55,6 +58,7 @@ def collect(questions, versions):
             reply = answer.ask(version, question["question"], found)
             row["replies"][version] = reply | {"seconds": round(time.monotonic() - start, 1)}
         rows.append(row)
+        partial.write_text(json.dumps(rows))
         print(f"{number}/{len(questions)} {question['agency']} {question['question'][:60]}")
     return rows
 
@@ -100,12 +104,14 @@ def main():
 
     questions = json.loads((ROOT / "eval/questions.json").read_text())
     questions = [q for q in questions if q["set"] == args.set][: args.first]
-    rows = collect(questions, args.versions)
-    scores = {version: score(questions, rows, version) for version in args.versions}
-    saved = {"set": args.set, "scores": scores, "rows": rows}
     path = ROOT / f"evidence/{args.name}.json"
     path.parent.mkdir(exist_ok=True)
+    partial = path.with_suffix(".partial")
+    rows = collect(questions, args.versions, partial)
+    scores = {version: score(questions, rows, version) for version in args.versions}
+    saved = {"set": args.set, "scores": scores, "rows": rows}
     path.write_text(json.dumps(saved, indent=1, ensure_ascii=False) + "\n")
+    partial.unlink()
 
     withheld = sum(q["withheld"] for q in questions)
     print(f"\n{len(questions)} questions, {withheld} with their pages held back")

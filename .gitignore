@@ -8,3 +8,4 @@ infra/build/
 data/download/
 data/pages/
 evidence/smoke.json
+evidence/*.partial

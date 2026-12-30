@@ -6,7 +6,7 @@ PROCESSING = $(EMULATOR) opensearch describe-domain --domain-name docurag \
 # The emulator keeps everything in memory, so each one gets its own state file.
 STATE = -state=emulator-$$(docker compose ps -q floci | cut -c1-12).tfstate
 
-.PHONY: up build deploy pages test compare strategies check down
+.PHONY: up build deploy pages test compare load strategies check down
 
 # Terraform waits ten minutes before it first looks at a search domain it creates, so
 # the domain is created here and imported.
@@ -39,6 +39,9 @@ test:
 
 compare:
 	uv run eval/run.py compare --set compare
+
+load:
+	uv run load/run.py
 
 strategies:
 	uv run eval/strategies.py
