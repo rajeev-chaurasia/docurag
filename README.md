@@ -18,7 +18,7 @@ with no answer.
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     pages[(S3 pages)] -->|change| queue[[SQS queue]]
     queue --> ingest[Ingest Lambda]
     ingest --> index[(OpenSearch)]
@@ -30,7 +30,7 @@ flowchart LR
     answer -->|count questions| limits[(DynamoDB)]
     answer -->|8 closest passages| index
     answer -->|write, then check| model[Bedrock]
-    model ~~~ space[" "]
+    answer ~~~ space[" "]
 
     classDef edge fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
     classDef code fill:#ffedd5,stroke:#ea580c,color:#7c2d12
