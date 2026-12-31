@@ -2,6 +2,8 @@ import type { CSSProperties } from "react";
 import type { Page } from "./api";
 import { type Asked, NAMES } from "./App";
 
+/** Raised pages are wider than their files, and stay this many files apart. */
+const APART = 4;
 /** More pages than this share a file, so a drawer keeps its size however full it is. */
 const FILES = matchMedia("(max-width: 820px)").matches ? 60 : 140;
 
@@ -11,11 +13,13 @@ export function Cabinet(props: {
   choose: (agency: string) => void;
   asked: Asked | null;
   open: (page: string) => void;
+  /** Only earlier answers are left, so there is nothing to choose. */
+  off: boolean;
 }) {
-  const { pages, agency, choose, asked, open } = props;
+  const { pages, agency, choose, asked, open, off } = props;
   return (
-    <fieldset className="cabinet">
-      <legend>Whose pages to search</legend>
+    <fieldset className={off ? "cabinet off" : "cabinet"} disabled={off}>
+      <legend>{off ? "Whose pages were searched" : "Whose pages to search"}</legend>
       {Object.keys(NAMES).map((key) => (
         <label className="drawer" key={key}>
           <input
@@ -40,14 +44,20 @@ function Files(props: { pages: Page[]; asked: Asked | null; open: (page: string)
   const count = Math.min(pages.length, FILES);
   const place = (index: number) => Math.floor((index * count) / pages.length);
   const reply = asked?.state === "replied" ? asked.reply : null;
-  const raised = new Map<number, { page: Page; order: number; source: boolean }>();
-  reply?.searched.forEach((name, order) => {
-    const index = pages.findIndex((page) => page.page === name);
-    if (index < 0) return;
-    const source = !!reply.sources?.some((s) => s.page === name);
-    if (source || !raised.has(place(index))) {
-      raised.set(place(index), { page: pages[index], order, source });
-    }
+  const found = (reply?.searched ?? [])
+    .map((name, order) => {
+      const index = pages.findIndex((page) => page.page === name);
+      const source = !!reply!.sources?.some((s) => s.page === name);
+      return { page: pages[index], order, source, at: place(index) };
+    })
+    .filter(({ page }) => page)
+    .sort((a, b) => b.at - a.at);
+  // From the right, each one makes room for the next.
+  const raised = new Map<number, (typeof found)[number]>();
+  let right = count - 1 + APART;
+  found.forEach((file, i) => {
+    right = Math.max(Math.min(file.at, right - APART), (found.length - 1 - i) * APART);
+    raised.set(right, file);
   });
   return (
     <span className={asked?.state === "waiting" ? "files looking" : "files"} aria-hidden>

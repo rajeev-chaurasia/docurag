@@ -5,19 +5,27 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build"
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
   },
   "dependencies": {
+    "@aws-sdk/credential-providers": "^3.1200.0",
     "@fontsource-variable/public-sans": "^6.0.2",
+    "@vercel/oidc-aws-credentials-provider": "^3.3.25",
+    "aws4fetch": "^1.0.20",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@types/node": "^22.20.8",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.4.0",
     "playwright": "1.66.0",
     "typescript": "^7.1.2",
     "vite": "^8.4.6"
+  },
+  "engines": {
+    "node": "22.x"
   }
 }

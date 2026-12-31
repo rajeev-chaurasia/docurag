@@ -83,7 +83,7 @@ function Paper(props: {
   useEffect(() => {
     let current = true;
     pageText(agency, page)
-      .then(({ text }) => current && setBlocks(layout(text, quotes)))
+      .then((text) => current && setBlocks(layout(text, quotes)))
       .catch(() => current && setFailed(true));
     return () => {
       current = false;
@@ -109,11 +109,11 @@ function Paper(props: {
         {title}
       </h2>
       <p className="about">
-        {quotes.length > 0 && <>The main source is in yellow. </>}
+        {quotes.length > 0 && <>The main source is highlighted. The answer can draw on others. </>}
         Saved copy, 2021 or older. Check with the agency.
       </p>
       <div className="paper" ref={paper} tabIndex={0} role="region" aria-label="Page text">
-        {failed && <p>This page could not be opened.</p>}
+        {failed && <p role="alert">This page could not be opened.</p>}
         {blocks?.map((block, i) => {
           const Tag = block.heading ? "h3" : "p";
           return (

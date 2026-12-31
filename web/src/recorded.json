@@ -1,0 +1,84 @@
+{
+ "on": "30 December 2026",
+ "answers": [
+  {
+   "agency": "dmv",
+   "question": "Do I need insurance to register my vehicle?",
+   "answered": true,
+   "answer": "Yes, you need auto liability insurance to register a vehicle in New York.",
+   "sources": [
+    {
+     "page": "new-york-state-insurance-requirements-3-0-eccab393",
+     "quote": "Yes. The DMV requires auto liability insurance to register a vehicle in New York."
+    }
+   ],
+   "searched": [
+    "new-york-state-insurance-requirements-3-0-eccab393",
+    "register-an-atv-1-0-bff4c37d",
+    "register-a-vehicle-1-0-bfb68f76",
+    "register-a-vehicle-when-you-are-out-of-state-1-0-e7802def"
+   ]
+  },
+  {
+   "agency": "ssa",
+   "question": "Is it possible to work while receiving benefits?",
+   "answered": true,
+   "answer": "Yes, you can work while receiving Social Security retirement or survivors benefits.",
+   "sources": [
+    {
+     "page": "benefits-planner-retirement-getting-benefits-while-working-s-f72276d7",
+     "quote": "You can work while you receive Social Security retirement or survivors benefits."
+    }
+   ],
+   "searched": [
+    "benefits-planner-retirement-getting-benefits-while-working-s-f72276d7",
+    "benefits-planner-retirement-getting-benefits-while-working-s-7e07da2f",
+    "learn-about-retirement-benefits-ssa-1-0-5b6a8d40",
+    "explore-the-benefits-you-may-be-due-2-0-b442908c",
+    "explore-the-benefits-you-may-be-due-1-0-e5e192a0",
+    "benefits-planner-disability-family-benefits-social-security-fc26d3c1"
+   ]
+  },
+  {
+   "agency": "dmv",
+   "question": "How do I renew my passport?",
+   "answered": false,
+   "searched": [
+    "how-to-renew-a-license-1-0-234af90c",
+    "how-to-renew-a-registration-1-0-071249fc",
+    "renew-non-driver-id-card-1-0-8d96c712"
+   ]
+  },
+  {
+   "agency": "studentaid",
+   "question": "Can I deduct student loan interest on my taxes?",
+   "answered": true,
+   "answer": "You may be eligible to deduct a portion of the student loan interest you paid on your federal tax return.",
+   "sources": [
+    {
+     "page": "loan-repayment-checklist-federal-student-aid-1-0-b10268a1",
+     "quote": "You may be eligible to deduct a portion of the student loan interest you paid on your federal tax return."
+    }
+   ],
+   "searched": [
+    "loan-repayment-checklist-federal-student-aid-1-0-b10268a1",
+    "total-and-permanent-disability-discharge-federal-student-aid-9d23a603",
+    "subsidized-and-unsubsidized-loans-federal-student-aid-1-0-5f3e351d",
+    "student-loan-deferment-federal-student-aid-1-0-a5580685",
+    "collections-federal-student-aid-1-0-423e5751"
+   ]
+  },
+  {
+   "agency": "va",
+   "question": "Can I get help paying for college?",
+   "answered": false,
+   "searched": [
+    "tutorial-assistance-veterans-affairs-1-0-3b21625c",
+    "tuition-assistance-top-up-veterans-affairs-1-0-a95eab12",
+    "gi-bill-eligibility-veterans-affairs-1-0-be08fe23",
+    "survivors-and-dependents-educational-assistance-veterans-aff-736648fb",
+    "special-claims-veterans-affairs-1-0-50fdb89e"
+   ]
+  }
+ ]
+}

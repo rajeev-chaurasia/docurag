@@ -1,11 +1,11 @@
-// Records the README pictures from the page running on localhost: node screenshots.mjs
+// Records the README pictures from the live page: node screenshots.mjs https://the.site
 import { execFileSync } from "node:child_process";
 import { mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { chromium } from "playwright";
 
-const PAGE = "http://localhost:8100";
+const [PAGE] = process.argv.slice(2);
 const OUT = "../docs";
 const browser = await chromium.launch();
 
@@ -19,7 +19,7 @@ async function open(options) {
 
 async function ask(page, question) {
   await page.getByRole("button", { name: question }).click();
-  await page.waitForFunction(() => document.querySelector("[aria-busy=true]") === null, null, {
+  await page.waitForFunction(() => document.querySelector("[data-waiting=true]") === null, null, {
     timeout: 40_000,
   });
 }

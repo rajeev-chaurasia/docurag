@@ -1,6 +1,7 @@
 import { type FormEvent, type KeyboardEvent, useEffect, useRef, useState } from "react";
-import { type Page, type Refused, type Reply, ask, start } from "./api";
+import { type Page, type Recorded, type Refused, type Reply, allPages, ask } from "./api";
 import { Cabinet } from "./Cabinet";
+import recorded from "./recorded.json";
 import { Sheet } from "./Sheet";
 
 export const NAMES: Record<string, string> = {
@@ -10,11 +11,10 @@ export const NAMES: Record<string, string> = {
   studentaid: "Federal Student Aid",
 };
 
-const EXAMPLES = [
-  { agency: "dmv", question: "Do I need insurance to register my vehicle?" },
-  { agency: "ssa", question: "Is it possible to work while receiving benefits?" },
-  { agency: "dmv", question: "How do I renew my passport?" },
-];
+/** Answers the service gave earlier. They are all there is when it is switched off. */
+const ANSWERS: Recorded[] = recorded.answers;
+const OFF = import.meta.env.VITE_SERVICE === "off";
+const EXAMPLES = OFF ? ANSWERS : ANSWERS.slice(0, 3);
 
 export type Asked =
   | { state: "waiting"; agency: string; question: string }
@@ -36,16 +36,17 @@ export function App() {
     setOpened(reply.sources?.[0]?.page ?? null);
   }
 
+  function recall({ agency, question, ...reply }: Recorded) {
+    setAgency(agency);
+    setQuestion(question);
+    show(agency, question, reply, true);
+  }
+
   async function load() {
     setBroken(null);
     try {
-      const { pages, example } = await start();
-      setPages(pages);
-      if (touched.current) return;
-      const { agency, question, ...reply } = example;
-      setAgency(agency);
-      setQuestion(question);
-      show(agency, question, reply, true);
+      setPages(await allPages());
+      if (!touched.current) recall(ANSWERS[0]);
     } catch (error) {
       setBroken(error as Refused);
     }
@@ -89,33 +90,45 @@ export function App() {
     if (event.key === "Enter" && !event.nativeEvent.isComposing) submit(event);
   }
 
+  // The one on screen is already in the question box.
+  const examples = OFF
+    ? EXAMPLES
+    : EXAMPLES.filter((example) => example.question !== asked?.question).slice(0, 2);
+
   return (
     <main>
       <div className="left">
+        <header>
+          <h1>Answers from US government help pages</h1>
+          <p>Saved copies. Not an official site.</p>
+        </header>
         <div className="ask">
-          <form onSubmit={submit}>
-            <textarea
-              value={question}
-              onChange={(event) => {
-                touched.current = true;
-                setQuestion(event.target.value.replaceAll("\n", " "));
-              }}
-              onKeyDown={enter}
-              rows={1}
-              onFocus={(event) => event.target.select()}
-              placeholder={`Ask ${NAMES[agency]} a question`}
-              aria-label={`Your question for ${NAMES[agency]}`}
-              maxLength={500}
-              autoComplete="off"
-              enterKeyHint="send"
-            />
-            <button>Ask</button>
-          </form>
-          <div className="examples">
-            {EXAMPLES.map((example) => (
+          {!OFF && (
+            <form onSubmit={submit}>
+              <textarea
+                value={question}
+                onChange={(event) => {
+                  touched.current = true;
+                  setQuestion(event.target.value.replaceAll("\n", " "));
+                }}
+                onKeyDown={enter}
+                rows={1}
+                onFocus={(event) => event.target.select()}
+                placeholder={`Ask ${NAMES[agency]} a question`}
+                aria-label={`Your question for ${NAMES[agency]}`}
+                maxLength={500}
+                autoComplete="off"
+                enterKeyHint="send"
+              />
+              <button>Ask</button>
+            </form>
+          )}
+          <div className={OFF ? "examples only" : "examples"}>
+            {examples.map((example) => (
               <button
                 key={example.question}
-                onClick={() => send(example.agency, example.question)}
+                onClick={() => (OFF ? recall(example) : send(example.agency, example.question))}
+                aria-pressed={OFF ? example.question === question : undefined}
               >
                 {example.question}
               </button>
@@ -127,7 +140,7 @@ export function App() {
           broken={broken}
           again={() => (broken ? load() : asked && send(asked.agency, asked.question))}
         />
-        <Cabinet pages={pages} agency={agency} choose={choose} asked={asked} open={setOpened} />
+        <Cabinet {...{ pages, agency, choose, asked }} open={setOpened} off={OFF} />
       </div>
       <Sheet pages={pages} asked={asked} opened={opened} open={setOpened} />
     </main>
@@ -137,7 +150,7 @@ export function App() {
 function Answer(props: { asked: Asked | null; broken: Refused | null; again: () => void }) {
   const { asked, broken, again } = props;
   const box = useRef<HTMLDivElement>(null);
-  const error = broken ?? (asked?.state === "refused" ? asked.error : null);
+  const error = asked?.state === "refused" ? asked.error : asked ? null : broken;
   const waiting = !error && asked?.state === "waiting";
   let text = "";
   let note = "";
@@ -145,15 +158,17 @@ function Answer(props: { asked: Asked | null; broken: Refused | null; again: () 
     text = error.message;
   } else if (waiting) {
     text = "Looking through the pages";
-    note = "This can take up to 30 seconds.";
+    note = "This usually takes a few seconds.";
   } else if (asked?.state === "replied") {
     text = asked.reply.answered
       ? asked.reply.answer!
       : `No answer found in the ${NAMES[asked.agency]} pages.`;
-    if (asked.earlier) note = "Answered earlier. Ask your own question above.";
+    if (OFF) note = `Answered on ${recorded.on}. The service is switched off now.`;
+    else if (asked.earlier) note = "Answered earlier. Ask your own question above.";
+    else if (!asked.reply.answered) note = "It answers only from these pages, so it did not try.";
   }
   return (
-    <div className="answer" ref={box} tabIndex={-1} aria-live="polite" aria-busy={waiting}>
+    <div className="answer" ref={box} tabIndex={-1} aria-live="polite" data-waiting={waiting}>
       <p className={`${text.length > 210 ? "long" : ""} ${error?.failure ? "failure" : ""}`}>
         {text}
       </p>
