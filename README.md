@@ -5,7 +5,9 @@ When the pages do not answer a question, it says so instead of guessing.
 
 ![A question is asked, the closest pages rise out of the drawer, and the source sentence is highlighted](docs/asking.gif)
 
-**[Open the page](https://docurag-nine.vercel.app).**
+**[Open the page](https://docurag-nine.vercel.app).** It shows five answers recorded on
+30 December 2026, while the service ran on AWS. The pictures here show the page with the
+service deployed, when it takes any question.
 
 It searches 488 saved pages from the New York DMV, Social Security, Veterans Affairs and
 Federal Student Aid. 41 of them are kept out of the index, so that the tests have questions
