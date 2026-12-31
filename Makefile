@@ -39,8 +39,12 @@ test:
 
 ui:
 	npm --prefix web ci --silent
+	uv run web/pages.py
 	npm --prefix web run build
-	uv run web/server.py
+	AWS_ACCESS_KEY_ID=test AWS_SECRET_ACCESS_KEY=test AWS_ENDPOINT_URL=http://localhost:4566 \
+		SERVICE_REGION=us-east-1 ACCOUNT=000000000000 \
+		API_URL=$$(terraform -chdir=infra output $(STATE) -raw api_url) \
+		npm --prefix web run preview -- --port 8100 --strictPort
 
 compare:
 	uv run eval/run.py compare --set compare
@@ -65,7 +69,8 @@ down:
 	docker compose down
 
 # Real AWS, using a CLI profile: make aws-plan PROFILE=name.
-AWS = -input=false -state=aws.tfstate -var aws_profile=$(or $(PROFILE),$(error set PROFILE))
+AWS = -input=false -state=aws.tfstate -var aws_profile=$(or $(PROFILE),$(error set PROFILE)) \
+	-var vercel_team=$(VERCEL_TEAM) -var questions_per_day=$(or $(PER_DAY),1000)
 
 aws-plan: build
 	terraform -chdir=infra plan $(AWS)

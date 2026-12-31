@@ -50,7 +50,9 @@ def reply_to(event, agency):
     if not 0 < len(question) <= LONGEST_QUESTION:
         error = f"question must be 1 to {LONGEST_QUESTION} characters"
         return "invalid", respond(400, {"error": error})
-    wait = limits.seconds_to_wait(event["requestContext"]["identity"]["userArn"])
+    # The name someone signed in with. The rest of the ARN is the role, one for each agency.
+    user = event["requestContext"]["identity"]["userArn"].split("/")[-1]
+    wait = limits.seconds_to_wait(user)
     if wait:
         return "limited", respond(429, {"error": "too many questions"}, {"retry-after": str(wait)})
 

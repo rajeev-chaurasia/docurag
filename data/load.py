@@ -16,13 +16,15 @@ def held_back():
     return {(q["agency"], page) for q in questions if q["withheld"] for page in q["pages"]}
 
 
-def main():
+def searched():
+    """The files of every page that is not held back."""
     skip = held_back()
-    files = [
-        path
-        for path in sorted((ROOT / "data/pages").glob("*/*.txt"))
-        if (path.parent.name, path.stem) not in skip
-    ]
+    files = sorted((ROOT / "data/pages").glob("*/*.txt"))
+    return [path for path in files if (path.parent.name, path.stem) not in skip]
+
+
+def main():
+    files = searched()
 
     def upload(path):
         key = f"{path.parent.name}/{path.name}"
@@ -31,7 +33,7 @@ def main():
     stack.client("s3")
     with ThreadPoolExecutor(8) as pool:
         list(pool.map(upload, files))
-    print(f"uploaded {len(files)} pages, held back {len(skip)}")
+    print(f"uploaded {len(files)} pages, held back {len(held_back())}")
     stack.until(lambda: stack.waiting("docurag-ingest") == 0, seconds=900)
     print(f"indexed, {stack.waiting('docurag-ingest-dead')} failed")
 

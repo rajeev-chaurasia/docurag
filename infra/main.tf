@@ -47,6 +47,7 @@ locals {
       PROMPT               = "quote-after"
       LIMITS_TABLE         = aws_dynamodb_table.limits.name
       QUESTIONS_PER_MINUTE = var.questions_per_minute
+      QUESTIONS_PER_DAY    = var.questions_per_day
     }, local.on_aws ? {} : { XRAY_DAEMON = "xray:2000" })
   }
 
@@ -120,6 +121,18 @@ variable "questions_per_minute" {
   description = "How many questions each user can ask in a minute."
   type        = number
   default     = 10
+}
+
+variable "questions_per_day" {
+  description = "How many questions everyone together can ask in a day."
+  type        = number
+  default     = 1000
+}
+
+variable "vercel_team" {
+  description = "Vercel team whose docurag project may ask questions. Empty allows none."
+  type        = string
+  default     = ""
 }
 
 # Without a profile the keys and endpoints are fixed dummies, so an apply can only
@@ -204,7 +217,7 @@ resource "aws_opensearch_domain" "pages" {
   engine_version = "OpenSearch_3.5"
 
   cluster_config {
-    instance_type  = "t3.small.search"
+    instance_type  = "m7g.medium.search"
     instance_count = 1
   }
   ebs_options {
@@ -332,18 +345,27 @@ resource "aws_lambda_event_source_mapping" "ingest" {
 }
 
 # The API. Each agency has a reader role, and IAM decides from the signed request
-# whether that role may ask about the agency in the path.
+# whether that role may ask about the agency in the path. The web page's server on Vercel
+# takes these roles with a short-lived token, so no AWS key is stored there.
 
 resource "aws_iam_role" "reader" {
   for_each = local.agencies
   name     = "docurag-${each.key}-reader"
   assume_role_policy = jsonencode({
     Version = "2012-10-17"
-    Statement = [{
+    Statement = concat([{
       Effect    = "Allow"
       Principal = { AWS = "arn:aws:iam::${local.account}:root" }
       Action    = "sts:AssumeRole"
-    }]
+      }], var.vercel_team == "" ? [] : [{
+      Effect    = "Allow"
+      Principal = { Federated = "arn:aws:iam::${local.account}:oidc-provider/oidc.vercel.com/${var.vercel_team}" }
+      Action    = "sts:AssumeRoleWithWebIdentity"
+      Condition = { StringEquals = {
+        "oidc.vercel.com/${var.vercel_team}:aud" = "https://vercel.com/${var.vercel_team}"
+        "oidc.vercel.com/${var.vercel_team}:sub" = "owner:${var.vercel_team}:project:docurag:environment:production"
+      } }
+    }])
   })
 }
 
@@ -516,4 +538,8 @@ resource "aws_cloudwatch_metric_alarm" "slow_answers" {
   treat_missing_data  = "notBreaching"
   alarm_actions       = [aws_sns_topic.alarms.arn]
   ok_actions          = [aws_sns_topic.alarms.arn]
+}
+
+output "api_url" {
+  value = "${local.on_aws ? "https://${aws_api_gateway_rest_api.main.id}.execute-api.${local.region}.amazonaws.com" : "http://localhost:4566/execute-api/${aws_api_gateway_rest_api.main.id}"}/live"
 }

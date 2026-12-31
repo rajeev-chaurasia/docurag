@@ -117,3 +117,22 @@ def test_the_log_never_has_the_question_or_the_user(capsys):
     logged = capsys.readouterr().out
     assert "outcome" in logged
     assert "secret" not in logged and "someone" not in logged
+
+
+def test_limits_count_the_user_first_and_then_everyone(monkeypatch):
+    monkeypatch.undo()
+    monkeypatch.setenv("QUESTIONS_PER_MINUTE", "2")
+    monkeypatch.setenv("QUESTIONS_PER_DAY", "3")
+    monkeypatch.setattr(answer.limits.time, "time", lambda: 86_400 * 100 + 70)
+    asked = {}
+
+    def update_item(Key, ExpressionAttributeValues, **_kwargs):
+        key = Key["user"]["S"], Key["minute"]["N"]
+        if asked.get(key, 0) >= int(ExpressionAttributeValues[":limit"]["N"]):
+            refused = answer.limits.dynamodb.exceptions.ConditionalCheckFailedException
+            raise refused({"Error": {}}, "UpdateItem")
+        asked[key] = asked.get(key, 0) + 1
+
+    monkeypatch.setattr(answer.limits.dynamodb, "update_item", update_item)
+    waits = [answer.limits.seconds_to_wait(user) for user in ("a", "a", "a", "b", "b")]
+    assert waits == [0, 0, 50, 0, 86_330]

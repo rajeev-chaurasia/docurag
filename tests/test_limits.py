@@ -19,7 +19,7 @@ def test_one_user_is_limited_and_another_is_not():
     stack.client("dynamodb").put_item(
         TableName="docurag-limits",
         Item={
-            "user": {"S": f"arn:aws:sts::{stack.account()}:assumed-role/docurag-va-reader/{user}"},
+            "user": {"S": user},
             "minute": {"N": str(minute)},
             "asked": {"N": str(LIMIT - 2)},
         },
@@ -33,4 +33,6 @@ def test_one_user_is_limited_and_another_is_not():
             assert body == {"error": "too many questions"}
             assert 1 <= int(headers["retry-after"]) <= 60
 
+    # Asking about another agency does not get around it.
+    assert stack.ask("ssa", QUESTION, stack.reader("ssa", user))[0] == 429
     assert stack.ask("va", QUESTION, stack.reader("va", f"{user}-other"))[0] == 200
