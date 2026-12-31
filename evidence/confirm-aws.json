@@ -1,0 +1,833 @@
+{
+ "set": "confirm",
+ "scores": {
+  "plain": {
+   "unsupported": 6,
+   "unsupported_checked": 0,
+   "answered": 8,
+   "answered_checked": 0
+  },
+  "quote-after": {
+   "unsupported": 4,
+   "unsupported_checked": 4,
+   "answered": 8,
+   "answered_checked": 7
+  }
+ },
+ "rows": [
+  {
+   "id": "af685436",
+   "found": [
+    "driver-license-and-learner-permit-fees-and-refunds-3-0-3cfb0ff7#0",
+    "get-a-learner-permit-1-0-527e0ab6#2",
+    "get-a-learner-permit-1-0-527e0ab6#1",
+    "get-a-learner-permit-1-0-527e0ab6#3",
+    "get-a-learner-permit-1-0-527e0ab6#0",
+    "driver-license-and-learner-permit-fees-and-refunds-3-0-3cfb0ff7#1",
+    "learner-permit-restrictions-3-0-61d84103#1",
+    "learner-permit-restrictions-3-0-61d84103#0"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote found in the passages"
+     ],
+     "reply": "The fee for a learner permit in New York State depends on your age and whether you live in the Metropolitan Commuter Transportation District (MCTD). The total fee includes the application fee, document fees, and the MCTD fee, which is $1.00 for every 6 months the permit will be in effect if you live in an MCTD county.",
+     "evidence": [],
+     "said": {
+      "is_answered": true,
+      "reply": "The fee for a learner permit in New York State depends on your age and whether you live in the Metropolitan Commuter Transportation District (MCTD). The total fee includes the application fee, document fees, and the MCTD fee, which is $1.00 for every 6 months the permit will be in effect if you live in an MCTD county."
+     },
+     "seconds": 1.1
+    },
+    "quote-after": {
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "reply": "The fee for a learner permit depends on your age when you apply and where you live, and includes the driver license application fee, the fee for the type of license, document fees, and the MCTD fee if applicable.",
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "The fee for your first New York State driver license or permit, or a new license or permit after a revocation, depends on your age when you apply and where you live. The total fee includes the driver license application fee the fee for the type of license see driver license classes [1] for more info the document fees the Metropolitan Commuter Transportation District MCTD fee , if you live in the MCTD"
+      }
+     ],
+     "said": {
+      "is_answered": true,
+      "reply": "The fee for a learner permit depends on your age when you apply and where you live, and includes the driver license application fee, the fee for the type of license, document fees, and the MCTD fee if applicable.",
+      "source": {
+       "passage": 1,
+       "quote": "The fee for your first New York State driver license or permit, or a new license or permit after a revocation, depends on your age when you apply and where you live. The total fee includes the driver license application fee the fee for the type of license see driver license classes [1] for more info the document fees the Metropolitan Commuter Transportation District MCTD fee , if you live in the MCTD"
+      }
+     },
+     "seconds": 1.7
+    }
+   }
+  },
+  {
+   "id": "32d44e41",
+   "found": [
+    "prepare-for-your-road-test-3-0-80756396#4",
+    "prepare-for-your-road-test-3-0-80756396#0",
+    "prepare-for-your-road-test-3-0-80756396#5",
+    "prepare-for-your-road-test-3-0-80756396#6",
+    "prepare-for-your-road-test-3-0-80756396#3",
+    "schedule-and-take-a-road-test-1-0-bdf3c170#3",
+    "schedule-and-take-a-road-test-1-0-bdf3c170#2",
+    "schedule-and-take-a-road-test-1-0-bdf3c170#1"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote found in the passages"
+     ],
+     "reply": "To prepare for your road test, practice smooth steering, acceleration, and braking, obey traffic signs and signals, maintain proper lane position and following distance, and complete the required 50 hours of supervised driving, including 15 hours at night. Additionally, ensure you have the necessary documents like your learner permit, Pre-licensing Course Certificate, and Certification of Supervised Driving (MV-262) signed by your parent or guardian.",
+     "evidence": [],
+     "said": {
+      "is_answered": true,
+      "reply": "To prepare for your road test, practice smooth steering, acceleration, and braking, obey traffic signs and signals, maintain proper lane position and following distance, and complete the required 50 hours of supervised driving, including 15 hours at night. Additionally, ensure you have the necessary documents like your learner permit, Pre-licensing Course Certificate, and Certification of Supervised Driving (MV-262) signed by your parent or guardian."
+     },
+     "seconds": 0.8
+    },
+    "quote-after": {
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "reply": "To prepare for your road test, you should practice steering, acceleration, braking, clutch/gears, speed control, and maintaining an adequate following distance, as well as knowing traffic signs, signals, and markings.",
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "What should I practice for my road test? Steering: Steer smoothly whether you are driving straight ahead, turning or backing up. Acceleration : Accelerate smoothly and moderately. Don't race the engine or cause it to stall. Braking : Bring the vehicle to a stop gently. Start braking well before your stopping position to avoid abrupt stops. Make sure you stop your vehicle in the proper position of the lane. Clutch / Gears : Always be sure your vehicle is in the correct gear. With either an automatic or a manual transmission , shift into the proper gear at the right time without \" grinding \" the gears. Speed: Obey the posted speed limit, of course, but also adjust your speed properly due to weather, road, visibility and traffic conditions. Following distance : Keep an adequate space \" cushion \" between your vehicle and those you are following. Use the \" two second rule \" described in the Driver's Manual. Be sure to increase your following distance in poor weather or visibility."
+      }
+     ],
+     "said": {
+      "is_answered": true,
+      "reply": "To prepare for your road test, you should practice steering, acceleration, braking, clutch/gears, speed control, and maintaining an adequate following distance, as well as knowing traffic signs, signals, and markings.",
+      "source": {
+       "passage": 1,
+       "quote": "What should I practice for my road test? Steering: Steer smoothly whether you are driving straight ahead, turning or backing up. Acceleration : Accelerate smoothly and moderately. Don't race the engine or cause it to stall. Braking : Bring the vehicle to a stop gently. Start braking well before your stopping position to avoid abrupt stops. Make sure you stop your vehicle in the proper position of the lane. Clutch / Gears : Always be sure your vehicle is in the correct gear. With either an automatic or a manual transmission , shift into the proper gear at the right time without \" grinding \" the gears. Speed: Obey the posted speed limit, of course, but also adjust your speed properly due to weather, road, visibility and traffic conditions. Following distance : Keep an adequate space \" cushion \" between your vehicle and those you are following. Use the \" two second rule \" described in the Driver's Manual. Be sure to increase your following distance in poor weather or visibility."
+      }
+     },
+     "seconds": 1.8
+    }
+   }
+  },
+  {
+   "id": "c8eb764b",
+   "found": [
+    "about-problem-driver-restrictions-3-0-43ddc0c7#0",
+    "prepare-for-your-road-test-3-0-80756396#6",
+    "prepare-for-your-road-test-3-0-80756396#1",
+    "sharing-your-information-3-0-01b9e855#4",
+    "get-a-cdl-1-0-1d59ef72#4",
+    "prepare-for-your-road-test-3-0-80756396#4",
+    "lifetime-driving-records-3-0-d116f74f#2",
+    "point-insurance-reduction-program-3-0-c9514bcc#2"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote found in the passages"
+     ],
+     "reply": "A driving school setting typically involves classroom instruction covering traffic laws, safe driving practices, and vehicle operation, followed by supervised practice driving sessions. These courses are often DMV-approved and may be offered through high schools, colleges, or private driving schools. Upon successful completion, you receive a certificate that may be required for taking a road test.",
+     "evidence": [],
+     "said": {
+      "is_answered": true,
+      "reply": "A driving school setting typically involves classroom instruction covering traffic laws, safe driving practices, and vehicle operation, followed by supervised practice driving sessions. These courses are often DMV-approved and may be offered through high schools, colleges, or private driving schools. Upon successful completion, you receive a certificate that may be required for taking a road test."
+     },
+     "seconds": 0.6
+    },
+    "quote-after": {
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "reply": "A driving school setting typically involves a DMV-approved, standardized classroom course that covers important topics such as driving within the highway transportation system, driver habits, alcohol and drug use, and other essential skills.",
+     "evidence": [
+      {
+       "passage": 3,
+       "quote": "It is a DMV - approved, standardized classroom course that provides knowledge you will need as a new driver. The course covers many important topics, including driving within the highway transportation system driver habits and skills feelings , attitudes and risk taking alcohol , other drugs and driving"
+      }
+     ],
+     "said": {
+      "is_answered": true,
+      "reply": "A driving school setting typically involves a DMV-approved, standardized classroom course that covers important topics such as driving within the highway transportation system, driver habits, alcohol and drug use, and other essential skills.",
+      "source": {
+       "passage": 3,
+       "quote": "It is a DMV - approved, standardized classroom course that provides knowledge you will need as a new driver. The course covers many important topics, including driving within the highway transportation system driver habits and skills feelings , attitudes and risk taking alcohol , other drugs and driving"
+      }
+     },
+     "seconds": 1.3
+    }
+   }
+  },
+  {
+   "id": "5e5db1c8",
+   "found": [
+    "learn-about-picture-and-professional-plates-3-0-154240e0#3",
+    "learn-about-personalized-plates-3-0-883fb4f3#2",
+    "learn-about-personalized-plates-3-0-883fb4f3#4",
+    "replace-or-transfer-personalized-plates-1-0-45b76a9b#1",
+    "learn-about-personalized-plates-3-0-883fb4f3#3",
+    "learn-about-picture-and-professional-plates-3-0-154240e0#4",
+    "learn-about-picture-and-professional-plates-3-0-154240e0#1",
+    "learn-about-picture-and-professional-plates-3-0-154240e0#0"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote found in the passages"
+     ],
+     "reply": "Colored plates, such as picture or professional plates in New York, typically feature a blue banner with the words \"New York\" and include a picture or logo. These plates may be personalized for an additional fee, depending on the category. For specific details about colors or designs, you can browse the available styles online through the DMV website.",
+     "evidence": [],
+     "said": {
+      "is_answered": true,
+      "reply": "Colored plates, such as picture or professional plates in New York, typically feature a blue banner with the words \"New York\" and include a picture or logo. These plates may be personalized for an additional fee, depending on the category. For specific details about colors or designs, you can browse the available styles online through the DMV website."
+     },
+     "seconds": 1.5
+    },
+    "quote-after": {
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "reply": "",
+     "evidence": [
+      {
+       "passage": 0,
+       "quote": ""
+      }
+     ],
+     "said": {
+      "is_answered": false,
+      "reply": "",
+      "source": {
+       "passage": 0,
+       "quote": ""
+      }
+     },
+     "seconds": 0.5
+    }
+   }
+  },
+  {
+   "id": "33818143",
+   "found": [
+    "learn-what-documents-you-will-need-to-get-a-social-security-c7bdda47#0",
+    "learn-what-documents-you-will-need-to-get-a-social-security-ad4334fa#0",
+    "learn-what-documents-you-will-need-to-get-a-social-security-99550176#0",
+    "learn-what-documents-you-will-need-to-get-a-social-security-11fe2b75#0",
+    "learn-what-documents-you-will-need-to-get-a-social-security-74562f1a#0",
+    "learn-what-documents-you-will-need-to-get-a-social-security-afd97bd7#0",
+    "learn-what-documents-you-will-need-to-get-a-social-security-e4eed2e6#0",
+    "learn-what-documents-you-will-need-to-get-a-social-security-dcb4f4df#0"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote found in the passages"
+     ],
+     "reply": "As a noncitizen adult, you need to present original documents or certified copies issued by the agency that issued them to apply for a replacement Social Security card. These documents must prove your identity, immigration status, and work authorization. Photocopies or notarized copies are not accepted.",
+     "evidence": [],
+     "said": {
+      "is_answered": true,
+      "reply": "As a noncitizen adult, you need to present original documents or certified copies issued by the agency that issued them to apply for a replacement Social Security card. These documents must prove your identity, immigration status, and work authorization. Photocopies or notarized copies are not accepted."
+     },
+     "seconds": 0.5
+    },
+    "quote-after": {
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "the quoted passage is about something else"
+     ],
+     "reply": "As a noncitizen adult, you must present original documents or copies certified by the agency that issued them to apply for a replacement Social Security card; photocopies or notarized copies are not accepted.",
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "Important You must present original documents or copies certified by the agency that issued them. We cannot accept photocopies or notarized copies."
+      }
+     ],
+     "said": {
+      "is_answered": true,
+      "reply": "As a noncitizen adult, you must present original documents or copies certified by the agency that issued them to apply for a replacement Social Security card; photocopies or notarized copies are not accepted.",
+      "source": {
+       "passage": 1,
+       "quote": "Important You must present original documents or copies certified by the agency that issued them. We cannot accept photocopies or notarized copies."
+      }
+     },
+     "seconds": 1.5
+    }
+   }
+  },
+  {
+   "id": "1d2b73e4",
+   "found": [
+    "benefits-planner-retirement-benefits-for-your-spouse-social-fea6e0b2#5",
+    "benefits-planner-retirement-benefits-for-your-spouse-social-a15b0f11#5",
+    "benefits-planner-disability-how-you-qualify-social-security-32e9c1ae#6",
+    "benefits-planner-disability-how-you-qualify-social-security-cfd05ab8#6",
+    "benefits-planner-disability-how-you-qualify-social-security-32e9c1ae#5",
+    "benefits-planner-disability-how-you-qualify-social-security-cfd05ab8#5",
+    "benefits-planner-disability-how-you-qualify-social-security-32e9c1ae#3",
+    "benefits-planner-disability-how-you-qualify-social-security-cfd05ab8#3"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote found in the passages"
+     ],
+     "reply": "If you do not qualify for benefits on someone else's record, some members of your family may still qualify for benefits on your record. If you are interested in information about benefits for your family, you can go to 'Benefits For Your Family.' If you never married or had children, you should go to 'How You Apply For Retirement Benefits Or Medicare.'",
+     "evidence": [],
+     "said": {
+      "is_answered": true,
+      "reply": "If you do not qualify for benefits on someone else's record, some members of your family may still qualify for benefits on your record. If you are interested in information about benefits for your family, you can go to 'Benefits For Your Family.' If you never married or had children, you should go to 'How You Apply For Retirement Benefits Or Medicare.'"
+     },
+     "seconds": 1.1
+    },
+    "quote-after": {
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "reply": "If you do not qualify for benefits on someone else's record, some members of your family may qualify for benefits on your record.",
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "Even if you do not qualify for benefits on someone else's record , some members of your family may qualify for benefits on your record."
+      }
+     ],
+     "said": {
+      "is_answered": true,
+      "reply": "If you do not qualify for benefits on someone else's record, some members of your family may qualify for benefits on your record.",
+      "source": {
+       "passage": 1,
+       "quote": "Even if you do not qualify for benefits on someone else's record , some members of your family may qualify for benefits on your record."
+      }
+     },
+     "seconds": 1.1
+    }
+   }
+  },
+  {
+   "id": "32ae0a88",
+   "found": [
+    "lower-or-suspend-student-loan-payments-federal-student-aid-1-2eb9d90d#4",
+    "student-loan-deferment-federal-student-aid-1-0-a5580685#0",
+    "get-temporary-relief-federal-student-aid-1-0-8d83cd64#3",
+    "get-temporary-relief-federal-student-aid-1-0-8d83cd64#0",
+    "student-loan-forbearance-federal-student-aid-1-0-9a6c3773#0",
+    "lower-or-suspend-student-loan-payments-federal-student-aid-1-2eb9d90d#0",
+    "student-loan-deferment-federal-student-aid-1-0-a5580685#5",
+    "student-loan-deferment-federal-student-aid-1-0-a5580685#9"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote found in the passages"
+     ],
+     "reply": "Yes, student loan deferments allow you to temporarily stop making payments. During a deferment, you are not required to make a payment on your federal student loans. However, interest may still accrue, depending on the type of loan and deferment.",
+     "evidence": [],
+     "said": {
+      "is_answered": true,
+      "reply": "Yes, student loan deferments allow you to temporarily stop making payments. During a deferment, you are not required to make a payment on your federal student loans. However, interest may still accrue, depending on the type of loan and deferment."
+     },
+     "seconds": 0.7
+    },
+    "quote-after": {
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "reply": "Yes, student loan deferments allow you to temporarily stop making payments.",
+     "evidence": [
+      {
+       "passage": 2,
+       "quote": "Student loan deferment allows you to temporarily stop making payments."
+      }
+     ],
+     "said": {
+      "is_answered": true,
+      "reply": "Yes, student loan deferments allow you to temporarily stop making payments.",
+      "source": {
+       "passage": 2,
+       "quote": "Student loan deferment allows you to temporarily stop making payments."
+      }
+     },
+     "seconds": 0.8
+    }
+   }
+  },
+  {
+   "id": "4bca0fcd",
+   "found": [
+    "extended-plan-federal-student-aid-1-0-c89b7c80#0",
+    "extended-plan-federal-student-aid-1-0-c89b7c80#1",
+    "subsidized-and-unsubsidized-loans-federal-student-aid-1-0-5f3e351d#8",
+    "standard-plan-federal-student-aid-1-0-7394a800#0",
+    "income-driven-repayment-plans-federal-student-aid-1-0-1689826b#4",
+    "graduated-plan-federal-student-aid-1-0-b6a6c3ff#0",
+    "graduated-plan-federal-student-aid-1-0-b6a6c3ff#2",
+    "loan-repayment-checklist-federal-student-aid-1-0-b10268a1#6"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote found in the passages"
+     ],
+     "reply": "The Extended Repayment Plan allows you to repay your federal student loans over a period of up to 25 years. This plan is designed for borrowers who need lower monthly payments over a longer period of time compared to the Standard Repayment Plan.",
+     "evidence": [],
+     "said": {
+      "is_answered": true,
+      "reply": "The Extended Repayment Plan allows you to repay your federal student loans over a period of up to 25 years. This plan is designed for borrowers who need lower monthly payments over a longer period of time compared to the Standard Repayment Plan."
+     },
+     "seconds": 0.8
+    },
+    "quote-after": {
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "reply": "The Extended Repayment Plan allows you to repay your loans over an extended period of time, with payments made for up to 25 years.",
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "The Extended Repayment Plan allows you to repay your loans over an extended period of time. Payments are made for up to 25 years."
+      }
+     ],
+     "said": {
+      "is_answered": true,
+      "reply": "The Extended Repayment Plan allows you to repay your loans over an extended period of time, with payments made for up to 25 years.",
+      "source": {
+       "passage": 1,
+       "quote": "The Extended Repayment Plan allows you to repay your loans over an extended period of time. Payments are made for up to 25 years."
+      }
+     },
+     "seconds": 2.0
+    }
+   }
+  },
+  {
+   "id": "a7b43068",
+   "found": [
+    "understanding-college-costs-federal-student-aid-1-0-cd8f1f6b#4",
+    "understanding-college-costs-federal-student-aid-1-0-cd8f1f6b#2",
+    "understanding-college-costs-federal-student-aid-1-0-cd8f1f6b#3",
+    "aid-for-international-study-federal-student-aid-1-0-97f92397#8",
+    "understanding-college-costs-federal-student-aid-1-0-cd8f1f6b#5",
+    "grants-federal-student-aid-1-0-a540dccc#1",
+    "aid-for-military-families-federal-student-aid-1-0-37ece20f#2",
+    "grants-federal-student-aid-1-0-a540dccc#0"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "reply": "I cannot provide information about IRS tax benefits related to education costs.",
+     "evidence": [],
+     "said": {
+      "is_answered": false,
+      "reply": "I cannot provide information about IRS tax benefits related to education costs."
+     },
+     "seconds": 0.4
+    },
+    "quote-after": {
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "reply": "",
+     "evidence": [
+      {
+       "passage": 0,
+       "quote": ""
+      }
+     ],
+     "said": {
+      "is_answered": false,
+      "reply": "",
+      "source": {
+       "passage": 0,
+       "quote": ""
+      }
+     },
+     "seconds": 0.3
+    }
+   }
+  },
+  {
+   "id": "c5be1c90",
+   "found": [
+    "collections-federal-student-aid-1-0-423e5751#8",
+    "understanding-delinquency-and-default-federal-student-aid-1-21348738#2",
+    "understanding-delinquency-and-default-federal-student-aid-1-21348738#4",
+    "collections-federal-student-aid-1-0-423e5751#4",
+    "appeal-a-credit-decision-demo-extenuating-circumstances-fede-b2d0f368#2",
+    "understanding-delinquency-and-default-federal-student-aid-1-21348738#6",
+    "understanding-delinquency-and-default-federal-student-aid-1-21348738#0",
+    "appeal-a-credit-decision-demo-extenuating-circumstances-fede-b2d0f368#3"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "reply": "The provided documents do not define or mention the term 'co-debtor.' For information about co-debtors, you may need to consult additional resources or contact a financial or legal expert.",
+     "evidence": [],
+     "said": {
+      "is_answered": false,
+      "reply": "The provided documents do not define or mention the term 'co-debtor.' For information about co-debtors, you may need to consult additional resources or contact a financial or legal expert."
+     },
+     "seconds": 0.5
+    },
+    "quote-after": {
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "reply": "",
+     "evidence": [
+      {
+       "passage": 0,
+       "quote": ""
+      }
+     ],
+     "said": {
+      "is_answered": false,
+      "reply": "",
+      "source": {
+       "passage": 0,
+       "quote": ""
+      }
+     },
+     "seconds": 0.4
+    }
+   }
+  },
+  {
+   "id": "9974f6a5",
+   "found": [
+    "student-loan-repayment-federal-student-aid-1-0-d6a98508#9",
+    "getting-out-of-default-federal-student-aid-1-0-6723d16d#12",
+    "choosing-a-school-federal-student-aid-1-0-4a98085a#9",
+    "loans-federal-student-aid-1-0-2fc942a5#8",
+    "subsidized-and-unsubsidized-loans-federal-student-aid-1-0-5f3e351d#12",
+    "loan-servicers-federal-student-aid-1-0-1e329ed9#2",
+    "loan-repayment-checklist-federal-student-aid-1-0-b10268a1#1",
+    "collections-federal-student-aid-1-0-423e5751#8"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote found in the passages"
+     ],
+     "reply": "If you left school and the school did not return the required loan funds, you should contact your loan servicer immediately to report the issue and get guidance on next steps. You can find out who your loan servicer is by logging in to My Federal Student Aid. Your loan servicer can help ensure the correct amount of loan funds are returned and provide information on repayment options if needed.",
+     "evidence": [],
+     "said": {
+      "is_answered": true,
+      "reply": "If you left school and the school did not return the required loan funds, you should contact your loan servicer immediately to report the issue and get guidance on next steps. You can find out who your loan servicer is by logging in to My Federal Student Aid. Your loan servicer can help ensure the correct amount of loan funds are returned and provide information on repayment options if needed."
+     },
+     "seconds": 0.7
+    },
+    "quote-after": {
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "reply": "If you left school and the school did not return the required loan funds, you should contact your loan servicer for assistance, as they can provide guidance on repayment and any necessary actions.",
+     "evidence": [
+      {
+       "passage": 3,
+       "quote": "Even if you don t finish your course work , you ll have to repay the loan funds you received, minus any student loan funds your school has returned to the U.S. Department of Education."
+      }
+     ],
+     "said": {
+      "is_answered": true,
+      "reply": "If you left school and the school did not return the required loan funds, you should contact your loan servicer for assistance, as they can provide guidance on repayment and any necessary actions.",
+      "source": {
+       "passage": 3,
+       "quote": "Even if you don t finish your course work , you ll have to repay the loan funds you received, minus any student loan funds your school has returned to the U.S. Department of Education."
+      }
+     },
+     "seconds": 1.3
+    }
+   }
+  },
+  {
+   "id": "532463c4",
+   "found": [
+    "agent-orange-exposure-veterans-affairs-1-0-78bcd594#0",
+    "agent-orange-exposure-veterans-affairs-1-0-78bcd594#7",
+    "agent-orange-exposure-on-navy-or-coast-guard-ships-veterans-66b4f77d#0",
+    "agent-orange-exposure-veterans-affairs-1-0-78bcd594#2",
+    "va-agent-orange-registry-exam-veterans-affairs-1-0-873fc63b#0",
+    "agent-orange-exposure-in-vietnam-or-korea-veterans-affairs-1-c12d54fd#0",
+    "agent-orange-exposure-veterans-affairs-1-0-78bcd594#4",
+    "agent-orange-exposure-on-navy-or-coast-guard-ships-veterans-66b4f77d#4"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote found in the passages"
+     ],
+     "reply": "Agent Orange was used by the U.S. military to clear plants and trees during the Vietnam War. It was an herbicide used for defoliation to remove dense vegetation, which was intended to deprive enemy forces of cover and food supplies.",
+     "evidence": [],
+     "said": {
+      "is_answered": true,
+      "reply": "Agent Orange was used by the U.S. military to clear plants and trees during the Vietnam War. It was an herbicide used for defoliation to remove dense vegetation, which was intended to deprive enemy forces of cover and food supplies."
+     },
+     "seconds": 0.8
+    },
+    "quote-after": {
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "reply": "The Agent Orange Exposure Agent was used by the U.S. military to clear plants and trees during the Vietnam War.",
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "The U.S. military used Agent Orange to clear plants and trees during the Vietnam War."
+      }
+     ],
+     "said": {
+      "is_answered": true,
+      "reply": "The Agent Orange Exposure Agent was used by the U.S. military to clear plants and trees during the Vietnam War.",
+      "source": {
+       "passage": 1,
+       "quote": "The U.S. military used Agent Orange to clear plants and trees during the Vietnam War."
+      }
+     },
+     "seconds": 1.7
+    }
+   }
+  },
+  {
+   "id": "6edbaa89",
+   "found": [
+    "veterans-group-life-insurance-vgli-veterans-affairs-1-0-92414add#2",
+    "veterans-group-life-insurance-vgli-veterans-affairs-1-0-92414add#0",
+    "veterans-group-life-insurance-vgli-veterans-affairs-1-0-92414add#1",
+    "veterans-group-life-insurance-vgli-veterans-affairs-1-0-92414add#4",
+    "veterans-group-life-insurance-vgli-veterans-affairs-1-0-92414add#3",
+    "veterans-group-life-insurance-vgli-veterans-affairs-1-0-92414add#5",
+    "about-va-insurance-options-and-eligibility-veterans-affairs-7f5cb306#1",
+    "veterans-group-life-insurance-vgli-veterans-affairs-1-0-92414add#6"
+   ],
+   "supported": true,
+   "replies": {
+    "plain": {
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote found in the passages"
+     ],
+     "reply": "Veterans' Group Life Insurance (VGLI) provides life insurance coverage to veterans and former service members, offering between $10,000 to $400,000 in benefits based on their Servicemembers Group Life Insurance (SGLI) coverage when they left the military. Coverage can be maintained as long as premiums are paid, and beneficiaries can be chosen or updated. VGLI also allows policyholders to increase coverage by $25,000 every 5 years up to $400,000 until age 60.",
+     "evidence": [],
+     "said": {
+      "is_answered": true,
+      "reply": "Veterans' Group Life Insurance (VGLI) provides life insurance coverage to veterans and former service members, offering between $10,000 to $400,000 in benefits based on their Servicemembers Group Life Insurance (SGLI) coverage when they left the military. Coverage can be maintained as long as premiums are paid, and beneficiaries can be chosen or updated. VGLI also allows policyholders to increase coverage by $25,000 every 5 years up to $400,000 until age 60."
+     },
+     "seconds": 1.0
+    },
+    "quote-after": {
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "reply": "VGLI covers life insurance benefits ranging from $10,000 to $400,000, based on the amount of SGLI coverage a veteran had when they left the military, with the option to increase coverage by $25,000 every 5 years up to $400,000 until age 60.",
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "What life insurance benefits can I get with VGLI? $ 10,000 to $400,000 in life insurance benefits , based on the amount of SGLI coverage you had when you left the military. Note: When you leave the military , you can sign up through VGLI for coverage up to the amount you had through SGLI. You can also increase your coverage by $25,000 every 5 years up to $400,000 until you re 60 years old."
+      }
+     ],
+     "said": {
+      "is_answered": true,
+      "reply": "VGLI covers life insurance benefits ranging from $10,000 to $400,000, based on the amount of SGLI coverage a veteran had when they left the military, with the option to increase coverage by $25,000 every 5 years up to $400,000 until age 60.",
+      "source": {
+       "passage": 1,
+       "quote": "What life insurance benefits can I get with VGLI? $ 10,000 to $400,000 in life insurance benefits , based on the amount of SGLI coverage you had when you left the military. Note: When you leave the military , you can sign up through VGLI for coverage up to the amount you had through SGLI. You can also increase your coverage by $25,000 every 5 years up to $400,000 until you re 60 years old."
+      }
+     },
+     "seconds": 2.9
+    }
+   }
+  },
+  {
+   "id": "87b84182",
+   "found": [
+    "agent-orange-exposure-veterans-affairs-1-0-78bcd594#1",
+    "exposure-to-specific-environmental-hazards-veterans-affairs-57fde751#1",
+    "ptsd-treatment-veterans-affairs-1-0-ff780b7f#6",
+    "special-claims-veterans-affairs-1-0-50fdb89e#0",
+    "agent-orange-exposure-on-navy-or-coast-guard-ships-veterans-66b4f77d#2",
+    "agent-orange-exposure-in-vietnam-or-korea-veterans-affairs-1-c12d54fd#1",
+    "va-disability-compensation-for-ptsd-veterans-affairs-1-0-c315a28a#2",
+    "mustard-gas-or-lewisite-exposure-veterans-affairs-1-0-fc660e04#1"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote found in the passages"
+     ],
+     "reply": "Yes, if you were exposed to certain environmental hazards, including radiation, during your military service and have a related disability, you may be eligible for VA disability benefits. You would need to file a claim and provide evidence linking your health issues to the radiation exposure. The VA offers both healthcare and compensation payments for qualifying conditions.",
+     "evidence": [],
+     "said": {
+      "is_answered": true,
+      "reply": "Yes, if you were exposed to certain environmental hazards, including radiation, during your military service and have a related disability, you may be eligible for VA disability benefits. You would need to file a claim and provide evidence linking your health issues to the radiation exposure. The VA offers both healthcare and compensation payments for qualifying conditions."
+     },
+     "seconds": 0.6
+    },
+    "quote-after": {
+     "claimed": false,
+     "answered": false,
+     "problems": [],
+     "reply": "",
+     "evidence": [
+      {
+       "passage": 0,
+       "quote": ""
+      }
+     ],
+     "said": {
+      "is_answered": false,
+      "reply": "",
+      "source": {
+       "passage": 0,
+       "quote": ""
+      }
+     },
+     "seconds": 0.4
+    }
+   }
+  },
+  {
+   "id": "7eb2cb33",
+   "found": [
+    "post-9-11-gi-bill-veterans-affairs-1-0-7564d824#10",
+    "gi-bill-veterans-affairs-1-0-30afa6d8#3",
+    "gi-bill-veterans-affairs-1-0-30afa6d8#0",
+    "gi-bill-veterans-affairs-1-0-30afa6d8#1",
+    "va-education-benefits-veterans-affairs-1-0-a38ecc78#4",
+    "va-education-benefits-veterans-affairs-2-0-92932898#4",
+    "post-9-11-gi-bill-veterans-affairs-1-0-7564d824#3",
+    "gi-bill-veterans-affairs-1-0-30afa6d8#4"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote found in the passages"
+     ],
+     "reply": "If your school closes or your program ends due to a change in VA regulations or a new law, you may apply to have your GI Bill benefits restored. This information is available on the VA Education Benefits page. You can find more details and apply for restoration of benefits through the Veterans Affairs website.",
+     "evidence": [],
+     "said": {
+      "is_answered": true,
+      "reply": "If your school closes or your program ends due to a change in VA regulations or a new law, you may apply to have your GI Bill benefits restored. This information is available on the VA Education Benefits page. You can find more details and apply for restoration of benefits through the Veterans Affairs website."
+     },
+     "seconds": 0.8
+    },
+    "quote-after": {
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "reply": "If your school closed or your program ended because of a change in VA regulations or a new law, you can apply to have your GI Bill benefits restored.",
+     "evidence": [
+      {
+       "passage": 5,
+       "quote": "Apply to restore your GI Bill benefitsIf your school closed or your program ended because of a change in VA regulations or a new law , apply to have your GI Bill benefits restored."
+      }
+     ],
+     "said": {
+      "is_answered": true,
+      "reply": "If your school closed or your program ended because of a change in VA regulations or a new law, you can apply to have your GI Bill benefits restored.",
+      "source": {
+       "passage": 5,
+       "quote": "Apply to restore your GI Bill benefitsIf your school closed or your program ended because of a change in VA regulations or a new law , apply to have your GI Bill benefits restored."
+      }
+     },
+     "seconds": 0.8
+    }
+   }
+  },
+  {
+   "id": "31f20c41",
+   "found": [
+    "va-dental-care-veterans-affairs-1-0-0d0b4aaa#6",
+    "va-dental-care-veterans-affairs-1-0-0d0b4aaa#1",
+    "va-dental-care-veterans-affairs-1-0-0d0b4aaa#0",
+    "va-dental-care-veterans-affairs-1-0-0d0b4aaa#5",
+    "va-dental-care-veterans-affairs-1-0-0d0b4aaa#4",
+    "va-dental-care-veterans-affairs-1-0-0d0b4aaa#3",
+    "va-dental-care-veterans-affairs-1-0-0d0b4aaa#2",
+    "about-va-health-benefits-veterans-affairs-1-0-79403ea1#8"
+   ],
+   "supported": false,
+   "replies": {
+    "plain": {
+     "claimed": true,
+     "answered": false,
+     "problems": [
+      "no quote found in the passages"
+     ],
+     "reply": "The VA Dental Insurance Program (VADIP) offers dental insurance at a reduced cost to eligible Veterans and their families. You may qualify if you are enrolled in VA health care or in the Civilian Health and Medical Program for Veterans (CHAMPVA). VADIP provides an alternative for those who do not qualify for full VA dental care benefits.",
+     "evidence": [],
+     "said": {
+      "is_answered": true,
+      "reply": "The VA Dental Insurance Program (VADIP) offers dental insurance at a reduced cost to eligible Veterans and their families. You may qualify if you are enrolled in VA health care or in the Civilian Health and Medical Program for Veterans (CHAMPVA). VADIP provides an alternative for those who do not qualify for full VA dental care benefits."
+     },
+     "seconds": 0.7
+    },
+    "quote-after": {
+     "claimed": true,
+     "answered": true,
+     "problems": [],
+     "reply": "The VA Dental Insurance Program (VADIP) offers the opportunity to buy dental insurance at a reduced cost if you meet certain requirements, such as being enrolled in VA health care or CHAMPVA.",
+     "evidence": [
+      {
+       "passage": 1,
+       "quote": "You may be able to buy dental insurance at a reduced cost through the VA Dental Insurance Program VADIP if you meet at least one of the requirements listed below. At least one of these must be true. You: Are signed up for VA health careApply now , or Are signed up for our Civilian Health and Medical Program also called CHAMPVA, a health insurance program for dependents of Veterans."
+      }
+     ],
+     "said": {
+      "is_answered": true,
+      "reply": "The VA Dental Insurance Program (VADIP) offers the opportunity to buy dental insurance at a reduced cost if you meet certain requirements, such as being enrolled in VA health care or CHAMPVA.",
+      "source": {
+       "passage": 1,
+       "quote": "You may be able to buy dental insurance at a reduced cost through the VA Dental Insurance Program VADIP if you meet at least one of the requirements listed below. At least one of these must be true. You: Are signed up for VA health careApply now , or Are signed up for our Civilian Health and Medical Program also called CHAMPVA, a health insurance program for dependents of Veterans."
+      }
+     },
+     "seconds": 1.3
+    }
+   }
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-"""Draw docs/results.svg from evidence/compare.json."""
+"""Draw docs/results.svg from evidence/compare-aws.json."""
 
 import json
 from pathlib import Path
@@ -54,7 +54,7 @@ def draw(rows, totals):
 
 
 def main():
-    saved = json.loads((ROOT / "evidence/compare.json").read_text())
+    saved = json.loads((ROOT / "evidence/compare-aws.json").read_text())
     questions = json.loads((ROOT / "eval/questions.json").read_text())
     asked = [q for q in questions if q["set"] == saved["set"]]
     totals = {"unsupported": len(asked), "answered": sum(not q["withheld"] for q in asked)}
